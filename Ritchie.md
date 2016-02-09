@@ -27,6 +27,4 @@ _elke student ten minste vijf._
 
 Perceptie is waarneming in de breedste zin van het woord terwijl gewaarwording te maken heeft met het bewust zijn van deze waarnemingen. 
 
-### welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
-
 ***
