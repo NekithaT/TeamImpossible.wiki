@@ -1,4 +1,5 @@
-•beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+•beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
+elke student ten minste vijf
 
 - Emoties en gedachten zijn niet van toepassing op drones. (geen gewaarwording)
 - Drones reageren enkel op sensorische input
@@ -7,7 +8,8 @@
 - een drone kan worden uitgebreid met nieuwe sensoren.
 - Een drone kan niet voorspellen wat zijn actie voor reactie zal veroorzaken. 
 
-•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones. elke student ten minste vijf.
+•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.
+elke student ten minste vijf.
 
 - We maken allebei gebruik van zintuigelijke waarneming.
 - 
