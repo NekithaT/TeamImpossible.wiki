@@ -1,3 +1,5 @@
+**Toepasselijkheid van menselijke maat op drones**
+
 Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
 
 1. Drones kunnen niet informatie selectieve filteren. Voor hun blijft alles het zelfde en kan iet bepaalde input selectieve negeren. 
