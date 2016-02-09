@@ -7,7 +7,7 @@
 - een drone kan worden uitgebreid met nieuwe sensoren.
 - Een drone kan niet voorspellen wat zijn actie voor reactie zal veroorzaken. 
 
-•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones. elke student ten minste vijf.
 
 - We maken allebei gebruik van zintuigelijke waarneming.
 - 
