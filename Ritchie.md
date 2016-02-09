@@ -20,8 +20,12 @@ _elke student ten minste vijf._
 * We maken allebei gebruik van zintuigelijke waarneming.
 * We baseren onze acties op onze zintuigelijke waarneming
 * Onze perceptie van de wereld om ons heen is te beïnvloeden door bijvoorbeeld een zintuig weg te nemen. 
-* - 
+*  
 * -
+
+### reflecteer individueel op het verschil tussen perceptie en gewaarwording
+
+Perceptie is waarneming in de breedste zin van het woord terwijl gewaarwording te maken heeft met het bewust zijn van deze waarnemingen. 
 
 ### welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
