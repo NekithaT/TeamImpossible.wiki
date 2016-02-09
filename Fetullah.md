@@ -7,6 +7,7 @@
 - Alles wat een Drone doet is vooraf geprogrammeerd.
 - Een drone hoeft niet uit te rusten. Kan altijd gebruikt worden.
 - Een drone kan niet vooruit denken en met oplossingen komen voor bepaalde situaties die plots te voorschijn komen. (Perceptie)
+- Hebben geen behoeftes (zoals tv kijken, slapen, eten)
 
 
 
