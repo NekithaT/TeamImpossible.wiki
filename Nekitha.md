@@ -11,3 +11,4 @@
 - Drones en mens kunnen beide zich verplaatsen.
 - Drones en mens kunnen beide meten en registreren.
  
+**Het verschil tussen perceptie en gewaarwording**
