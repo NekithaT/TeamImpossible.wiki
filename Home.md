@@ -1,1 +1,1 @@
-Welcome to the TeamImpossible wiki!
+zie hier, de meest geweldige pagina in de geschiedenis van pagina's. 
