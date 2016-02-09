@@ -1,1 +1,14 @@
-dit gseggsegsegsegsegsegsegsegsegsegsegsegs
+•beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+
+- Emoties en gedachten zijn niet van toepassing op drones
+- Drones reageren enkel op sensorische input
+- De acties en reacties van een drone staan vooraf geprogrammeerd
+- een drone heeft een beperkte perceptie 
+- een drone kan worden uitgebreid met nieuwe sensoren.
+
+•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+
+- We maken allebei gebruik van zintuigelijke waarneming.
+- 
+
+•welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
