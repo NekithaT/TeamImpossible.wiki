@@ -9,8 +9,8 @@
 - Een drone kan niet voelen
 - Een Edison heeft sensoren kan aan en uit gezet worden.
 
-
-
 ### Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
 - Drones kunnen net als mensen een prikkeling krijgen bij bepaalde zintuigen zoals: zien, horen. Zo kunnen drones anders reageren wanneer ze bijv. iets zien (donker kleur/lichterkleur (Gewaarwording)
-- Een drone kan zich verplaatsen
+- Een drone kan zich verplaatsen.
+- Een drone is in staat 
+- Drones kunnen bepaalde elementen in hun omgeving waarnemen.
