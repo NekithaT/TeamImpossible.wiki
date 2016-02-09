@@ -1,4 +1,4 @@
-# Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
+# Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
 
 
