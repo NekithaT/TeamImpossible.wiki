@@ -1,4 +1,4 @@
-# Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
+### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
 
 
@@ -11,7 +11,7 @@
 
 
 
-# Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
+### Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
 - Drones kunnen net als mensen een prikkeling krijgen bij bepaalde zintuigen zoals: zien, horen (Gewaarwording)
 - 
 - 
