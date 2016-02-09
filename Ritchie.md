@@ -8,6 +8,8 @@ _elke student ten minste vijf_
 * een drone kan worden uitgebreid met nieuwe sensoren.
 * Een drone kan niet voorspellen wat zijn actie voor reactie zal veroorzaken. 
 
+***
+
 ### beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.
 _elke student ten minste vijf._
 
