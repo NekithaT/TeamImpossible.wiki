@@ -14,3 +14,17 @@
 - Een drone kan zich verplaatsen.
 - Een drone is in staat 
 - Drones kunnen bepaalde elementen in hun omgeving waarnemen.
+
+
+### reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
+
+Perceptie
+Hoe we iets waarnemen
+
+Bij het waarnemen proberen we het gene te verstaan en te interpreteren. 
+
+
+
+
+Gewaarwording
+een verschijnsel dat door de hersenen opgemerkt wordt.
