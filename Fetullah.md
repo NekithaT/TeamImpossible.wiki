@@ -12,7 +12,7 @@
 
 
 ### Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
-- Drones kunnen net als mensen een prikkeling krijgen bij bepaalde zintuigen zoals: zien, horen (Gewaarwording)
+- Drones kunnen net als mensen een prikkeling krijgen bij bepaalde zintuigen zoals: zien, horen. (Gewaarwording)
 - 
 - 
 - 
