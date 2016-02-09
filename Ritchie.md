@@ -24,3 +24,5 @@ _elke student ten minste vijf._
 * -
 
 ### welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
+
+***
