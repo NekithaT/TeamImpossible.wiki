@@ -15,3 +15,5 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 3. Ze kunnen bewegen. 
 4. Drones kunnen output geven net als mensen.  
 5. Ze kunnen reageren als ze beide een obstakel naderen. 
+
+**Video van paradox: toepasbaarheid menselijke maat op drones**
