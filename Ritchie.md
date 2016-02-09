@@ -28,3 +28,7 @@ _elke student ten minste vijf._
 Perceptie is waarneming in de breedste zin van het woord terwijl gewaarwording te maken heeft met het bewust zijn van deze waarnemingen. 
 
 ***
+
+##video van paradox: toepasbaarheid menselijke maat op drones #8
+
+Eigenlijk hadden we al een hypothese voordat we de opdracht kregen om deze te testen. Ging goed. (Y) 
