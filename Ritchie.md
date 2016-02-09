@@ -8,10 +8,13 @@ elke student ten minste vijf
 - een drone kan worden uitgebreid met nieuwe sensoren.
 - Een drone kan niet voorspellen wat zijn actie voor reactie zal veroorzaken. 
 
-•beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.
+--beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones.
 elke student ten minste vijf.
 
 - We maken allebei gebruik van zintuigelijke waarneming.
+- We baseren onze acties op onze zintuigelijke waarneming
+- Onze perceptie van de wereld om ons heen is te beïnvloeden door bijvoorbeeld een zintuig weg te nemen. 
 - 
+-
 
 •welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
