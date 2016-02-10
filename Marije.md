@@ -113,6 +113,8 @@ ________________________________________________________________________________
 __________________________________________________________________________________________________________________________
 **Algorithme voor testcase**
 
+vragen die beantwoord moeten worden: 
+
 Flow 1: Laddering interview 
 Een interview waar bij er diep word ingegaan op bepaalde knel of interessante punten. 
 Dit is een goed onderzoek om de kern waardes van bepaalde handelingen te achter halen. Zo krijg je een beter beeld van wat de doelgroep belangrijk vind. 
