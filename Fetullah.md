@@ -31,7 +31,7 @@ Bij het waarnemen proberen we het gene te verstaan en te interpreteren.
 Gewaarwording
 een verschijnsel dat door de hersenen opgemerkt wordt.
 
-
+_________________________________________________________________________________________________________________
 ONTWERPEN
 
 ##### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
@@ -166,5 +166,9 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 - STAP 5 Er wordt gekeken wat de deelnemers doen, wie doet de raam open? wie zit er met tshirt en hoe actief zijn de deelnemers?
 - STAP 6 De Sessiehouder schrijf alles op en neemt deze mee in zijn onderzoek.
 - EINDE
+
+_________________________________________________________________________________________________________________
+
+PROTOTYPEN
 
 
