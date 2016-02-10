@@ -78,4 +78,4 @@ ONTWERPEN
 - 17. Wat voor overeenkomsten zie je in je ideale werkruimte thuis en op school?
 - 18. Zou je beter werken in een smartphone-free ruimte en waarom?
 - 19. Werk je liever met pen en papier of vanuit je laptop/computer?
-- 20. 
+- 20. In hoeverre werkt een werkruimte motiverend of demotiverend voor je en waarom?
