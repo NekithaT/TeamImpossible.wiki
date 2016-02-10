@@ -15,8 +15,7 @@
 **Het verschil tussen perceptie en gewaarwording**
 
 
-
-
+`
 **##ONTWERPEN:**
 
 Comfortabele werkruimte > oncomfortabele werkruimte:
@@ -64,3 +63,4 @@ Comfortabele werkruimte > oncomfortabele werkruimte:
 18. Herkansing > Vak behaald
 19. voldoende > onvoldoende
 20. Goed plannen > slecht plannnen
+`
