@@ -1,3 +1,27 @@
+**## ONTWERPEN:**
+20 Problematische overgangen:
+1. Op school je werk afmaken > thuis je werk afmaken
+2. Wel internet gebruiken > Geen internet gebruiken
+3. Honger > geen honger
+4. Ziek > gezond
+5. Op tijd op school zijn > te laat op school zijn
+6. Openbaar vervoer > Auto
+7. Schrift gebruiken > laptop gebruiken
+8. werken > verder studeren
+9. Februari stage lopen > september stage lopen
+10. Telefoon bij je hebben > Telefoon thuis vergeten
+11. Wekker gaat af en opstaan > wekker gaat af en doorheen slapen
+12. te weinig geslapen > goed geslapen
+13. Wel ontbijten > niet ontbijten
+14. Op tijd voor de metro zijn > te laat voor de metro zijn
+15. half jaar vertaging oplopen > 1 hele jaar vertraging oplopen
+16. 1 dag per week naar school > 5 dagen per week naar school
+17. stress > geen stress
+18. Herkansing > Vak behaald
+19. voldoende > onvoldoende
+20. Goed plannen > slecht plannnen
+
+**ANALYSE:**
 **Vijf aspecten waarin menselijke maat niet van toepassing is op drones.**
 - Mensen kunnen beelden anders waarnemen met behulp van vormen en kleuren. 
 - Mensen kunnen emoties tonen, drone niet. 
