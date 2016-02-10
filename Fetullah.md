@@ -83,6 +83,9 @@ ONTWERPEN
 
 ##### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
 
+- Licht en kleur
+- Materiaal
+- Internetvrije ruimte
 - 
 
 
