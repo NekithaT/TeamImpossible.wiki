@@ -48,13 +48,14 @@ ONTWERPEN
 - 09. Locaal beschikbaar, Locaal niet beschikbaar
 - 10. Geen vertraging, Vertraging
 - 11. Vies locaal, Schoon locaal
-- 12. Stille ruimte, drukke ruimte
-- 13. Op tijd, niet op tijd
-- 14. Snoozen, niet snoozen
+- 12. Rustige ruimte, drukke ruimte
+- 13. Studiefinanciering, Geen studiefinanciering
+- 14. Studievertraging, Geen studievertraging
 - 15. Goede lesrooster, Slechte lesrooster
 - 16. Snelle laptop, Trage laptop
 - 17. Warme locaal, Koude locaal
 - 18. Hard werken, Niet werken
-- 19. 
-- 20.  
+- 19. Op tijd, niet op tijd
+- 20. Snoozen, niet snoozen
+
 
