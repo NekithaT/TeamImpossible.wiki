@@ -19,6 +19,25 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 **Video van paradox: toepasbaarheid menselijke maat op drones**
 
 **Ontwerpuitdagingen, vragen, testontwerp**
-overgang van slapen naar opstaan 
 
+overgang van slapen naar opstaan 
+overgang van wel een mobiel geen mobiel 
+overgang van wel op tijd voor de trein niet op tijd voor de trein 
+overgang van geen ontbijt naar wel ontbijt 
+overgang van wel op tijd zijn of niet op tijd zijn 
+overgang van wel studievertraging naar geen studievertraging 
+overgang zelf koken of niet zelf koken (afhalen) 
+overgang van vies naar schoon 
+overgang van lui (in de les) naar actief (in de les) 
+overgang slaperige (in de les) naar wakker (in de les) 
+overgang van niet gefocust naar gefocust
+overgang van slordige naar netjes 
+overgang van chaotische naar geordend
+overgang van ongemotiveerd naar gemotiveerd 
+overgang van niet leren naar wel leren 
+overgang van niet sporten naar wel sporten 
+overgang van wel uitstellen (uitstel gedrag) naar niet uitstellen
+overgang van wel autorijden naar niet uitrijden 
+overgang van niet opleiding afronden (CMD) naar wel opleiding afronden (CMD)   
+overgang van niet scrum techniek gebruiken naar wel scrum gebruiken   
  
