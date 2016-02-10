@@ -107,17 +107,29 @@ De deelnemers mogen 2-3 min uit het raam kijken.
 - STAP 5 B
 De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk vinden en of juist goed vinden.
 
+- EINDE
+
 
 
 ##### - Materiaal
 - De deelnemers mogen een mini opdracht (maken van een mindmap) uitvoeren in een ruimte met weinig materiaal (denk aan geen stiften, geen papier, weinig zitplaatsen)
-- De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal.
+- De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal. De sessiehouder observeert en schrijft tijdens het observeren ook de dingen die opvallen.
 
 ##### - Muziek of rustig
-De deelnemers mogen werken in een werkruimte. De test is dat er heel hard muziek gedraaid wordt in de locaal daarnaast. De deelnemers worden geobserveerd en er wordt op deze manier geanalyseerd. Hoelang de deelnemers dit volhouden, wat zij er over denken, of er iemand is die gaat vragen of de muziek zachter kan etc.
-
+- STAP 1 De deelnemers mogen werken in een werkruimte. 
+- STAP 2 De test is dat er heel hard muziek gedraaid wordt in de locaal daarnaast de deelnemers weten hier nog niets van.
+- STAP 3 De deelnemers worden geobserveerd en er wordt op deze manier geanalyseerd hoelang de deelnemers dit volhouden, wat zij er over denken, of er iemand is die gaat vragen of de muziek zachter kan etc.
+- STAP 4 De deelnemers mogen nu gezamenlijk bespreken wat zij nu zo vervelend vinden aan een werkruimte met overlast en of zij het fijn vinden om te werken met muziek of niet.
+- EINDE
 
 ##### - Geen internet
-De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. Iemand observeert de hele groep en kijkt wie er in die 25 minuten behoefte heeft aan internet en of zijn smartphone.
+- STAP 1 De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. 
+- STAP 2 Iemand observeert de hele groep en kijkt wie er in die 25 minuten behoefte heeft aan internet en of zijn smartphone.
+- STAP 3 Hierna mag de hele groep aan de slag met internet en smartphone. 
+- STAP 4 Een van de deelnemers weet hier niet vanaf aan het einde wordt gevraagd hoe zij zich voelde en waarom ook meedeed met het internetten / smartphone erbij pakken.
+- EINDE
+
+
+##### - 
 
 
