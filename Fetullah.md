@@ -124,13 +124,19 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 - EINDE
 
 ##### - Geen internet
-- STAP 1 De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. 
-- STAP 2 Iemand observeert de hele groep en kijkt wie er in die 25 minuten behoefte heeft aan internet en of zijn smartphone.
+- STAP 1 De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. Aan een opdracht waar eigenlijk wel internet nodig is.
+- STAP 2 Iemand observeert de hele groep en kijkt hoe de hele groep zich ergert aan de werkruimte zonder internet.
 - STAP 3 Hierna mag de hele groep aan de slag met internet en smartphone. 
-- STAP 4 Een van de deelnemers weet hier niet vanaf aan het einde wordt gevraagd hoe zij zich voelde en waarom ook meedeed met het internetten / smartphone erbij pakken.
 - EINDE
 
 
-##### - 
+##### - WARM - KOUD
+- STAP 1 De deelnemers weten van niets af en mogen naar hun reguliere les / locaal. Wat zij niet weten is dat het superkoud zal zijn in de werkruimte.
+- STAP 2 Er wordt gekeken wat de deelnemers doen, wie blijven er met jas zitten, wie doen halverwege zijn jas weer aan? wie klaagt er? Zijn ze niet meer zo geconcentreerd?
+- STAP 3 De sessiehouder schrijft alles op en neemt deze mee in zijn onderzoek.
+- STAP 4 De deelnemers weten opnieuw van niets af en mogen naar hun volgende reguliere les / locaal. Wat zij dit keer niet weten is dat het dit keer superwarm zal zijn in de werkruimte.
+- STAP 5 Er wordt gekeken wat de deelnemers doen, wie doet de raam open? wie zit er met tshirt en hoe actief zijn de deelnemers?
+-STAP 6 De Sessiehouder schrijf alles op en neemt deze mee in zijn onderzoek.
+- EINDE
 
 
