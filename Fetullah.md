@@ -79,3 +79,10 @@ ONTWERPEN
 - 18. Zou je beter werken in een smartphone-free ruimte en waarom?
 - 19. Werk je liever met pen en papier of vanuit je laptop/computer?
 - 20. In hoeverre werkt een werkruimte motiverend of demotiverend voor je en waarom?
+
+
+##### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
+
+- 
+
+
