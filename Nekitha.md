@@ -1,13 +1,15 @@
-**## ONTWERPEN:**
+**##ONTWERPEN:**
+
 20 Problematische overgangen:
-1. Op school je werk afmaken > thuis je werk afmaken
-2. Wel internet gebruiken > Geen internet gebruiken
+
+1. Leren voor een tentamen > niet leren voor een tentamen
+2. Wel internet gebruiken > Geen internet gebuiken
 3. Honger > geen honger
 4. Ziek > gezond
 5. Op tijd op school zijn > te laat op school zijn
-6. Openbaar vervoer > Auto
-7. Schrift gebruiken > laptop gebruiken
-8. werken > verder studeren
+6. Wel een laptop > geen laptop
+7. Voorbereiden > niet voorbereiden
+8. Verder studeren > stoppen met studeren
 9. Februari stage lopen > september stage lopen
 10. Telefoon bij je hebben > Telefoon thuis vergeten
 11. Wekker gaat af en opstaan > wekker gaat af en doorheen slapen
