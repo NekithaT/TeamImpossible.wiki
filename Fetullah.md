@@ -79,11 +79,16 @@ ONTWERPEN
 - 18. Zou je beter werken in een smartphone-free ruimte en waarom?
 - 19. Werk je liever met pen en papier of vanuit je laptop/computer?
 - 20. In hoeverre werkt een werkruimte motiverend of demotiverend voor je en waarom?
+- 21. Is een warm of koud werkruimte een belangrijk aspect voor je?
 
 
 ##### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
 
 ##### - Uitzicht
+
+##### - Vragen waar ik antwoord op zoek in deze testcase zijn:
+- Speelt licht een belangrijk rol bij je ideale werkruimte?
+- Wat voor invloed hebben kleuren (muur, wand) op je?
 
 De deelnemers zullen zich in deze testcase bezig houden met alleen uitzicht in een werkruimte, zoals: licht, kleur maar ook wanneer de deelnemers naar buiten kijken.
 - STAP 1
@@ -112,11 +117,23 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 
 
 ##### - Materiaal
+
+##### - Vragen waar ik antwoord op zoek in deze testcase zijn:
+- Welke materiaal zou je niet kunnen missen in je ideale werkruimte?
+- Beschrijf een werkruimte waar je je niet op je gemak voelt?
+
+
+
 - STAP 1 De deelnemers mogen een mini opdracht (maken van een mindmap) uitvoeren in een ruimte met weinig materiaal (denk aan geen stiften, geen papier, weinig zitplaatsen)
 - STAP 2 De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal. De sessiehouder observeert en schrijft tijdens het observeren ook de dingen die opvallen.
 - EINDE
 
 ##### - Werkruimte met geluidsoverlast
+
+##### - Vragen waar ik antwoord op zoek in deze testcase zijn:
+- Ga je voor een rustige werkruimte of kies je voor een ruimte met muziek/radio?
+
+
 - STAP 1 De deelnemers mogen werken in een werkruimte. 
 - STAP 2 De test is dat er heel hard muziek gedraaid wordt in de locaal daarnaast de deelnemers weten hier nog niets van.
 - STAP 3 De deelnemers worden geobserveerd en er wordt op deze manier geanalyseerd hoelang de deelnemers dit volhouden, wat zij er over denken, of er iemand is die gaat vragen of de muziek zachter kan etc.
@@ -124,6 +141,12 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 - EINDE
 
 ##### - Geen internet
+
+##### - Vragen waar ik antwoord op zoek in deze testcase zijn:
+- Welke materiaal zou je niet kunnen missen in je ideale werkruimte?
+- Zou je beter werken in een smartphone-free / internet0free ruimte en waarom?
+
+
 - STAP 1 De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. Aan een opdracht waar eigenlijk wel internet nodig is.
 - STAP 2 Iemand observeert de hele groep en kijkt hoe de hele groep zich ergert aan de werkruimte zonder internet.
 - STAP 3 Hierna mag de hele groep aan de slag met internet en smartphone. 
@@ -131,6 +154,11 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 
 
 ##### - WARM - KOUD
+
+
+##### - Vragen waar ik antwoord op zoek in deze testcase zijn:
+- Is een warm of koud werkruimte een belangrijk aspect voor je?
+
 - STAP 1 De deelnemers weten van niets af en mogen naar hun reguliere les / locaal. Wat zij niet weten is dat het superkoud zal zijn in de werkruimte.
 - STAP 2 Er wordt gekeken wat de deelnemers doen, wie blijven er met jas zitten, wie doen halverwege zijn jas weer aan? wie klaagt er? Zijn ze niet meer zo geconcentreerd?
 - STAP 3 De sessiehouder schrijft alles op en neemt deze mee in zijn onderzoek.
