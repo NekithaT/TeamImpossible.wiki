@@ -1,5 +1,28 @@
 **##ONTWERPEN:**
 
+Comfortabele werkruimte > oncomfortabele werkruimte:
+
+1. Wat is jou huidige werkruimte op school?
+2. Wat zijn de problemen met jou huidige werkruimte op school?
+3. Wat is er goed aan met jou huidige werkruimte op school?
+4. Wat is jou huidige werkruimte thuis?
+5. Wat zijn de problemen met jou huidige werkruimte thuis?
+6. Wat is er goed aan met jou huidige werkruimte thuis?
+7. Wat is jou ideale werkruimte?
+8. Werk je liever thuis of op school?
+9. Na school ga je gelijk naar huis of maak je je opdracht af op school?
+10. Is er genoeg werkruimte bij jou op school?
+11. Is er genoeg voorzieningen bij jou opschool bijvoorbeeld stopcontacten voor laptop of printers?
+12. Werk je liever alleen of in een groep?
+13. Wat heb je altijd bij je wanneer je naar school gaat?
+14. Werk je behalve school en thuis ook ergens anders? Zo ja waarom?
+15. Als je alleen moet werken wil je liever een gezamelijke werkruimte of individuele werkruimte?
+16. Waar kan jij niet zonder in een werkruimte?
+17. Gebruik jij alleen je laptop tijdens het werken of ook papier en stiften etc.?
+18. Gebruik jij achtergrondmuziek tijdens het werken?
+19. Raak jij vaak ongemotiveerd door jou werkruimte op school? zo ja waarom?
+20. Vind jij het fijn om op andere locaties te werken tijdens school? 
+
 20 Problematische overgangen:
 
 1. Leren voor een tentamen > niet leren voor een tentamen
