@@ -58,3 +58,26 @@ ONTWERPEN
 - 20. Snoozen, niet snoozen
 
 
+##### Vragen aan de doelgroep
+- 1.Hoe ziet je ideale werkruimte er uit?
+- 2.In wat voor werkruimte zou je op school beter kunnen werken?
+- 3.Welke materiaal zou je niet kunnen missen in je ideale werkruimte?
+- 4.Wat voor invloed hebben kleuren (muur, wand) op je?
+- 5.Ga je meer voor een persoonlijke werkruimte of ruimte voor teams en waarom?
+- 6.Wat voor soort tafels, bureaustoelen zouden jouw het meest op je gemak stellen?
+- 7.Speelt uitzicht een belangrijk rol?
+- 8.Beschrijf een werkruimte waar je je niet op je gemak voelt?
+- 9. In welke situaties werk je beter?
+- 10. Ga je voor een rustige werkruimte of kies je voor een ruimte met muziek/radio?
+- 11. 
+- 12.
+- 13.
+- 14.
+- 15.
+- 16.
+- 17.
+- 18.
+- 19.
+- 20. 
+
+
