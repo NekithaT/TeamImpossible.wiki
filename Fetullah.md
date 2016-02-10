@@ -76,6 +76,6 @@ ONTWERPEN
 - 15. In wat voor werkruimte zou je thuis beter kunnen werken?
 - 16. Wat voor verschillen zie je in je ideale werkruimte thuis en op school?
 - 17. Wat voor overeenkomsten zie je in je ideale werkruimte thuis en op school?
-- 18. 
+- 18. Zou je beter werken in een smartphone-free ruimte en waarom?
 - 19. 
 - 20. 
