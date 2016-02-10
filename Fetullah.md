@@ -73,9 +73,9 @@ ONTWERPEN
 - 12. Noem alle benodigheden die je nodig hebt in je werkruimte?
 - 13. Speelt licht een belangrijk rol bij je ideale werkruimte?
 - 14. Zou je fijner werken in een werkruimte met planten? 
-- 15. 
-- 16. 
-- 17. 
+- 15. In wat voor werkruimte zou je thuis beter kunnen werken?
+- 16. Wat voor verschillen zie je in je ideale werkruimte thuis en op school?
+- 17. Wat voor overeenkomsten zie je in je ideale werkruimte thuis en op school?
 - 18. 
 - 19. 
 - 20. 
