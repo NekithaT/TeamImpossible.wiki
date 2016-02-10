@@ -50,7 +50,7 @@ een verschijnsel dat door de hersenen opgemerkt wordt.
 - 13. Op tijd, niet op tijd
 - 14. Snoozen, niet snoozen
 - 15. Goede lesrooster, Slechte lesrooster
-- 16. 
+- 16. Snelle laptop, Trage laptop
 - 17. 
 - 18. 
 - 19. 
