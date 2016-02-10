@@ -112,4 +112,17 @@ ________________________________________________________________________________
 
 __________________________________________________________________________________________________________________________
 **Algorithme voor testcase**
+
+Flow 1: Laddering interview 
+ Een interview waar bij er diep word ingegaan op bepaalde knel of interessante punten. 
+Dit is een goed onderzoek om de kern waardes van bepaalde handelingen te achter halen. Zo krijg je een beter beeld van wat de doelgroep belangrijk vind. 
+Het interview Start met een rustige kennis maken en een paar makkelijke en oppervlakkige vragen die steeds dieper en dieper gaan. De test duurt ongeveer 30 min.  
+  
+Benodigheden voor deze test: 
+•	Standaard vragen lijst? 
+•	Opneemaparatuur 
+•	Pen en papier voor aantekingen 
+•	Rustige locatie waar de testpersoon zich op ze gemak voelt
+
+
  
