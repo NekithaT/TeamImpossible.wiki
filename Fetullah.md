@@ -83,9 +83,38 @@ ONTWERPEN
 
 ##### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
 
-- Licht en kleur
+- Uitzicht
+
+De deelnemers zullen zich in deze testcase bezig houden met alleen uitzicht in een werkruimte, zoals: licht, kleur maar ook uitzicht wanneer de deelnemers naar buiten kijken.
+- STAP 1
+De deelnemers krijgen een korte intro en mogen plaats nemen in de werkruimte.
+
+- STAP 2 A
+De deelnemers mogen nu 2-3 minuten lang de ruimte observeren met de nadruk op licht.
+
+- STAP 2 B
+De deelnemers mogen na het observeren opschrijven wat ze hinderend vinden en of juist goed vinden aan de lichtinval wat betreft ideale en of geen ideale werkruimte.
+
+- STAP 4 A
+De deelnemers mogen nu 2-3 minuten lang de ruimte observeren met de nadruk op kleuren. (kleur muren, plafond, tafels, stoelen)
+
+- STAP 4 B 
+De deelnemers mogen na het observeren opschrijven wat ze hinderend vinden en of juist goed vinden aan de kleuren.
+
+- STAP 5 
+De deelnemers mogen 2-3 min uit het raam kijken.
+
+- STAP 5 B
+De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk vinden en of juist goed vinden.
+
+
+ 
+
+
 - Materiaal
 - Internetvrije ruimte
+- Muziek
+- 
 
 
 
