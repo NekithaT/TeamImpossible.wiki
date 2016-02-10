@@ -85,7 +85,7 @@ ONTWERPEN
 
 ##### - Uitzicht
 
-De deelnemers zullen zich in deze testcase bezig houden met alleen uitzicht in een werkruimte, zoals: licht, kleur maar ook uitzicht wanneer de deelnemers naar buiten kijken.
+De deelnemers zullen zich in deze testcase bezig houden met alleen uitzicht in een werkruimte, zoals: licht, kleur maar ook wanneer de deelnemers naar buiten kijken.
 - STAP 1
 De deelnemers krijgen een korte intro en mogen plaats nemen in de werkruimte.
 
