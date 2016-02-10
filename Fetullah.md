@@ -69,15 +69,13 @@ ONTWERPEN
 - 8. Beschrijf een werkruimte waar je je niet op je gemak voelt?
 - 9. In welke situaties werk je beter?
 - 10. Ga je voor een rustige werkruimte of kies je voor een ruimte met muziek/radio?
-- 11. 
-- 12.
-- 13.
-- 14.
-- 15.
-- 16.
-- 17.
-- 18.
-- 19.
+- 11. In welke werkruimtes kan je echt niet werken?
+- 12. Noem alle benodigheden die je nodig hebt in je werkruimte?
+- 13. Speelt licht een belangrijk rol bij je ideale werkruimte?
+- 14. Zou je fijner werken in een werkruimte met planten? 
+- 15. 
+- 16. 
+- 17. 
+- 18. 
+- 19. 
 - 20. 
-
-
