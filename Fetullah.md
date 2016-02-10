@@ -32,12 +32,12 @@ Gewaarwording
 een verschijnsel dat door de hersenen opgemerkt wordt.
 
 
-- ONTWERPEN
+ONTWERPEN
 
 ##### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens
 
 
-- 01. Wel internet,  Geen internet
+- 01. Toegang tot internet,  Geen toegang tot internet
 - 02. Uitslapen, Niet kunnen uitslapen
 - 03. Duidelijke lessen,  vage lessen
 - 04. Genoeg schoolmateriaal, Geen schoolmateriaal
@@ -54,7 +54,7 @@ een verschijnsel dat door de hersenen opgemerkt wordt.
 - 15. Goede lesrooster, Slechte lesrooster
 - 16. Snelle laptop, Trage laptop
 - 17. Warme locaal, Koude locaal
-- 18. 
+- 18. Hard werken, Niet werken
 - 19. 
 - 20.  
 
