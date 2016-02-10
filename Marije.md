@@ -17,3 +17,8 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 5. Ze kunnen reageren als ze beide een obstakel naderen. 
 
 **Video van paradox: toepasbaarheid menselijke maat op drones**
+
+**Ontwerpuitdagingen, vragen, testontwerp**
+overgang van slapen naar opstaan 
+
+ 
