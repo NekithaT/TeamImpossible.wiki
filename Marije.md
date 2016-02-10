@@ -64,7 +64,48 @@ ________________________________________________________________________________
  
 * overgang van niet scrum techniek gebruiken naar wel scrum gebruiken   
 
-20 vragen 
+10 vragen huidige situatie 
 
-1. Heb je 
+1. Welke emotie roepen de huidige lokalen op bij je? 
+
+2. Hoe zien de huidige locaties er nu uit?
+
+3. Zijn er genoeg voorzieningen op school? 
+
+4. Zijn er genoeg computers met software programma's die je nodig heb?
+
+5. Zijn er genoeg werkplekken?
+
+6. Zijn er genoeg printers? 
+
+7. Zijn er genoeg rust/relax plekken op school? 
+
+8. Zijn de locaties schoon?  
+
+9. Is het rustige in de huidige locaties?   
+
+10. Kan je goed concentreren of studeren op de locaties. 
+
+
+10 vragen gewenste situatie 
+
+1. Hoe ziet jou gewenste werk/leer situatie er uit? 
+
+2. Hoe ziet jou ideale werkplek er uit? 
+
+3. Wat is volgens jou een oncomfortabel omgeving? 
+
+4. Wat zijn voor jou de meeste belangrijkste elementen om rustige te kunnen leren, werken of informatie te kunnen vergaren? 
+
+5. Hoe voel je als je als je in een comfortabele omgeving zit? 
+
+6. Welke spullen zijn essentiale voor jou om goed te kunnen werken? 
+
+7. Waarom heb je die spullen nodig? 
+
+8. Probeer je ook locaties te vinden die meer voldoen aan jouw eisen? 
+
+9. Leer/werk je liever thuis of ergens anders? zo ja waar dan?  
+
+10. Wat is het belangrijkste voor jou om te leren?      
  
