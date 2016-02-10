@@ -112,10 +112,11 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 
 
 ##### - Materiaal
-- De deelnemers mogen een mini opdracht (maken van een mindmap) uitvoeren in een ruimte met weinig materiaal (denk aan geen stiften, geen papier, weinig zitplaatsen)
-- De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal. De sessiehouder observeert en schrijft tijdens het observeren ook de dingen die opvallen.
+- STAP 1 De deelnemers mogen een mini opdracht (maken van een mindmap) uitvoeren in een ruimte met weinig materiaal (denk aan geen stiften, geen papier, weinig zitplaatsen)
+- STAP 2 De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal. De sessiehouder observeert en schrijft tijdens het observeren ook de dingen die opvallen.
+- EINDE
 
-##### - Muziek of rustig
+##### - Werkruimte met geluidsoverlast
 - STAP 1 De deelnemers mogen werken in een werkruimte. 
 - STAP 2 De test is dat er heel hard muziek gedraaid wordt in de locaal daarnaast de deelnemers weten hier nog niets van.
 - STAP 3 De deelnemers worden geobserveerd en er wordt op deze manier geanalyseerd hoelang de deelnemers dit volhouden, wat zij er over denken, of er iemand is die gaat vragen of de muziek zachter kan etc.
