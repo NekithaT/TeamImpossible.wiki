@@ -83,7 +83,7 @@ ONTWERPEN
 
 ##### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
 
-- Uitzicht
+##### - Uitzicht
 
 De deelnemers zullen zich in deze testcase bezig houden met alleen uitzicht in een werkruimte, zoals: licht, kleur maar ook uitzicht wanneer de deelnemers naar buiten kijken.
 - STAP 1
@@ -108,13 +108,16 @@ De deelnemers mogen 2-3 min uit het raam kijken.
 De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk vinden en of juist goed vinden.
 
 
- 
+
+##### - Materiaal
+- De deelnemers mogen een mini opdracht (maken van een mindmap) uitvoeren in een ruimte met weinig materiaal (denk aan geen stiften, geen papier, weinig zitplaatsen)
+- De deelnemers wordt gevraagd hoe zij zich voelden op het moment dat ze zo een werkruimte in gingen en met het opdracht moesten beginnen. Dit schrijven zij dit keer op in een werkruimte met alle nodige materiaal.
+
+##### - Muziek of rustig
+De deelnemers mogen werken in een werkruimte. De test is dat er heel hard muziek gedraaid wordt in de locaal daarnaast. De deelnemers worden geobserveerd en er wordt op deze manier geanalyseerd. Hoelang de deelnemers dit volhouden, wat zij er over denken, of er iemand is die gaat vragen of de muziek zachter kan etc.
 
 
-- Materiaal
-- Internetvrije ruimte
-- Muziek
-- 
-
+##### - Geen internet
+De deelnemers wordt gevraagd om 25 minuten lang zonder internet en smartphones te werken. Iemand observeert de hele groep en kijkt wie er in die 25 minuten behoefte heeft aan internet en of zijn smartphone.
 
 
