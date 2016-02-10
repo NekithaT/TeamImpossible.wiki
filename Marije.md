@@ -108,4 +108,8 @@ ________________________________________________________________________________
 9. Leer/werk je liever thuis of ergens anders? zo ja waar dan?  
 
 10. Wat is het belangrijkste voor jou om te leren?      
+
+
+__________________________________________________________________________________________________________________________
+**Algorithme voor testcase**
  
