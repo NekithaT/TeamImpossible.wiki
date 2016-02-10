@@ -39,7 +39,7 @@ een verschijnsel dat door de hersenen opgemerkt wordt.
 - 02. Uitslapen, Niet kunnen uitslapen
 - 03. Duidelijke lessen,  vage lessen
 - 04. Genoeg schoolmateriaal, Geen schoolmateriaal
-- 05. Honger , Geen honger
+- 05. Honger, Geen honger
 - 06. Volle batterij, Lege batterij
 - 07. Laptop meenemen, Laptop thuis vergeten
 - 08. Geld bij, Geen geld bij
@@ -51,7 +51,7 @@ een verschijnsel dat door de hersenen opgemerkt wordt.
 - 14. Snoozen, niet snoozen
 - 15. Goede lesrooster, Slechte lesrooster
 - 16. Snelle laptop, Trage laptop
-- 17. 
+- 17. Warme locaal, Koude locaal
 - 18. 
 - 19. 
 - 20.  
