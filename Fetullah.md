@@ -1,4 +1,4 @@
-### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
+## Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
 - Een drone is niet in staat om het zelfde te ervaren en te beoordelen als een mens. Emoties zijn niet van toepassing. (Perceptie)
 - Alles wat een Drone doet is vooraf geprogrammeerd.
