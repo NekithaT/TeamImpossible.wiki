@@ -1,10 +1,10 @@
-**TESTEN**
+#**TESTEN**
 
 een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
 ***
 
-**ANALYSE:**
+##**ANALYSE:**
 **Vijf aspecten waarin menselijke maat niet van toepassing is op drones.**
 - Mensen kunnen beelden anders waarnemen met behulp van vormen en kleuren. 
 - Mensen kunnen emoties tonen, drone niet. 
@@ -23,9 +23,9 @@ een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld i
 
 ***
 
-**##ONTWERPEN:**
+#**ONTWERPEN:**
 
-20 Problematische overgangen:
+**20 Problematische overgangen:**
 
 1. Leren voor een tentamen > niet leren voor een tentamen
 2. Wel internet gebruiken > Geen internet gebuiken
@@ -49,7 +49,7 @@ een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld i
 20. Goed plannen > slecht plannnen
 
 
-Vragen over comfortabele werkruimte -> oncomfortabele werkruimte:
+**Vragen over comfortabele werkruimte -> oncomfortabele werkruimte:**
 
 1. Wat is jou huidige werkruimte op school?
 2. Wat zijn de problemen met jou huidige werkruimte op school?
@@ -74,31 +74,44 @@ Vragen over comfortabele werkruimte -> oncomfortabele werkruimte:
 
 **5 Flows:**
 
-1e flow: Ideale werkdag.
-Sessie waarin per student verteld hoe zijn ideale werkdag eruit ziet.
-Tijdens het beschrijven zal er gevraagd worden waarom die de bepaalde keuzes maakt.
+_1e flow: Ideale werkdag._
+- Een sessie van een groep met 5 studenten
+- Elk student vragen of zij hun ideale werkdag willen omschrijven.
+- Na het beschrijven zal er een aantal vragen zijn naar aanleiding van hun ideale werkdag.
+ - Wat is jou ideale werkruimte?
+ - Waar kan jij niet zonder in een werkruimte?
+- Na de sessie ga je reflecteren wat de studenten met elkaar gemeen hebben en wat niet.
 
-2e flow: Discussie.
-Een stelling bedenken bijvoorbeeld mijn ideale werkruimte is op school?
-Daarin 2 groepen studenten en zij gaan discussiëren waarom wel of niet.
+Doormiddel te vragen wat hun ideale werkdag kan je inzicht hebben wat hun wensen zijn.
 
-3e flow: Ideale sfeer.
-Een sessie waarin studenten hun ideale sfeer maken op een A3 met behulp van afbeeldingen, kleuren en woorden.
+_2e flow: Discussie._
+- Een stelling bedenken bijvoorbeeld "mijn ideale werkruimte is op school?"
+- Een sessie van een groep groep samen met min. 6 studenten.
+- Studenten verdelen in 2 groepen.
+- Stelling vertellen aan de studenten
+- De 2 groepen laten discussiëren.
 
-4e flow: Interview
-Een interview houden over comfortabele en oncomfortabele werkruimte?
+Doormiddel van een discussie kan je inzicht hebben waar ze willen werken.
 
-5e flow: Situatie creëren
-Je creeert een werkruimte voor de studenten en geeft hun een aantal opdrachten.
-Wanneer ze met de opdrachten bezig zijn, ga jij het sfeer anders maken.
+_3e flow: Ideale sfeer._
+- Benodigheden verzamelen: Tijdschriften, stiften, kleuren, a3 papieren
+- Een sessie van een groep met 5 studenten
+- Laat de studenten met behulp van tijdschriften, stiften, etc. hun ideale sfeer maken op een A3
 
-Door middel van bijvoorbeeld:
-- Ruimte koud maken door raam open te maken
-- Daarna juist verwarming aan doen en warm laten worden
-- Achtergrond muziek laten afspelen
-- Rustige omgeving creëren
-- Drukke omgeving creëren
-- Weinig licht
-- Veel licht
-etc.
+_4e flow: Interview._
+- Vragen verzinnen voor de interview over comfortabele en oncomfortabele werkruimte?
+- Interview houden met min. 5 studenten
+-
 
+_5e flow: Situatie creëren._
+- Je creeert een werkruimte voor de studenten en geeft hun een aantal random opdrachten.
+- Wanneer ze met de opdrachten bezig zijn, ga jij het sfeer anders maken.
+- Door middel van bijvoorbeeld:
+  - Ruimte koud maken door raam open te maken
+  - Daarna juist verwarming aan doen en warm laten worden
+  - Achtergrond muziek laten afspelen
+  - Rustige omgeving creëren door hun alleen te laten werken
+  - Drukke omgeving creëren door meerdere studenten te laten werken en de overige studenten laten doen wat ze willen  
+    bijvoorbeeld te praten
+  - Weinig licht
+  - Veel licht
