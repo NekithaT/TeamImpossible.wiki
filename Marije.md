@@ -20,6 +20,8 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 
 **Ontwerpuitdagingen, vragen, testontwerp**
 
+20 overgangen  
+
 * overgang van slapen naar opstaan 
 
 * overgang van wel een mobiel geen mobiel 
@@ -57,6 +59,10 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 * overgang van wel autorijden naar niet uitrijden 
 
 * overgang van niet opleiding afronden (CMD) naar wel opleiding afronden (CMD) 
-*   
+ 
 * overgang van niet scrum techniek gebruiken naar wel scrum gebruiken   
+
+20 vragen 
+
+1. Heb je 
  
