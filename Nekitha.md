@@ -24,7 +24,6 @@
 20. Goed plannen > slecht plannnen
 
 
-
 **ANALYSE:**
 **Vijf aspecten waarin menselijke maat niet van toepassing is op drones.**
 - Mensen kunnen beelden anders waarnemen met behulp van vormen en kleuren. 
