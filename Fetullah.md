@@ -136,7 +136,7 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 - STAP 3 De sessiehouder schrijft alles op en neemt deze mee in zijn onderzoek.
 - STAP 4 De deelnemers weten opnieuw van niets af en mogen naar hun volgende reguliere les / locaal. Wat zij dit keer niet weten is dat het dit keer superwarm zal zijn in de werkruimte.
 - STAP 5 Er wordt gekeken wat de deelnemers doen, wie doet de raam open? wie zit er met tshirt en hoe actief zijn de deelnemers?
--STAP 6 De Sessiehouder schrijf alles op en neemt deze mee in zijn onderzoek.
+- STAP 6 De Sessiehouder schrijf alles op en neemt deze mee in zijn onderzoek.
 - EINDE
 
 
