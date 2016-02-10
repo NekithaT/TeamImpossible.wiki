@@ -1,4 +1,6 @@
-#### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
+ANALYSEREN
+
+##### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
 - Een drone is niet in staat om het zelfde te ervaren en te beoordelen als een mens. Emoties zijn niet van toepassing. (Perceptie)
 - Alles wat een Drone doet is vooraf geprogrammeerd.
@@ -9,14 +11,14 @@
 - Een drone kan niet voelen
 - Een Edison heeft sensoren kan aan en uit gezet worden.
 
-### Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
+##### Beschrijf aspecten waarin menselijke maat wel van toepassing is op drones
 - Drones kunnen net als mensen een prikkeling krijgen bij bepaalde zintuigen zoals: zien, horen. Zo kunnen drones anders reageren wanneer ze bijv. iets zien (donker kleur/lichterkleur (Gewaarwording)
 - Een drone kan zich verplaatsen.
 - Een drone is in staat 
 - Drones kunnen bepaalde elementen in hun omgeving waarnemen.
 
 
-### reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
+##### reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
 Perceptie
 Hoe we iets waarnemen
@@ -32,7 +34,7 @@ een verschijnsel dat door de hersenen opgemerkt wordt.
 
 - ONTWERPEN
 
-### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens
+##### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens
 
 
 - 01. Wel internet,  Geen internet
