@@ -17,9 +17,13 @@ een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld i
 - Drones en mens kunnen beide zintuigen gebruiken. Bv: Horen en zien.
 - Drones en mens kunnen beide zich verplaatsen.
 - Drones en mens kunnen beide meten en registreren.
+- Drones en mens kunnen beide commando's volgen.
  
 **Het verschil tussen perceptie en gewaarwording**
+Bij gewaarwording gebruik je daarvoor je zintuigen dus wanneer je iets ziet, ruikt, proeft, hoort en voelt. Maar ieder persoon kan bijvoorbeeld een schilderij anders interpreteren en dat is perceptie. Dus wanneer 2 personen naar een schilderij kijkt, zien zij allebei hetzelfde (gewaarwording). Maar zij kunnen misschien allebei het anders interpreteren (perceptie).
 
+**Video op paradox**
+Wij hebben 2 video gemaakt waarin bij de 1e video over wat mens en Q Edison allebei kunnen. Bij de 2e video is wat de Q Edison niet kan. Ik heb opgemerkt dat een persoon zijn gedachte veranderen en onvoorspelbare bewegingen doen. Maar een Q Edison doet waar voor hij geprogammeerd is. 
 
 ***
 
@@ -100,8 +104,8 @@ _3e flow: Ideale sfeer._
 
 _4e flow: Interview._
 - Vragen verzinnen voor de interview over comfortabele en oncomfortabele werkruimte?
-- Interview houden met min. 5 studenten
--
+- Interview houden met min. 5 studenten.
+- 
 
 _5e flow: Situatie creëren._
 - Je creeert een werkruimte voor de studenten en geeft hun een aantal random opdrachten.
