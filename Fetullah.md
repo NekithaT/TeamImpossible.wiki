@@ -183,7 +183,7 @@ ________________________________________________________________________________
 Week 2 TESTEN
 
 - Nominal Scale
-Bevat variabelen waar de orde van de units niet belangrijk zijn
+-Bevat variabelen waar de orde van de units niet belangrijk zijn
 - Ordinal Scale
 De verschillen tussen de units zijn niet belangrijk
 - Interval Scale
