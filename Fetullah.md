@@ -20,17 +20,13 @@ ANALYSEREN
 
 ##### reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
-Perceptie
-Hoe we iets waarnemen
+Het verschil tussen perceptie en gewaarwording is dat bij perceptie ieder het gene wat zij zien anders kunnen interpreteren ookal zien ze het zelfde. Een goed voorbeeld hiervan is hoe een arts kijkt naar rontgen foto's en hoe iemand er naar kijkt zonder verstand van rontgen foto's. Bij gewaarwording worden de zintuigen geprikkeld en gebruikt: zien, ruiken, proeven, horen en voelen. Dus een arts kan met zijn patient kijken naar een rontgenfoto waar ze beiden het zelfde zien gewaarwording) Maar beiden zullen er iets anders in zien ze interpreteren het anders (perceptie).
 
-Bij het waarnemen proberen we het gene te verstaan en te interpreteren. 
+##### Individuele intro video op paradox
 
+Video op paradox Wij hebben 2 video gemaakt waarin bij de 1e video over wat mens en Q Edison allebei kunnen. Bij de 2e video is wat de Q Edison niet kan. Ik heb opgemerkt dat een persoon zijn gedachte veranderen en onvoorspelbare bewegingen doen. Maar een Q Edison doet waar voor hij geprogammeerd is.
 
-
-
-Gewaarwording
-een verschijnsel dat door de hersenen opgemerkt wordt.
-
+Als team hebben we 2 video's gemaakt waarin we eerst een belangrijk voorbeeld lieten zien van wat de mens en Q Edison allebei kunnen. In onze 2e filmpje hebben we iets gemaakt wat de Edison niet kan doen wat wij mensen wel kunnen. (filmpjes onder wiki pagina video's).
 _________________________________________________________________________________________________________________
 ONTWERPEN
 
