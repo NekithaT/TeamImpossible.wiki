@@ -105,7 +105,6 @@ _3e flow: Ideale sfeer._
 _4e flow: Interview._
 - Vragen verzinnen voor de interview over comfortabele en oncomfortabele werkruimte?
 - Interview houden met min. 5 studenten.
-- 
 
 _5e flow: Situatie creëren._
 - Je creeert een werkruimte voor de studenten en geeft hun een aantal random opdrachten.
