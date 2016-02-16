@@ -130,6 +130,10 @@ Kies een rustige locatie uit waar de test persoon zich thuis voelt. De gewenste 
 
 **RELIABILITY & VALIDITY That's the QUESTION**
 
+Breng de volgende begrippen visueel in kaart: 
+Betrouwbaarheid / Validiteit / Reproduceerbaarheid / Meetschalen / Kwalitatieve variabelen: Nominale schaal vs. Ordinale schaal / Kwantitatieve variabelen: Intervalschaal vs. Ratioschaal
+
+
 
 
 
