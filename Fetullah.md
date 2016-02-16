@@ -1,3 +1,6 @@
+Week 1 TESTEN
+_________________________________________________________________________________________________________________
+
 Week 1 ANALYSEREN
 
 ##### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
