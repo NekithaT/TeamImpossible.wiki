@@ -32,3 +32,13 @@ Perceptie is waarneming in de breedste zin van het woord terwijl gewaarwording t
 ##video van paradox: toepasbaarheid menselijke maat op drones #8
 
 Eigenlijk hadden we al een hypothese voordat we de opdracht kregen om deze te testen. Ging goed. (Y) 
+
+
+##RELIABILITY & VALIDITY That's the QUESTION #17
+
+Maak de beschrijving / reflectie m.b.t wat volgens jouw de basis elementen zijn van
+een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare
+kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaal.
+
+Bij een gedragsexperiment is het belangrijk dat je testresultaten valide en 
+
