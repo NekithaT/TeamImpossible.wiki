@@ -192,4 +192,7 @@ De ratio is niet belangrijk
 Bij de ratio scale is alles van belang
 order, verschillen en ratio
 
+Week 2 ANALYSEREN
+
+_________________________________________________________________________________________________________________
 
