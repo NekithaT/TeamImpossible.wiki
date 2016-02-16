@@ -1,4 +1,6 @@
 Week 1 TESTEN
+
+##### indiviueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 _________________________________________________________________________________________________________________
 
 Week 1 ANALYSEREN
