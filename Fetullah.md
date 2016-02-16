@@ -182,3 +182,14 @@ ________________________________________________________________________________
 
 Week 2 TESTEN
 
+- Nominal Scale
+Bevat variabelen waar de orde van de units niet belangrijk zijn
+- Ordinal Scale
+De verschillen tussen de units zijn niet belangrijk
+- Interval Scale
+De ratio is niet belangrijk
+- Ratio Scale
+Bij de ratio scale is alles van belang
+order, verschillen en ratio
+
+
