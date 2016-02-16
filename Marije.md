@@ -126,5 +126,11 @@ Zorg dat je het op neem apparatuur goed geluid kan opvangen zodat je later nog k
 Kies een rustige locatie uit waar de test persoon zich thuis voelt. De gewenste situatie is thuis bij de respondent. Ondervraag minimaal 3 mensen en maximaal 6. Loop alle vragen door en maak aantekeningen tijdens het gesprek, maar verlies niet de aandacht van de respondent.   
 
 
+--------------------------------------------------------------------------------------------------------------------------
+
+**RELIABILITY & VALIDITY That's the QUESTION**
+
+
+
 
  
