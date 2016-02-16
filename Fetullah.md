@@ -1,4 +1,4 @@
-ANALYSEREN
+Week 1 ANALYSEREN
 
 ##### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
@@ -28,7 +28,7 @@ Video op paradox Wij hebben 2 video gemaakt waarin bij de 1e video over wat mens
 
 Als team hebben we 2 video's gemaakt waarin we eerst een belangrijk voorbeeld lieten zien van wat de mens en Q Edison allebei kunnen. In onze 2e filmpje hebben we iets gemaakt wat de Edison niet kan doen wat wij mensen wel kunnen. (filmpjes onder wiki pagina video's).
 _________________________________________________________________________________________________________________
-ONTWERPEN
+Week 1 ONTWERPEN
 
 ##### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
 
@@ -165,9 +165,11 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 
 _________________________________________________________________________________________________________________
 
-PROTOTYPEN
+Week 1 PROTOTYPEN
 
 
 
 _________________________________________________________________________________________________________________
+
+Week 2 TESTEN
 
