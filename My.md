@@ -16,3 +16,57 @@ _**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones 
 
 _**Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?**_
 
+20 mogelijke en onmogelijke problematische overgangen in het leven van een student
+
+1. Beschikbare werkruimte, geen beschikbare werkruimte
+2. Docent aanwezig, docent ziek
+3. Kantine open, kantine gesloten 
+4. Roosterwijziging op tijd doorgeven, roosterwijziging te laat vermelden
+5. Op tijd op school, te laat op school door vertraging OV
+6. Lesstof wordt begrepen, de lesstof wordt niet helder uitgelegd
+7. Stopcontact aanwezig, kan geen gebruik maken van stroom 
+8. Bruikbare feedback, feedback waar je niets aan hebt
+9. Werkende printers, defecte printers
+10. Werkende lift, kapotte lift
+11. Cijfers op tijd ingevoerd, cijfers te laat ingevoerd
+12. Voldoende, onvoldoende
+13. Koud lokaal, warm lokaal
+14. Fris en actief, moe en lui 
+15. Interessante vak, vervelend vak
+16. Luidruchtig omgeving, rustige omgeving
+17. Genoeg stoelen, te weinig stoelen
+18. Docent verstaan, docent niet te verstaan
+19. Hoorcollege, werkcollege
+20. Beschikbare computers, computers bezet
+
+
+Vragen
+
+1. Hoe ziet je ideale werkruimte eruit?
+2. Hoe kunnen de werkruimtes op school zo ingericht worden zodat de student liever op school werkt dan thuis?
+3. Welke voorzieningen moeten er aanwezig zijn om goed te kunnen werken/studeren?
+4. Wat voor sfeer moet de werkomgeving uitstralen?
+5. Heb je liever gesloten werkruimtes of open werkruimtes en waarom?
+6. Vind je dat de werkruimtes ook beschikbaar moeten zijn voor studenten van andere scholen? Waarom?
+7. Heb je liever een stille werkruimte of een werkruimte waar er overlegd kan worden?
+8. Heb je liever een moderne werkruimte of huiselijke werkruimte en waarom?
+9. Heb je liever één grote werkruimte of meerdere kleine werkruimtes door de school?
+10. Zou je graag een muziekje op de achtergrond willen hebben?
+
+1. Welke ruimte in de school vind je het prettigst om te werken en waarom?
+2. Hoe ziet je werkruimte er thuis uit? 
+3. Wat vind je van de huidige werkruimtes op school?
+4. Werk je wel eens in een lokatie anders dan school of thuis? Waar en waarom?
+
+Testen
+
+
+1. Invulboekje: een boekje met allerlei verschillende opdrachten, waarbij er bij elke opdracht informatie wordt verkregen dat antwoord geeft op een bepaald deelonderwerp/vraag. De opdrachten kunnen bestaan uit invullen van vragen, tekenen, of maken van moodboards. De benodigde materialen bij deze flow zijn papier voor het invulboekje zelf (met de hand of digitaal ontworpen), verschillende schrijfwaren, schaar en lijm. 
+
+2. Eigenwerkruimte ontwerpen: de responent een eigen werkruimte laten ontwerpen en inrichten in de vorm van bijvoorbeeld een kijkdoos. Zo krijg je een beeld van de ideale werkruimte van de respondent en kan je waardes en emoties achterhalen. Voor deze flow zijn de volgende materialen nodig: knutselpapier met verschillende kleuren en patronen, schaar, lijm, kartonnen doos, overige knutselmaterialen. 
+
+3. Ladderingsinterview: informatie achterhalen door middel van het houden van een ladderingsinterview met de respondent. Basisvragen opstellen, als uitgangspunt nemen en daarop dieper ingaan. Door het uitvoeren van deze flow kan je allerlei persoonlijke waardes en emoties naar voren halen. Voor deze flow zijn opgestelde vragen, opneemapparatuur en eventueel papier en pen nodig. 
+
+4. Observering (filmen): de respondent filmen tijdens het uitvoeren van een bepaalde opdracht of bezigheid, zoals studeren in een werkruimte. Voor deze flow is een videoapparatuur nodig.
+
+5. Spel: Ontwerpen van een spel dat te maken heeft met het onderwerp wat je wilt onderzoeken.  Tijdens het spel worden er vragen gesteld of moeten er opdrachten worden uitgevoerd om informatie te achterhalen. 
