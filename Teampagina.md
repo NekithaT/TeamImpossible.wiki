@@ -1,3 +1,5 @@
+
+**Prototype**
 zintuigen Q edison.
 zien
 horen 
@@ -71,3 +73,13 @@ Het kan niet nadenken.
 Het werkt niet als er wat op ligt
 
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
+
+***
+
+**Probleem opdelen**
+
+Beginsituatie: 
+Student komt binnen en voelt zich oncomfortabel in de werkruimte.
+
+Eindsituatie:
+Student voelt zich nu comfortabel in de werkruimte.
