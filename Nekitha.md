@@ -1,10 +1,10 @@
-#**TESTEN**
+#**TESTEN WEEK 1**
 
 een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
 ***
 
-##**ANALYSE:**
+##**ANALYSE WEEK 1:**
 **Vijf aspecten waarin menselijke maat niet van toepassing is op drones.**
 - Mensen kunnen beelden anders waarnemen met behulp van vormen en kleuren. 
 - Mensen kunnen emoties tonen, drone niet. 
@@ -27,7 +27,7 @@ Wij hebben 2 video gemaakt waarin bij de 1e video over wat mens en Q Edison alle
 
 ***
 
-#**ONTWERPEN:**
+#**ONTWERPEN WEEK 1:**
 
 **20 Problematische overgangen:**
 
@@ -118,3 +118,21 @@ _5e flow: Situatie creëren._
     bijvoorbeeld te praten
   - Weinig licht
   - Veel licht
+
+**PROTOTYPEN WEEK 1**
+
+***
+
+**TESTEN WEEK 2**
+
+***
+
+**ANALYSE WEEK 2**
+
+***
+
+**ONTWERPEN WEEK 2**
+
+Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
+
+***
