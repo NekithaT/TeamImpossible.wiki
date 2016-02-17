@@ -81,5 +81,5 @@ welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
 Beginsituatie: 
 Student komt binnen en voelt zich oncomfortabel in de werkruimte.
 
-Eindsituatie:
-Student voelt zich nu comfortabel in de werkruimte.
+Doelsituatie:
+Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel van eten en drinken te kunnen brengen.
