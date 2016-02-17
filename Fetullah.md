@@ -199,3 +199,9 @@ Week 2 ONTWERPEN
 _________________________________________________________________________________________________________________
 
 Week 2 PROTOTYPEN
+
+#####  Per student: identificeer en beschrijf een aanname die je doet
+
+- 1. Studenten hebben geen of weinig tijd.
+- 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
+- 3. Studenten kunnen zich niet concentreren.
