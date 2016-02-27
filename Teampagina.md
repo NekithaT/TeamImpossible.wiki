@@ -83,3 +83,8 @@ Student komt binnen en voelt zich oncomfortabel in de werkruimte.
 
 Doelsituatie:
 Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel van eten en drinken te kunnen brengen.
+
+_________________________________________________________________________________________________________________
+
+![](blob:https%3A//mail.google.com/0bf3a9d9-090d-4a4b-b791-d8a75c608803)
+
