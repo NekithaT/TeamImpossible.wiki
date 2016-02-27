@@ -86,5 +86,4 @@ Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel
 
 _________________________________________________________________________________________________________________
 
-![](blob:https%3A//mail.google.com/0bf3a9d9-090d-4a4b-b791-d8a75c608803)
 
