@@ -1,6 +1,9 @@
+Welkom op mijn persoonlijke logboek, hieronder treft u per onderdeel en week de opdrachten uit de definition of done.
+_________________________________________________________________________________________________________________
+
 Week 1 TESTEN
 
-##### indiviueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
+##### indiviueel: een backbone voor het opstellen van een gecontroleerd experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
 Lorup ipsum
 Lorum ipsum
