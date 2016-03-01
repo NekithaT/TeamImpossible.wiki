@@ -139,12 +139,13 @@ Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo verget
 
 **TESTEN WEEK 3**
 
-Voor het testen hebben wij 3 personen getest waaronder ik. Kunnen studenten zich beter concentreren in een koude of in een warme omgeving. Hierbij lieten we de 3 personen een filmpje laten zien in een koude en warme omgeving. 
+De hypothese
+Wij denken dat studenten bij een warmere omgeving meer onthoudt en dat dus comfortabele werkomgeving geeft.
 
-Behalve de temperatuur moest alles hetzelfde zijn. Dus 3 personen keken op hetzelfde laptop met dezelfde oordopjes zodat ze niet gestoord konden worden. Wel waren er 2 verschillende soorten filmpjes 1 voor de koude en 1 voor de warme omgeving zodat ze niet beinvloed worden. Wij dachten als ze hetzelfde filmpje zouden kijken dat ze bij de tweede keer meer zou onthouden. Het hele proces gaan wij filmen en daarna analyseren wat ze hebben onthouden.
+De bedoeling is hoeveel ze kunnen onthouden in een filmpje. Wat gaat veranderen is de temperatuur. Ze gaan een filmpje kijken in een koude omgeving en in een warme omgeving. Wat hetzelfde blijft is de laptop die ze gebruiken en oordopjes omdat het kan zijn dat geluid een ruis kan veroorzaken. Het hele proces gaan wij filmen en daarna analyseren wat ze hebben onthouden.
 
 Resultaten:
-Er was een duidelijke conclusie. Bij de eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
+Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
 
 Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
 
