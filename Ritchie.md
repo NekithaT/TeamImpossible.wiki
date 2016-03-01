@@ -69,3 +69,18 @@ Onze bevindingen zijn dat al de testpersonen meer onthielden van de video in de 
 **Verslaglegging**
 
 We hebben onze test opgenomen op video
+
+**Variabelen**
+
+independant variable
+behaaglijkheid van de ruimte
+
+dependant variable
+Hoeveelheid details onthouden
+
+constant variable
+Laptop
+oortjes
+lengte trailers
+trailer genre
+de testpersonen
