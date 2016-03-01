@@ -217,6 +217,14 @@ ________________________________________________________________________________
 
 **Week 3 TESTEN**
 
+Omdat ons conceptidee van vorig week het vervoeren van eten/drinken van a naar b (direct naar werkruimte) moeilijk te realiseren is en technisch gezien niet te testen is. Hebben we ons concept aangepast.
+
+Als team hebben we wel nog steeds gekozen om van oncomfortabele werkruimte naar comfortabele werkruimte te gaan.
+In ons nieuwe concept die we in de eerste les testen van week 3 hebben bedacht is:
+Koude werkruimte tot ---> warme werkruimte.
+
+De test die we uitgevoerd hebben heeft hier dan ook direct mee te maken. Zo hebben we filmpjes afgespeeld in een koud en warme ruimte en geobserveerd hoe de deelnemers zich in die situaties focusten op het filmpje. Zie hieronder de resultaten uit de test.
+
 ##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
 - We hebben een test uitgevoerd een in een koude ruimte en een in een warme ruimte.
