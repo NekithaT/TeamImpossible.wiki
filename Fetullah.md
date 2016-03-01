@@ -1,7 +1,7 @@
 Welkom op mijn persoonlijke logboek, hieronder treft u per onderdeel en week de opdrachten uit de definition of done.
 _________________________________________________________________________________________________________________
 
-Week 1 TESTEN
+**Week 1 TESTEN**
 
 ##### indiviueel: een backbone voor het opstellen van een gecontroleerd experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
@@ -10,7 +10,7 @@ Lorum ipsum
 Lorum ipsum
 _________________________________________________________________________________________________________________
 
-Week 1 ANALYSEREN
+**Week 1 ANALYSEREN**
 
 ##### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones.
 
@@ -38,7 +38,7 @@ Het verschil tussen perceptie en gewaarwording is dat bij perceptie ieder het ge
 
 Als team hebben we 2 video's gemaakt waarin we eerst een belangrijk voorbeeld lieten zien van wat de mens en Q Edison allebei kunnen. In onze 2e filmpje hebben we iets gemaakt wat de Edison niet kan doen wat wij mensen wel kunnen. (filmpjes onder wiki pagina video's).
 _________________________________________________________________________________________________________________
-Week 1 ONTWERPEN
+**Week 1 ONTWERPEN**
 
 ##### Divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
 
@@ -175,13 +175,13 @@ De deelnemers mogen na het observeren opschrijven wat ze qua uitzicht hinderlijk
 
 _________________________________________________________________________________________________________________
 
-Week 1 PROTOTYPEN
+**Week 1 PROTOTYPEN**
 
 
 
 _________________________________________________________________________________________________________________
 
-Week 2 TESTEN
+**Week 2 TESTEN**
 
 - Nominal Scale
 -Bevat variabelen waar de orde van de units niet belangrijk zijn
@@ -193,15 +193,15 @@ De ratio is niet belangrijk
 Bij de ratio scale is alles van belang
 order, verschillen en ratio
 
-Week 2 ANALYSEREN
+**Week 2 ANALYSEREN**
 
 _________________________________________________________________________________________________________________
 
-Week 2 ONTWERPEN
+**Week 2 ONTWERPEN**
 
 _________________________________________________________________________________________________________________
 
-Week 2 PROTOTYPEN
+**Week 2 PROTOTYPEN**
 
 #####  Per student: identificeer en beschrijf een aanname die je doet
 
@@ -211,7 +211,7 @@ Week 2 PROTOTYPEN
 
 _________________________________________________________________________________________________________________
 
-Week 3 TESTEN
+**Week 3 TESTEN**
 
 ##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
