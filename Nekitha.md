@@ -150,3 +150,17 @@ Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het kou
 Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
 
 ***
+
+**ANALYSE WEEK 3**
+
+Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?
+Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?
+Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
+
+***
