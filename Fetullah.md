@@ -231,3 +231,11 @@ De test die we uitgevoerd hebben heeft hier dan ook direct mee te maken. Zo hebb
 De bedoeling was dat drie deelnemers eerst in een koude ruimte naar een trailer mochten kijken, na de trailer mochten ze vertellen wat ze allemaal nog hebben kunnen onthouden. Dit hebben we dus met 3 deelnemers eerst in een koude ruimte getest en opgenomen en hierna in een warme ruimte.
 In de koude ruimte zag ik dat de deelnemers minder gefocust waren en vaak in beweging probeerden te blijven om het wat warmer te maken. Ook waren de onderdelen uit de trailer die ze hadden onthouden bij alle 3 de deelnemers veel korter dan in de test met warme ruimte. Hier waren de deelnemers gefocust en konden aan het einde meer vertellen over de beelden en geluiden.
 
+
+##### Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+
+##### Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+
+##### Maak als team een begin met het de verslaglegging van het experiment zoals beschreven in de Lab Report Guide van de modulewijzer; deze is te downloaden via N@tschool. Toon dit aan de docent.
+
+
