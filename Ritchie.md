@@ -70,6 +70,9 @@ Onze bevindingen zijn dat al de testpersonen meer onthielden van de video in de 
 
 We hebben onze test opgenomen op video
 
+**Mogelijke stoorfactoren**
+Omgevingsgeluid was in de twee testruimtes niet hetzelfde. Dit zou invloed gehad kunnen hebben op de uitkomst. Voor een vervolgtest zou de beter kunnen plaatsvinden in dezelfde ruimte. 
+
 **Variabelen**
 
 independant variable
