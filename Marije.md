@@ -134,6 +134,17 @@ Breng de volgende begrippen visueel in kaart:
 Betrouwbaarheid / Validiteit / Reproduceerbaarheid / Meetschalen / Kwalitatieve variabelen: Nominale schaal vs. Ordinale schaal / Kwantitatieve variabelen: Intervalschaal vs. Ratioschaal
 
 
+__________________________________________________________________________________________________________________________
+
+Uitvoer gecontroleerde test van het IoT apparaat en/of service #21
+
+Hypothese:  “Zorgt een belachelijke ruimte voor beter concentratie vermogen”
+
+Doel: Wij willen hier mee vast stellen hoe tempratuur het denkvermogen van studenten beïnvloed. Gaat het geheugen beter werken als het warmer is in een ruimte? Heeft het echt effect? 
+
+Experiment: 3 studenten werden gevraagd om filmpjes te kijken in 2 verschillende tempraturen koud en warm. Na het kijken van het filmpje moesten ze zoveel mogelijk vertellen wat ze zich konden herinneren van de film.   
+
+Uitkomst: In een warme omgeving blijken studenten zich meer te herinneren dan in een koude omgeving. De reden is waarschijnlijk dat ze zich behaaglijke voelen dan zich beter kunnen focussen op de kwestie voor ze dan wanneer ze zich onbehagelijk voelen.  
 
 
 
