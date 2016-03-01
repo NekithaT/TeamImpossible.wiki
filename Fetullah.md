@@ -257,5 +257,5 @@ Waarom is het van belang om kennis te hebben over de functies van “menselijke�
 - Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
 - Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
 
-- Lorum Ipsum
+Lorum Ipsum
 
