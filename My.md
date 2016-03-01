@@ -70,3 +70,12 @@ Testen
 4. Observering (filmen): de respondent filmen tijdens het uitvoeren van een bepaalde opdracht of bezigheid, zoals studeren in een werkruimte. Voor deze flow is een videoapparatuur nodig.
 
 5. Spel: Ontwerpen van een spel dat te maken heeft met het onderwerp wat je wilt onderzoeken.  Tijdens het spel worden er vragen gesteld of moeten er opdrachten worden uitgevoerd om informatie te achterhalen. 
+
+# Uitvoer gecontroleerde test van het IoT apparaat en/of service
+
+Doel: Het doel van het experiment was om erachter te komen of de temperatuur van een ruimte invloed heeft op de concentratie van een mens. 
+
+Test: Om erachter te komen hebben wij 3 testpersonen verzameld in ons eigen team en alle 3 dezelfde trailer laten bekijken, zowel in een warme ruimte als een koude ruimte. Wel hebben wij in beide ruimtes een andere trailer bekeken. 
+Na het bekijken van de video's vertelde ieder testpersoon wat zij heeft onthouden van de bekeken trailer. Het gehele experiment werd op video vastgelegd. En voor het experiment hebben wij een laptop, Youtube en earphones gebruikt.  
+
+Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie onthield in een warme ruimte dan een koude ruimte. De concentratie is beter en de testpersonen voelen zich meer comfortabel.   
