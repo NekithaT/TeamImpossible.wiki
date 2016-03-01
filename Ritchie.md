@@ -73,12 +73,15 @@ We hebben onze test opgenomen op video
 **Variabelen**
 
 independant variable
+
 behaaglijkheid van de ruimte
 
 dependant variable
+
 Hoeveelheid details onthouden
 
 constant variable
+
 Laptop
 oortjes
 lengte trailers
