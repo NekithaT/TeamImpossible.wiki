@@ -212,3 +212,7 @@ Week 3 TESTEN
 
 ##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
+- We hebben een test uitgevoerd een in een koude ruimte en een in een warme ruimte.
+De bedoeling was dat drie deelnemers eerst in een koude ruimte naar een trailer mochten kijken, na de trailer mochten ze vertellen wat ze allemaal nog hebben kunnen onthouden. Dit hebben we dus met 3 deelnemers eerst in een koude ruimte getest en opgenomen en hierna in een warme ruimte.
+In de koude ruimte zag ik dat de deelnemers minder gefocust waren en vaak in beweging probeerden te blijven om het wat warmer te maken. Ook waren de onderdelen uit de trailer die ze hadden onthouden bij alle 3 de deelnemers veel korter dan in de test met warme ruimte. Hier waren de deelnemers gefocust en konden aan het einde meer vertellen over de beelden en geluiden.
+
