@@ -259,7 +259,7 @@ Bijna alle vakgebieden waar onderlinge communicatie van belang is speelt hier ee
 
 - Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
 Zender-ontvanger
-![](http://www.inez-tc.nl/uploads/files/Screen_Shot_2013-07-03_at_12.28_.30_PM_.png)
+- ![](http://www.inez-tc.nl/uploads/files/Screen_Shot_2013-07-03_at_12.28_.30_PM_.png)
 Signaal-ruis verhouding
 De in decibel uitgedrukte waarde tussen de ruis en het maximale geluidsniveau.
 
