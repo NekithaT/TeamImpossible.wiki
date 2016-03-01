@@ -136,7 +136,7 @@ Betrouwbaarheid / Validiteit / Reproduceerbaarheid / Meetschalen / Kwalitatieve 
 
 __________________________________________________________________________________________________________________________
 
-Uitvoer gecontroleerde test van het IoT apparaat en/of service #21
+**Uitvoer gecontroleerde test van het IoT apparaat en/of service**
 
 Hypothese:  “Zorgt een belachelijke ruimte voor beter concentratie vermogen”
 
