@@ -251,7 +251,7 @@ ________________________________________________________________________________
 
 ##### Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? 
+- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? 
 - Welke vakgebieden houden zich bezig met communicatie?
 - Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
 - Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
