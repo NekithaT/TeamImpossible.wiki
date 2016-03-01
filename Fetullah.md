@@ -205,3 +205,10 @@ Week 2 PROTOTYPEN
 - 1. Studenten hebben geen of weinig tijd.
 - 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
 - 3. Studenten kunnen zich niet concentreren.
+
+_________________________________________________________________________________________________________________
+
+Week 3 TESTEN
+
+##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+
