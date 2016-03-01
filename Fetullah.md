@@ -252,9 +252,20 @@ ________________________________________________________________________________
 ##### Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
 - Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? 
+Communicatie is niet alleen praten, soms vertel je meer met gebaren dan alleen woorden.
+ 
 - Welke vakgebieden houden zich bezig met communicatie?
+Bijna alle vakgebieden waar onderlinge communicatie van belang is speelt hier een rol bij. Dit kan de interne communicatie van een afdeling zijn maar ook de externe communicatie met bijv. een klant.
+
 - Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Zender-ontvanger
+![](http://www.inez-tc.nl/uploads/files/Screen_Shot_2013-07-03_at_12.28_.30_PM_.png)
+Signaal-ruis verhouding
+De in decibel uitgedrukte waarde tussen de ruis en het maximale geluidsniveau.
+
+
 - Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+
 - Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
 
 Lorum Ipsum
