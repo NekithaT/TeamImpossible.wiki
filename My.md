@@ -71,7 +71,7 @@ Testen
 
 5. Spel: Ontwerpen van een spel dat te maken heeft met het onderwerp wat je wilt onderzoeken.  Tijdens het spel worden er vragen gesteld of moeten er opdrachten worden uitgevoerd om informatie te achterhalen. 
 
-# Uitvoer gecontroleerde test van het IoT apparaat en/of service
+**Uitvoer gecontroleerde test van het IoT apparaat en/of service**
 
 Doel: Het doel van het experiment was om erachter te komen of de temperatuur van een ruimte invloed heeft op de concentratie van een mens. 
 
