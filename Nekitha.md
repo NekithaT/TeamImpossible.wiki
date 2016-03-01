@@ -136,3 +136,16 @@ _5e flow: Situatie creëren._
 Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
 
 ***
+
+**TESTEN WEEK 3**
+
+Voor het testen hebben wij 3 personen getest waaronder ik. Kunnen studenten zich beter concentreren in een koude of in een warme omgeving. Hierbij lieten we de 3 personen een filmpje laten zien in een koude en warme omgeving. 
+
+Behalve de temperatuur moest alles hetzelfde zijn. Dus 3 personen keken op hetzelfde laptop met dezelfde oordopjes zodat ze niet gestoord konden worden. Wel waren er 2 verschillende soorten filmpjes 1 voor de koude en 1 voor de warme omgeving zodat ze niet beinvloed worden. Wij dachten als ze hetzelfde filmpje zouden kijken dat ze bij de tweede keer meer zou onthouden. Het hele proces gaan wij filmen en daarna analyseren wat ze hebben onthouden.
+
+Resultaten:
+Er was een duidelijke conclusie. Bij de eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
+
+Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
+
+***
