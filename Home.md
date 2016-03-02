@@ -1,7 +1,7 @@
-zie hier, de meest geweldige pagina in de geschiedenis van pagina's. 
+Welkom op de pagina van Team Impossible, hier kunt u alles vinden over onze werkzaam heden tijdens het vak ubipsych. De pagina is verdeelt in 1 team pagina, een pagina met ons beeldmateriaal en de persoonlijke pagina’s van alle teamleden.   
 
 [Teampagina] (https://github.com/NekithaT/TeamImpossible/wiki/Teampagina)
-
+__________________________________________________________________________________________________________________________
 
 [Video's] (https://github.com/NekithaT/TeamImpossible/wiki/Video's)
 _________________________________________________________________________________________________________________
