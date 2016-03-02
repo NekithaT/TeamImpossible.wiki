@@ -320,7 +320,10 @@ Zo kunnen producten inspelen op nieuwe ontwikkelingen zoals smartwatches en of s
 
 Voor onze concept speelt het stukje van smart wearables ook een belangrijk rol. Een smart armbandje dat aangeeft hoe warm het buiten is, hoe warm het binnen is en je eigen lichaamstemperatuur. Deze data kan in de toekomst zelfs nog belangrijker zijn wanneer er nieuwe innovatieve oplossingen komen voor persoonlijk gebruik van producten.
 
-
+Vragen
+- Wat is de meest ideale kamertemperatuur?
+- Bij welke temperatuur begint iemand zijn focus te verliezen? (Hoe warm of hoe koud?)
+- Hoe creëer je een balans tussen kamertemperatuur en lichaamstemperatuur?
 
 
 
