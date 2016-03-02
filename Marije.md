@@ -148,6 +148,9 @@ Uitkomst: In een warme omgeving blijken studenten zich meer te herinneren dan in
 
 __________________________________________________________________________________________________________________________
 Vul het vacuum
+Smart home ecosysteem 
+Een  smart home ecosysteem word makkelijke en snel gedaan doormiddel van NEST. Hiermee kan je verschillende apparaten aansturen in je huis.
+Voor ons concept willen we dat eigenlijk ook, een systeem waar mee we de tempratuur kunnen aanpassen aan de behoefte van de gebruiker.    
 
 
 
