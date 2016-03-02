@@ -79,3 +79,11 @@ Test: Om erachter te komen hebben wij 3 testpersonen verzameld in ons eigen team
 Na het bekijken van de video's vertelde ieder testpersoon wat zij heeft onthouden van de bekeken trailer. Het gehele experiment werd op video vastgelegd. En voor het experiment hebben wij een laptop, Youtube en earphones gebruikt.  
 
 Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie onthield in een warme ruimte dan een koude ruimte. De concentratie is beter en de testpersonen voelen zich meer comfortabel.   
+
+**Vul het vacuum**
+
+Als IoT product heb ik het product E-Control Systems verkent. Het is een draadloze temperatuurbewaking sensor waarmee je onder andere temperatuur, luchtvochtigheid, deuropeningen en CO2 kunt bewaken. Je kunt data bekijken en meldingen 24/7 ontvangen vanaf elke computer, telefoon of tablet. De gegevens worden opgeslagen in cloud. Gegevens kunnen worden bekeken vanaf elke locatie, op elk moment en waarschuwingen kunnen via sms, e-mail, of diverse andere methoden worden verstuurd.
+
+![](http://econtrolsystems.com/application/files/7814/2793/9369/how-it-works-two.jpg)
+
+Wij willen met ons eigen concept een comfortabele omgeving/werksfeer creëren met behulp van het meten van de temperatuur. Bovenstaand product sluit aan bij ons concept, omdat je met behulp van technologie de temperatuur in een omgeving kan meten. Met ons concept willen wij ook de temperatuur in de omgeving kunnen meten door middel van elektronica. 
