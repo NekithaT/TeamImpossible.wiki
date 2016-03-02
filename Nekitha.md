@@ -164,3 +164,11 @@ Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-ve
 Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
 
 ***
+
+**ONTWERPEN WEEK 3**
+https://nest.com/thermostat/meet-nest-thermostat/
+
+Nest is een smart thermostaat. Je kan het zo instellen dat het weet wanneer je weg bent en vanuit je telefoon kan jij het bedienen. Het is energie besparend doordat je ook kan zien hoeveel energie je gebruikt en tips geeft hoe je kan besparen. Je kan in zien hoeveel je dagelijks gebruikt en maandelijks.
+
+Relevant
+Het is relevant voor ons project omdat wij ook iets willen ontwerpen wat te maken heeft met temperatuur. Aspecten zoals weten wat voor temperatuur het is, is relevant en het meten zelf.
