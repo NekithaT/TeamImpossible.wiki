@@ -146,6 +146,10 @@ Experiment: 3 studenten werden gevraagd om filmpjes te kijken in 2 verschillende
 
 Uitkomst: In een warme omgeving blijken studenten zich meer te herinneren dan in een koude omgeving. De reden is waarschijnlijk dat ze zich behaaglijke voelen dan zich beter kunnen focussen op de kwestie voor ze dan wanneer ze zich onbehagelijk voelen.  
 
+__________________________________________________________________________________________________________________________
+Vul het vacuum
+![](https://www.google.nl/search?q=internet+of+things+product&rlz=1C1ASUT_enNL500NL500&biw=1517&bih=741&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiJluzI0aHLAhVFYZoKHRELB7gQ_AUIBigB&dpr=0.9#imgrc=mESON5-YPVS1vM%3A)
 
-
+__________________________________________________________________________________________________________________________
+Voorbij het vacuum
  
