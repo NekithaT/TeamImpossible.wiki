@@ -270,3 +270,15 @@ De in decibel uitgedrukte waarde tussen de ruis en het maximale geluidsniveau.
 
 Lorum Ipsum
 
+_________________________________________________________________________________________________________________
+
+**Week 3 - ONTWERPEN**
+
+##### Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+
+![](http://static.webshopapp.com/shops/112040/files/048860006/wishbone-smart-thermometer-turquoise.jpg)
+
+
+
+
+
