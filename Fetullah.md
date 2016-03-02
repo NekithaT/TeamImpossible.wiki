@@ -305,4 +305,22 @@ Nest Thermostat is volgens GoogleFight duidelijk de winnaar tegenover Wishbone S
 Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten.. Dit kunnen wij doen met IoT omdat dit een populair zoekterm is zie hierboven bij de GoogleFight resultaten van de zoektermen.
 
 
+WISHBONE IN DE TOEKOMST
+
+Op dit moment is Wishbone afhankelijk van een smartphone en of tablet met een input voor oordopjes. Hier wordt de Wishbone mee gekoppeld en veranderd je smartphone scherm in een smart thermometer scherm.
+
+Toekomst 1:
+In de toekomst moet de wishbone een product zijn waar het zelf een scherm bij meelevert dit kan een scherm zijn die de Apple watch en of andere smartwatches hebben. (hoeft niet al te groot te zijn). Zo is het product niet meer afhankelijk van een smartphone.
+
+Toekomst 2:
+In de 2e scenario gaat het bedrijf iets totaal anders leveren. Dit keer wordt er geen wishbone meegeleverd die je koppelt aan een scherm of aan je telefoon. Maar wordt er een Smartband geleverd (zoals de Sony smartwearable). De smartwearable geeft met kleuren aan (rood warm (3 bolletjes rood = boven de 30 graden) ( oranje neutraal) (blauw = koud ( 3 bolletjes blauw is onder de 0 graden)
+
+Zo kunnen producten inspelen op nieuwe ontwikkelingen zoals smartwatches en of smartwearables .
+
+
+Voor onze concept speelt het stukje van smartwearebles ook een belangrijk rol. Een smart armbandje dat aangeeft hoe warm het buiten is, hoe warm het binnen is en je eigen lichaamstemperatuur. Deze data kan in de toekomst zelfs nog belangrijker zijn wanneer er nieuwe innovatieve oplossingen komen voor persoonlijk gebruik van producten.
+
+
+
+
 
