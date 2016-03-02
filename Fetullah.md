@@ -290,9 +290,14 @@ Ons concept was gericht op het meten van kamertemperatuur en regelen van de temp
 - Internet of things 200 vs 46 Smart city
 - Internet of things 200 vs 75 Smart home
 - Internet of things 200 vs 53 Home automation
+- Internet of things 100 vs 1 ubiquitous computing
 
+In alle zoektermen verslaat internet of things alle overige zoektermen.
 
+In concept / producten
 
+- Wishbone Smart 15 vs 100 Nest thermostat
 
-
+Nest Thermostat is volgens GoogleFight duidelijk de winnaar tegenover Wishbone Smart.
+Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten..
 
