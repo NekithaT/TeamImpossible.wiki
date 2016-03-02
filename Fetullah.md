@@ -284,6 +284,9 @@ Wishbone is de kleinste en intelligentste thermometer althans zo noemen zij het 
 
 Ons concept was gericht op het meten van kamertemperatuur en regelen van de temperatuur naar de meest ideale temperatuur om je beter te focussen op je werk, film of met waar je mee bezig bent. Koppeling met Wishbone is dat dit product binnen 2 seconden de kamertemperatuur kan meten maar ook je lichaamstemperatuur kan meten. Met deze data kan dus gekeken worden of iemand behoefte heeft aan een frisser en of warmer kamer.
 
+##### Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden?
+
+
 ##### Interesse in zoektermen
 
 - Internet of things 167 vs 151 Smart
@@ -300,4 +303,6 @@ In concept / producten
 
 Nest Thermostat is volgens GoogleFight duidelijk de winnaar tegenover Wishbone Smart.
 Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten..
+
+
 
