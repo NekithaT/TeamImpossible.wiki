@@ -302,7 +302,7 @@ In concept / producten
 - Wishbone Smart 15 vs 100 Nest thermostat
 
 Nest Thermostat is volgens GoogleFight duidelijk de winnaar tegenover Wishbone Smart.
-Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten..
+Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten.. Dit kunnen wij doen met IoT omdat dit een populair zoekterm is zie hierboven bij de GoogleFight resultaten van de zoektermen.
 
 
 
