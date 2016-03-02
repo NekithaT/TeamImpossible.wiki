@@ -276,7 +276,7 @@ ________________________________________________________________________________
 
 ##### Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
 
-![](http://static.webshopapp.com/shops/112040/files/048860006/wishbone-smart-thermometer-turquoise.jpg)
+![Wishbone](http://i.imgur.com/AfjiWpy.png)
 
 WISHBONE SMART THERMOMETER
 
