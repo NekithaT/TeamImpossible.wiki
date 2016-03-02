@@ -310,10 +310,10 @@ WISHBONE IN DE TOEKOMST
 Op dit moment is Wishbone afhankelijk van een smartphone en of tablet met een input voor oordopjes. Hier wordt de Wishbone mee gekoppeld en veranderd je smartphone scherm in een smart thermometer scherm.
 
 Toekomst 1:
-In de toekomst moet de wishbone een product zijn waar het zelf een scherm bij meelevert dit kan een scherm zijn die de Apple watch en of andere smartwatches hebben. (hoeft niet al te groot te zijn). Zo is het product niet meer afhankelijk van een smartphone.
+- In de toekomst moet de wishbone een product zijn waar het zelf een scherm bij meelevert dit kan een scherm zijn die de Apple watch en of andere smartwatches hebben. (hoeft niet al te groot te zijn). Zo is het product niet meer afhankelijk van een smartphone.
 
 Toekomst 2:
-In de 2e scenario gaat het bedrijf iets totaal anders leveren. Dit keer wordt er geen wishbone meegeleverd die je koppelt aan een scherm of aan je telefoon. Maar wordt er een Smartband geleverd (zoals de Sony smartwearable). De smartwearable geeft met kleuren aan (rood warm (3 bolletjes rood = boven de 30 graden) ( oranje neutraal) (blauw = koud ( 3 bolletjes blauw is onder de 0 graden)
+- In de 2e scenario gaat het bedrijf iets totaal anders leveren. Dit keer wordt er geen wishbone meegeleverd die je koppelt aan een scherm of aan je telefoon. Maar wordt er een Smartband geleverd (zoals de Sony smartwearable). De smartwearable geeft met kleuren aan (rood warm (3 bolletjes rood = boven de 30 graden) ( oranje neutraal) (blauw = koud ( 3 bolletjes blauw is onder de 0 graden)
 
 Zo kunnen producten inspelen op nieuwe ontwikkelingen zoals smartwatches en of smartwearables .
 
