@@ -284,6 +284,13 @@ Wishbone is de kleinste en intelligentste thermometer althans zo noemen zij het 
 
 Ons concept was gericht op het meten van kamertemperatuur en regelen van de temperatuur naar de meest ideale temperatuur om je beter te focussen op je werk, film of met waar je mee bezig bent. Koppeling met Wishbone is dat dit product binnen 2 seconden de kamertemperatuur kan meten maar ook je lichaamstemperatuur kan meten. Met deze data kan dus gekeken worden of iemand behoefte heeft aan een frisser en of warmer kamer.
 
+##### Interesse in zoektermen
+
+Internet of things 167 vs 151 Smart
+Internet of things 200 vs 46 Smart city
+Internet of things 200 vs 75 Smart home
+Internet of things 200 vs 53 Home automation
+
 
 
 
