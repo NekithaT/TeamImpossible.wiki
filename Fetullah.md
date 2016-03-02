@@ -286,10 +286,10 @@ Ons concept was gericht op het meten van kamertemperatuur en regelen van de temp
 
 ##### Interesse in zoektermen
 
-Internet of things 167 vs 151 Smart
-Internet of things 200 vs 46 Smart city
-Internet of things 200 vs 75 Smart home
-Internet of things 200 vs 53 Home automation
+- Internet of things 167 vs 151 Smart
+- Internet of things 200 vs 46 Smart city
+- Internet of things 200 vs 75 Smart home
+- Internet of things 200 vs 53 Home automation
 
 
 
