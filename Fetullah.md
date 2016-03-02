@@ -278,6 +278,13 @@ ________________________________________________________________________________
 
 ![](http://static.webshopapp.com/shops/112040/files/048860006/wishbone-smart-thermometer-turquoise.jpg)
 
+WISHBONE SMART THERMOMETER
+
+Wishbone is de kleinste en intelligentste thermometer althans zo noemen zij het zelf. Wishbone regelt contactloos de temperatuur binnen maar ook buiten (afstand van 3-5 cm) laat dus zien hou warm en of hoe koud het is. Ook kan Wishbone gebruikt worden voor lichaamstemperatuur. Het product kan binnen 2 seconden de temperatuur van je lichaam, omgeving of andere objecten meten.
+
+Ons concept was gericht op het meten van kamertemperatuur en regelen van de temperatuur naar de meest ideale temperatuur om je beter te focussen op je werk, film of met waar je mee bezig bent. Koppeling met Wishbone is dat dit product binnen 2 seconden de kamertemperatuur kan meten maar ook je lichaamstemperatuur kan meten. Met deze data kan dus gekeken worden of iemand behoefte heeft aan een frisser en of warmer kamer.
+
+
 
 
 
