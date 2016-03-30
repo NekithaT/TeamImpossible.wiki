@@ -9,6 +9,8 @@ ________________________________________________________________________________
 [Afbeeldingen] (https://github.com/NekithaT/TeamImpossible/wiki/Afbeeldingen)
 _________________________________________________________________________________________________________________
 
+[Expo] (https://github.com/NekithaT/TeamImpossible/wiki/Expo)
+
 [0862095 Fetullah Kilic] (https://github.com/NekithaT/TeamImpossible/wiki/0862095-Fetullah-Kilic)
 _________________________________________________________________________________________________________________
 
