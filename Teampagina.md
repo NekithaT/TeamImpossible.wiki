@@ -86,4 +86,26 @@ Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel
 
 _________________________________________________________________________________________________________________
 
+**Probleem opdelen**
 
+Beginsituatie: 
+Student komt binnen en voelt zich oncomfortabel in de werkruimte.
+
+Nieuwe doelsituatie:
+Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel van hun gewenste temperatuur.
+
+Reden:
+Bij het testen vonden wij het te moeilijk om eten en drinken naar een student te laten brengen. Wij focussen ons nu op temperatuur. 
+
+**Test 1**
+
+Allereerst wilden wij testen op welke temperatuur een student het beste werk. Een koud of warme omgeving.
+
+De hypothese.
+Wij denken dat studenten bij een warmere omgeving meer onthoudt en dat dus comfortabele werkomgeving geeft.
+
+De bedoeling is hoeveel ze kunnen onthouden in een filmpje. Wat gaat veranderen is de temperatuur. Ze gaan een filmpje kijken in een koude omgeving en in een warme omgeving. Wat hetzelfde blijft is de laptop die ze gebruiken en oordopjes omdat het kan zijn dat geluid een ruis kan veroorzaken. Het hele proces gaan wij filmen en daarna analyseren wat ze hebben onthouden.
+
+Resultaten: Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
+
+Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
