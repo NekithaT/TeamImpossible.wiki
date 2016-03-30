@@ -48,6 +48,16 @@ Testen
 Analyseren
 
 Ontwerp
+Planning ontwerpblok
+9:30- 13:00
+3 uur en 30 min
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+ 
 
 Prototype
 
