@@ -1,33 +1,12 @@
 VIDEO'S VOOR ARCHIEF
 
-TESTEN
+### Testen met Edison
 - https://vimeo.com/154722716
 - https://vimeo.com/154722758
 - https://vimeo.com/154722938
 - https://vimeo.com/154722962
 - https://vimeo.com/154722973
 - https://vimeo.com/154722979
-
-Focustest in koude (werk)ruimte
-- https://www.youtube.com/watch?v=M3P3WUupNBA
-- https://www.youtube.com/watch?v=aEvFP5Gx8Nk
-- 
-
-Focustest in warme (werk)ruimte
-- https://www.youtube.com/watch?v=PXwZv54ZGds
-- https://www.youtube.com/watch?v=PUHoTN2LBds
-
-Testen van warm-neutraal-koud temperatuur met arduino
-- https://vimeo.com/160871186
-
-Testen met redBull en koud water
-- https://vimeo.com/160871219
-
-Live uitlezen van de temperatuur
-- https://vimeo.com/160871242
-
-
-
 
 
 ANALYSEREN
@@ -38,3 +17,25 @@ ANALYSEREN
 ##### - Roepen
 - https://vimeo.com/154733096
 - https://vimeo.com/154733416
+
+### Focustest in koude (werk)ruimte
+- https://www.youtube.com/watch?v=M3P3WUupNBA
+- https://www.youtube.com/watch?v=aEvFP5Gx8Nk
+- 
+
+### Focustest in warme (werk)ruimte
+- https://www.youtube.com/watch?v=PXwZv54ZGds
+- https://www.youtube.com/watch?v=PUHoTN2LBds
+
+### Testen van warm-neutraal-koud temperatuur met arduino
+- https://vimeo.com/160871186
+
+### Testen met redBull en koud water
+- https://vimeo.com/160871219
+
+### Live uitlezen van de temperatuur
+- https://vimeo.com/160871242
+
+
+
+
