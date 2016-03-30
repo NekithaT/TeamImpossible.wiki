@@ -1,4 +1,4 @@
-##### Welkom op mijn persoonlijke logboek, hieronder treft u per onderdeel en week de opdrachten uit de definition of done.
+###### Welkom op mijn persoonlijke logboek, hieronder treft u per onderdeel en week de opdrachten uit de definition of done.
 _________________________________________________________________________________________________________________
 
 **Week 1 TESTEN**
