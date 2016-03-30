@@ -1,9 +1,12 @@
 Welkom op de pagina van Team Impossible, hier kunt u alles vinden over onze werkzaam heden tijdens het vak ubipsych. De pagina is verdeelt in 1 team pagina, een pagina met ons beeldmateriaal en de persoonlijke pagina’s van alle teamleden.   
 
 [Teampagina] (https://github.com/NekithaT/TeamImpossible/wiki/Teampagina)
-__________________________________________________________________________________________________________________________
+_________________________________________________________________________________________________________________
 
 [Video's] (https://github.com/NekithaT/TeamImpossible/wiki/Video's)
+_________________________________________________________________________________________________________________
+
+[Afbeeldingen] (https://github.com/NekithaT/TeamImpossible/wiki/Afbeeldingen)
 _________________________________________________________________________________________________________________
 
 [0862095 Fetullah Kilic](https://github.com/NekithaT/TeamImpossible/wiki/0862095---Fetullah-Kilic)
