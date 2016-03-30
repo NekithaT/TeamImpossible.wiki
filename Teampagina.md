@@ -56,10 +56,6 @@ Planning ontwerpblok
 | ------------- |:-------------:| -----: |
 | 20 overgangen | 20 vragen     | Ontwerp|
               
-
-
- 
-
 Prototype
 
 **werken testen met Q Edison**
