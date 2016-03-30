@@ -1,4 +1,4 @@
-###### Hieronder treft u alle (belangrijke) video's die wij gedurende het vak tijdens experimentjes en tests gemaakt hebben. Inhoudelijke verslaglegging over de experimentjes en tests kunt u vinden onder de teampagina en persoonlijke pagina's. Deze pagina is bedoelt als bewijsmateriaal voor het archief.
+###### Hieronder treft u alle (belangrijke) video's die wij gedurende het vak tijdens experimentjes en tests gemaakt hebben. Inhoudelijke verslaglegging over de experimentjes en tests kunt u vinden onder de [teampagina](https://github.com/NekithaT/TeamImpossible/wiki/Teampagina) en persoonlijke pagina's. Deze pagina is bedoelt als bewijsmateriaal voor het archief.
 
 _________________________________________________________________________________________________________________
 
