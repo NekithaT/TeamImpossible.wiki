@@ -42,6 +42,7 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 
 **Week 1**
 
+
 Testen 
 
 Analyseren
@@ -124,7 +125,9 @@ Horen en zien
 
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
 
+
 **Week 2**
+
 
 Testen 
 
@@ -134,7 +137,9 @@ Ontwerp
 
 Prototype 
 
+
 **Week 3**
+
 
 Testen 
 
@@ -144,7 +149,9 @@ Ontwerp
 
 Prototype
 
+
 **Week 4**
+
 
 Testen 
 
