@@ -12,7 +12,7 @@ ________________________________________________________________________________
 [Marije](https://github.com/NekithaT/TeamImpossible/wiki/Marije)
 _________________________________________________________________________________________________________________
 
-[My](https://github.com/NekithaT/TeamImpossible/wiki/My)
+[0847682 - My Nguyen](https://github.com/NekithaT/TeamImpossible/wiki/My)
 _________________________________________________________________________________________________________________
 
 [Nekitha](https://github.com/NekithaT/TeamImpossible/wiki/Nekitha)
