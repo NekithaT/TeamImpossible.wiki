@@ -40,45 +40,45 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 
 # Opdrachten
 
-**Week 1 **
+**Week 1**
+
+Testen 
+
+Analyseren
 
 Ontwerp
 
 Prototype
 
-Analyseren
+**Week 2**
 
 Testen 
 
-**Week 2 **
+Analyseren
+
+Ontwerp
+
+Prototype 
+
+**Week 3**
+
+Testen 
+
+Analyseren
 
 Ontwerp
 
 Prototype
-
-Analyseren
-
-Testen 
-
-**Week 3 **
-
-Ontwerp
-
-Prototype
-
-Analyseren
-
-Testen 
 
 **Week 4**
 
-Ontwerp
-
-Prototype
+Testen 
 
 Analyseren
 
-Testen 
+Ontwerp
+
+Prototype
 
 
 **Prototype week 1: opdrachten van wiki**
