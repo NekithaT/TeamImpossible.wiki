@@ -55,7 +55,9 @@ Planning ontwerpblok
 | 52 min        | 52 min        | 100 min|
 | ------------- |:-------------:| -----: |
 | 20 overgangen | 20 vragen     | Ontwerp|
-              
+
+(rest volgt nog) 
+             
 Prototype
 
 **werken testen met Q Edison**
