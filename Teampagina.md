@@ -1,3 +1,7 @@
+Welkom op de teampage van TEAMIMPOSSIBLE!
+
+Hieronder treffen jullie alle inhoud voor UBI.  Wij als TeamImpossible hebben de [Beoordeling](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych) grondig doorgenomen en hebben alle rubrics omgezet in inhoudelijke motivaties met ondersteuning van video's en afbeeldingen die we gedurende de lessen hebben gemaakt. We nemen jullie hier mee in het proces van week 1 tot 4, testen tot prototypen. Daarnaast kunnen jullie ons concept (gedurende de hele periode met dus de nodige aanpassingen) hieronder aantreffen.
+
 **Probleem opdelen**
 
 Beginsituatie: 
