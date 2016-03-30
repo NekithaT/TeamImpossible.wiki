@@ -52,10 +52,10 @@ Planning ontwerpblok
 9:30- 13:00
 3 uur en 30 min
 
-| Tables            | Are            | Cool              |
-| -------------     |:-------------: | -----:            |
-| 20 problematische | 20 vragen aan  | Ontwerpuitdaging  |
-  overgangen          de doelgroep     
+| 52 min        | 52 min        | 100 min|
+| ------------- |:-------------:| -----: |
+| 20 overgangen | 20 vragen     | Ontwerp|
+              
 
 
  
