@@ -1,4 +1,4 @@
-Welkom op de teampage van TEAMIMPOSSIBLE!
+## Welkom op de teampage van TEAMIMPOSSIBLE!
 
 Hieronder treft u alle inhoud voor UBI.  Wij als TeamImpossible hebben de [Beoordeling](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych) grondig doorgenomen en hebben alle rubrics omgezet in inhoudelijke motivaties met ondersteuning van video's en afbeeldingen die we gedurende de lessen hebben gemaakt. Wij nemen u mee door het proces van week 1 tot 4, van testen tot prototypen. Daarnaast kunt u ons concept (gedurende de hele periode met de nodige aanpassingen) hieronder aantreffen.
 __________________________________________________________________________________________________________________________
@@ -37,6 +37,49 @@ Resultaten: Er was een duidelijke conclusie. Bij het eerste filmpje merkte je da
 Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
 
 ***
+
+# Opdrachten
+
+**Week 1 **
+
+Ontwerp
+
+Prototype
+
+Analyseren
+
+Testen 
+
+**Week 2 **
+
+Ontwerp
+
+Prototype
+
+Analyseren
+
+Testen 
+
+**Week 3 **
+
+Ontwerp
+
+Prototype
+
+Analyseren
+
+Testen 
+
+**Week 4**
+
+Ontwerp
+
+Prototype
+
+Analyseren
+
+Testen 
+
 
 **Prototype week 1: opdrachten van wiki**
 * zintuigen Q edison.
