@@ -1,5 +1,5 @@
-###### Hieronder treft u alle (belangrijke) afbeeldingen die wij gedurende het vak tijdens experimentjes, analyses, concepting, ontwerpen en prototypen gemaakt hebben. Inhoudelijke verslaglegging hierover kunt u vinden onder de [teampagina](https://github.com/NekithaT/TeamImpossible/wiki/Teampagina) en persoonlijke pagina's. Deze pagina is bedoelt als bewijsmateriaal voor het archief. Om de overzicht te bewaren hebben we ervoor gekozen om een Google Drive link te delen.
+###### Hieronder treft u alle (belangrijke) afbeeldingen die wij gedurende het vak tijdens experimentjes, analyses, concepting, ontwerpen en prototypen gemaakt hebben. Inhoudelijke verslaglegging hierover kunt u vinden onder de [teampagina](https://github.com/NekithaT/TeamImpossible/wiki/Teampagina) en persoonlijke pagina's. Deze pagina is bedoelt als bewijsmateriaal voor het archief. Om de overzicht te bewaren hebben we ervoor gekozen om een Dropbox link te delen.
 
 _________________________________________________________________________________________________________________
 
-[Google Drive](https://drive.google.com/drive/folders/0B8aehyEG0TQPUl9KbWhFcVF5ajA)
+[Dropbox](https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0)
