@@ -6,16 +6,16 @@ ________________________________________________________________________________
 [Video's] (https://github.com/NekithaT/TeamImpossible/wiki/Video's)
 _________________________________________________________________________________________________________________
 
-[Fetullah](https://github.com/NekithaT/TeamImpossible/wiki/Fetullah)
+[Fetullah](https://github.com/NekithaT/TeamImpossible/wiki/0862095---Fetullah-Kilic)
 _________________________________________________________________________________________________________________
 
-[Marije](https://github.com/NekithaT/TeamImpossible/wiki/Marije)
+[Marije](https://github.com/NekithaT/TeamImpossible/wiki/0859947-Marije-Klerks)
 _________________________________________________________________________________________________________________
 
-[My](https://github.com/NekithaT/TeamImpossible/wiki/My)
+[My](https://github.com/NekithaT/TeamImpossible/wiki/0847682-My-Nguyen)
 _________________________________________________________________________________________________________________
 
-[Nekitha](https://github.com/NekithaT/TeamImpossible/wiki/Nekitha)
+[Nekitha](https://github.com/NekithaT/TeamImpossible/wiki/0860160-Nekitha-Tokromo)
 _________________________________________________________________________________________________________________
 
 [Ritchie](https://github.com/NekithaT/TeamImpossible/wiki/Ritchie)
