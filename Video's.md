@@ -21,7 +21,7 @@ ANALYSEREN
 ### Focustest in koude (werk)ruimte
 - https://www.youtube.com/watch?v=M3P3WUupNBA
 - https://www.youtube.com/watch?v=aEvFP5Gx8Nk
-- 
+
 
 ### Focustest in warme (werk)ruimte
 - https://www.youtube.com/watch?v=PXwZv54ZGds
