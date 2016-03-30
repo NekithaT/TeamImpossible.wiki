@@ -8,6 +8,15 @@ TESTEN
 - https://vimeo.com/154722973
 - https://vimeo.com/154722979
 
+Focustest in koude (werk)ruimte
+- https://www.youtube.com/watch?v=M3P3WUupNBA
+- https://www.youtube.com/watch?v=aEvFP5Gx8Nk
+- 
+
+Focustest in warme (werk)ruimte
+- https://www.youtube.com/watch?v=PXwZv54ZGds
+- https://www.youtube.com/watch?v=PUHoTN2LBds
+
 Testen van warm-neutraal-koud temperatuur met arduino
 - https://vimeo.com/160871186
 
@@ -16,6 +25,9 @@ Testen met redBull en koud water
 
 Live uitlezen van de temperatuur
 - https://vimeo.com/160871242
+
+
+
 
 
 ANALYSEREN
