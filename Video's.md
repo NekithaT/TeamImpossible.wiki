@@ -26,6 +26,8 @@ ________________________________________________________________________________
 #### Focustest in warme (werk)ruimte
 - https://www.youtube.com/watch?v=PXwZv54ZGds
 - https://www.youtube.com/watch?v=PUHoTN2LBds
+- https://www.youtube.com/watch?v=JWIoRZMCqVw
+- https://www.youtube.com/watch?v=OcZvnJ5VlE0
 
 #### Testen van warm-neutraal-koud temperatuur met arduino
 - https://vimeo.com/160871186
