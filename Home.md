@@ -9,7 +9,7 @@ ________________________________________________________________________________
 [Afbeeldingen] (https://github.com/NekithaT/TeamImpossible/wiki/Afbeeldingen)
 _________________________________________________________________________________________________________________
 
-[0862095 Fetullah Kilic](https://github.com/NekithaT/TeamImpossible/wiki/0862095---Fetullah-Kilic)
+[0862095 Fetullah Kilic] (https://github.com/NekithaT/TeamImpossible/wiki/0862095-Fetullah-Kilic)
 _________________________________________________________________________________________________________________
 
 [0859947 Marije Klerks](https://github.com/NekithaT/TeamImpossible/wiki/0859947-Marije-Klerks)
