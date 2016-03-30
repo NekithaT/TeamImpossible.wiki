@@ -52,10 +52,10 @@ Planning ontwerpblok
 9:30- 13:00
 3 uur en 30 min
 
-| Tables            | Are           | Cool  |
-| -------------     |:-------------:| -----:|
-| 20 problematische | right-aligned | $1600 |
-overgangen 
+| Tables            | Are            | Cool              |
+| -------------     |:-------------: | -----:            |
+| 20 problematische | 20 vragen aan  | Ontwerpuitdaging  |
+  overgangen          de doelgroep     
 
 
  
