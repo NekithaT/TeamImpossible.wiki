@@ -4,4 +4,4 @@
 
 ##### Expo
 
-[IMG]http://i67.tinypic.com/293zjg1.jpg[/IMG]
+![](http://i67.tinypic.com/293zjg1.jpg)
