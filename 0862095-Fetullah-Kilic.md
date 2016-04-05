@@ -1,4 +1,4 @@
-###### Welkom op mijn persoonlijke logboek, hieronder treft u per onderdeel en week de opdrachten uit de definition of done.
+###### Welkom op mijn persoonlijke wiki, hieronder treft u per onderdeel en week de opdrachten en mijn persoonlijke reflectie. Hierbij heb ik rekening gehouden met de [rubrics](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych).
 _________________________________________________________________________________________________________________
 
 **Week 1 TESTEN**
