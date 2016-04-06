@@ -1,4 +1,4 @@
-###### Welkom op mijn persoonlijke wiki, hieronder treft u per onderdeel en week de opdrachten en mijn persoonlijke reflectie. Hierbij heb ik rekening gehouden met de [rubrics](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych).
+###### Welkom op mijn persoonlijke wiki, hieronder treft u per onderdeel en week de opdrachten en mijn persoonlijke reflectie. Bij het reflecteren naar de opdrachten  heb ik rekening gehouden met de [rubrics](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiPsych).
 _________________________________________________________________________________________________________________
 
 **Week 1 TESTEN**
