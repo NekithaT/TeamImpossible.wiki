@@ -12,14 +12,6 @@ Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel
 
 ________________________________________________________________________________________________________________
 
-**Probleem opdelen**
-
-Beginsituatie: 
-Student komt binnen en voelt zich oncomfortabel in de werkruimte.
-
-Nieuwe doelsituatie:
-Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel van hun gewenste temperatuur.
-
 Reden:
 Bij het testen vonden wij het te moeilijk om eten en drinken naar een student te laten brengen. Wij focussen ons nu op temperatuur. 
 
@@ -137,15 +129,32 @@ welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
 
 
 **Week 2**
-
-
 Testen 
+Tijdens het tweede week hadden wij nog het idee om met de Q-edison te werken. Het idee was om te bedenken hoe wij met het Q-edison eten te brengen naar studenten om hun comfortabel te maken zodat zij kunnen verder studeren. 
+
+Bij het testen hebben we een testruimte gecreerd waarin we in konden werken. De bedoeling was dat wij een testruimte creeren waarin wij genoeg ruimte hebben om aan tafel te kunnen werken en een muur hadden om onze bevindingen op te hangen zodat wij konden gaan brainstormen. 
+
+Onze visualisatie voor de  gegeven begrippen:
+
 
 Analyseren
+Bij het analyseren moesten wij met behulp van schetsen het verschil laten zien van perceptie en cognitie. Afbeelding kan je hieronder zien:
+
+Cognitief-model en een Mentaal-Model
+[https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160216_145500.jpg](Cognitief-model en mentaal model)
+
+Relatie tussen Human-Centerd-Design en Semiotiek.
+[https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160216_150314.jpg](Relatie tussen human centered design en semiothiek)
 
 Ontwerp
 
-Prototype 
+Probleem opdelen
+Beginsituatie: Student komt binnen en voelt zich oncomfortabel in de werkruimte.
+Doelsituatie: Onze doel is om het zo comfortabel mogelijk te maken voor de student door middel van eten en drinken te kunnen brengen.
+
+Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg ingewikkeld zijn. Wij hielden nog even vol en maakten een testplan  
+
+
 
 
 **Week 3**
@@ -170,5 +179,3 @@ Analyseren
 Ontwerp
 
 Prototype
-
-
