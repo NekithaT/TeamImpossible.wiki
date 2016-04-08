@@ -166,15 +166,29 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 
 
 **Week 3**
-
+Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afbakenen.   
 
 Testen 
 
+
 Analyseren
 
-Ontwerp
+Ontwerpen
+Tijdens het ontwerpen hebben wij ons vooral gefocust op ons eigen concept. We hebben geprobeerd het concept beter aan te scherpen en belangrijke elementen er om heen te bedenken. 
+ https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=IMG_4176.JPG 
 
-Prototype
+Prototype 
+Tijdens prototype hebben wij ons bezig gehouden met de start van onze eerst sensor,Tempratuur. 
+Omdat ons concept focust op tempratuur was het belangrijk dat deze sensor goed werd uitgevoerd. 
+
+Wij zij begonnen met het in elkaar zetten van de sensor zodat die goed zou werken.  
+Zie afbeelding: https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160302_141742.jpg 
+
+Daarna zijn we veder gegaan met coderen van de ardino: https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160302_142028.jpg 
+
+Uiteindelijk heeft dit geleid naar een  tempratuur meter: https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160302_150810.jpg 
+
+Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbeeldingen of video’s 
 
 
 **Week 4** (5) 
