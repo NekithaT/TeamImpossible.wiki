@@ -166,12 +166,24 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 
 
 **Week 3**
+
 Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afbakenen.   
 
 Testen 
 
+Deze week hadden we gecontroleerde testen gedaan die verband hadden met tempratuur. 
+Hier de video’s van de testen: 
 
-Analyseren
+Focustest in koude (werk)ruimte
+https://www.youtube.com/watch?v=M3P3WUupNBA 
+https://www.youtube.com/watch?v=aEvFP5Gx8Nk 
+
+Focustest in warme (werk)ruimte
+https://www.youtube.com/watch?v=PXwZv54ZGds 
+https://www.youtube.com/watch?v=PUHoTN2LBds 
+
+Uit deze testen kwam naar voren dat mensen zich beter konden concerteren in een warme ruimte dan in een koude ruimte. Blijkbaar heeft tempratuur verband met je concentratie vermogen. 
+Dit is een goede inzicht waar wij op in kunnen spelen. 
 
 Ontwerpen
 Tijdens het ontwerpen hebben wij ons vooral gefocust op ons eigen concept. We hebben geprobeerd het concept beter aan te scherpen en belangrijke elementen er om heen te bedenken. 
