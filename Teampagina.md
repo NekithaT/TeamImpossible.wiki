@@ -60,6 +60,8 @@ _Roepen_:
 
 **_Ontwerp_**
 
+Voor de fase ontwerp hebben we een planning gemaakt voor dit ontwerpblok, de ontwerpuitdaging geformuleerd en een lijst van vragen opgesteld voor de doelgroep. Ook hebben we een flow gekozen om uit te testen. 
+
 Planning ontwerpblok
 9:30- 13:00
 3 uur en 30 min
@@ -68,80 +70,110 @@ Planning ontwerpblok
 | ------------- |:-------------:| -----: |
 | 20 overgangen | 20 vragen     | Ontwerp|
 
-(rest volgt nog) 
+1. Hoe ziet je ideale werkruimte er uit?
+2. In wat voor werkruimte zou je op school beter kunnen werken?
+3. Welke materiaal zou je niet kunnen missen in je ideale werkruimte?
+4. Wat voor invloed hebben kleuren (muur, wand) op je?
+5. Ga je meer voor een persoonlijke werkruimte of ruimte voor teams en waarom?
+6. Wat voor soort tafels, bureaustoelen zouden jouw het meest op je gemak stellen?
+7. Speelt uitzicht een belangrijk rol?
+8. Beschrijf een werkruimte waar je je niet op je gemak voelt?
+9. In welke situaties werk je beter?
+10. Ga je voor een rustige werkruimte of kies je voor een ruimte met muziek/radio?
+11. In welke werkruimtes kan je echt niet werken?
+12. Noem alle benodigheden die je nodig hebt in je werkruimte?
+13. Speelt licht een belangrijk rol bij je ideale werkruimte?
+14. Zou je fijner werken in een werkruimte met planten?
+15. In wat voor werkruimte zou je thuis beter kunnen werken?
+16. Wat voor verschillen zie je in je ideale werkruimte thuis en op school?
+17. Wat voor overeenkomsten zie je in je ideale werkruimte thuis en op school?
+18. Zou je beter werken in een smartphone-free ruimte en waarom?
+19. Werk je liever met pen en papier of vanuit je laptop/computer?
+20. In hoeverre werkt een werkruimte motiverend of demotiverend voor je en waarom?
+21. Is een warm of koud werkruimte een belangrijk aspect voor je?
+
+Als flow hebben we ervoor gekozen voor een observering (filmen). We willen de respondent filmen tijdens het uitvoeren van een opdracht. Voor deze flow is een videoapparatuur nodig. 
+Flow: De doelgroep trailers laten bekijken van films, in 2 ruimtes met verschillende temperaturen, om erachter te komen hoe goed er geconcentreerd kan worden. 
+Stap 1: Beschikken over een laptop met internet 
+Stap 2: Opzoeken van 2 verschillende trailers op Youtube 
+Stap 3: De respondenten een korte introductie geven en uitleggen wat de opdracht is
+Stap 4: De respondent om de beurt de 1e trailer laten zien in een koude werkruimte en daarna vragen wat er allemaal is onthouden. De respondenten filmen en observeren tussendoor wat er allemaal gebeurt.   
+Stap 5: De respondenten vervolgens begeleiden naar een warme werkruimte en hetzelfde proces laten doorlopen. 
+Stap 6: De respondenten bedanken. 
+
+De mogelijke uitkomsten van bovenstaande flow zou kunnen zijn dat de respondenten in de ene werkruimte zich beter kunnen concentreren en meer informatie hebben kunnen onthouden dan de andere werkruimte. Wij verwachten dat er in een warme ruimte beter geconcentreerd kunnen worden. 
              
 **_Prototype_**
 
-werken testen met Q Edison
-* zintuigen Q edison.
-* zien
-* horen 
+_Welke zintuigen heeft de Q edison?_
+- Zien
+- Horen 
 
-actuatoren
-* hij geeft licht als hij rijd
-* hij geeft geluid als er een obstakel is
-* Q edison kan communiceren met elkaar
+_Welke actuatoren?_
+- Hij geeft licht als hij rijd
+- Hij geeft geluid als er een obstakel is
+- Q edisons kunnen communiceren met elkaar
 
-Hoe kan ik programmeren?
-* Door middel van een kabel en een software.
-* Ook behulp van een tutorial kan je ook bekijken hoe je het kan programmeren.
+_Hoe kan ik programmeren?_
+- Door middel van een kabel en een software.
+- Ook behulp van een tutorial kan je ook bekijken hoe je het kan programmeren.
 
-Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? 
-* frustraties
-* Experimenterend
-* Onderzoekend gedrag
-* Nieuwsgierig
-* Observerend gedrag
+_Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?_ 
+- Frustraties
+- Experimenterend
+- Onderzoekend gedrag
+- Nieuwsgierig
+- Observerend gedrag
 
-**Lijst van inputs en outputs**
-* Q Edison heeft horen als zintuig
-* Q Edison heeft zien als zintuig
-* Het geeft licht als hij rijd
-* Het geeft geluid als er een obstakel is
-* Q edison kan communiceren met elkaar
+_Lijst van inputs en outputs_
+- Q Edison heeft horen als zintuig
+- Q Edison heeft zien als zintuig
+- Het geeft licht als hij rijd
+- Het geeft geluid als er een obstakel is
+- Q edison kan communiceren met elkaar
 
-**lijst van bouwstenen voor flows met parameters**
-* Je kan het laten programmeren dat het licht volgt
-* Je kan het laten programmeren dat het een lijn volgt
-* Je kan het laten programmeren door een loopje te laten doen
+_Lijst van bouwstenen voor flows met parameters_
+- Je kan het laten programmeren dat het licht volgt
+- Je kan het laten programmeren dat het een lijn volgt
+- Je kan het laten programmeren door een loopje te laten doen
 
-**lijst voorbeeld cases **
-* Je kan voedsel laten sturen
-* je kan water laten sturen
-* je kan iemand aangeven om te bewegen
+_Lijst voorbeeld cases_
+- Je kan voedsel laten sturen
+- Je kan water laten sturen
+- Je kan iemand aangeven om te bewegen
 
-Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+_Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?_
 Horen en zien
 
-Wat zijn de beperkingen van de Q Edison?
-* donkere kleuren niet zien
-* moeite met programmeren
-* Het kan niet op dik tapijt rijden
-* Zijn gezichtsveld is beperkt
-* Het kan niet praten
-* Het kan niet vliegen
-* Het kan niet opgeladen worden
-* Het kan geen emotie tonen
-* Je kan niet op afstand programmeren
-* Het kan niet meerdere programma’s te gelijk uitvoeren
-* Het kan geen heuvel oprijden
-* Als het een obstakel niet kan vermijden rijd hij verder. Hij kan niet stoppen
-* Op zijn kop kan hij niet functioneren
-* Het kan niet op de zand rijden
-* Het kan niet op gras rijden
-* Het is niet waterproof
-* Het heeft geen intelligentie
-* Je kan niet resetten
-* Het kan niet voelen
-* Het kan niet proeven
-* Het kan niet luisteren
-* Het kan niet zonder batterij
-* Het kan water niet als obstakel zien
-* Het kan zichzelf niet herstellen als hij omgevallen is
-* Het kan niet nadenken.
-* Het werkt niet als er wat op ligt
+_Wat zijn de beperkingen van de Q Edison?_
+- donkere kleuren niet zien
+- moeite met programmeren
+- Het kan niet op dik tapijt rijden
+- Zijn gezichtsveld is beperkt
+- Het kan niet praten
+- Het kan niet vliegen
+- Het kan niet opgeladen worden
+- Het kan geen emotie tonen
+- Je kan niet op afstand programmeren
+- Het kan niet meerdere programma’s te gelijk uitvoeren
+- Het kan geen heuvel oprijden
+- Als het een obstakel niet kan vermijden rijd hij verder. Hij kan niet stoppen
+- Op zijn kop kan hij niet functioneren
+- Het kan niet op de zand rijden
+- Het kan niet op gras rijden
+- Het is niet waterproof
+- Het heeft geen intelligentie
+- Je kan niet resetten
+- Het kan niet voelen
+- Het kan niet proeven
+- Het kan niet luisteren
+- Het kan niet zonder batterij
+- Het kan water niet als obstakel zien
+- Het kan zichzelf niet herstellen als hij omgevallen is
+- Het kan niet nadenken.
+- Het werkt niet als er wat op ligt
 
-welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
+Welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
 
 ***
 **Week 2**
