@@ -231,7 +231,7 @@ Uiteindelijk heeft dit geleid naar een  tempratuur meter: https://www.dropbox.co
 
 Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbeeldingen of video’s 
 
-###### na input komt...
+#### na input komt...
 
 Inhoud hier
 
