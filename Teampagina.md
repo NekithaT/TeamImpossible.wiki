@@ -175,7 +175,7 @@ Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afteb
 #####Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
 
 - Wishbone Smart thermometer (Fetullah)
-Wishbone regelt contactloos de temperatuur binnen maar ook buiten. Het laat zien hoe warm of koud het binnen of buiten is. Kan naast kamer ook lichaamstemperatuur meten.
+Wishbone regelt contactloos de temperatuur binnen maar ook buiten. Het laat zien hoe warm of koud het binnen of buiten is. Kan naast kamer ook lichaamstemperatuur meten. Link met ons concept het contactloos kunnen regelen van temperatuur, Extra voordeel voor ons concept: wat als ons wearable ook lichaamstemperatuur zou kunnen meten en de kamertemperatuur in balans zou houden.
 
 - Apple Watch (Ritchie)
 De Apple watch is een modern/luxe wearable waar heelveel mee mogelijk is. Verband met ons concept is natuurlijk dat het om een smartwearable gaat. Er zit een hartslagmeter in verwerkt dat ook voor ons project een rol zou kunnen spelen. Wat is de harslag van iemand die het heel warm heeft of juist heel koud heeft?
@@ -186,7 +186,7 @@ De Nest thermometer past zich automatisch aan je leefritme aan. Na het een week 
 - E-Control systems (My)
 E control systems screent draadloos de temperatuur. Link met concept: Omdat wij een wearable als product hebben zal het straks belangrijk zijn om draadloos ook de temperatuur te kunnen screenen. Voor het binnenhalen van grootschalig data.
 
-#####Voorbij het vaccuum
+####Voorbij het vaccuum
 
 Inhoud hier
 
@@ -215,8 +215,8 @@ Ontwerpen
 Tijdens het ontwerpen hebben wij ons vooral gefocust op ons eigen concept. We hebben geprobeerd het concept beter aan te scherpen en belangrijke elementen er om heen te bedenken. 
  https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=IMG_4176.JPG 
 
-### Protoypen
-#### sensor, open u! 
+#### Protoypen
+##### sensor, open u! 
 
 Tijdens prototype hebben wij ons bezig gehouden met de start van onze eerst sensor,Tempratuur. 
 Omdat ons concept focust op tempratuur was het belangrijk dat deze sensor goed werd uitgevoerd. 
