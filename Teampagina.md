@@ -217,7 +217,7 @@ Tijdens het ontwerpen hebben wij ons vooral gefocust op ons eigen concept. We he
  https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=IMG_4176.JPG 
 
 #### Protoypen
-##### sensor, open u! 
+#### sensor, open u! 
 
 Tijdens prototype hebben wij ons bezig gehouden met de start van onze eerst sensor,Tempratuur. 
 Omdat ons concept focust op tempratuur was het belangrijk dat deze sensor goed werd uitgevoerd. 
