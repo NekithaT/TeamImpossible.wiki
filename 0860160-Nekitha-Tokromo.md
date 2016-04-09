@@ -137,6 +137,12 @@ Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo verget
 
 ***
 
+**PROTOTYPE WEEK 2**
+
+Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
+
+***
+
 **TESTEN WEEK 3**
 
 De hypothese
@@ -172,3 +178,23 @@ Nest is een smart thermostaat. Je kan het zo instellen dat het weet wanneer je w
 
 _Relevant_
 Het is relevant voor ons project omdat wij ook iets willen ontwerpen wat te maken heeft met temperatuur. Aspecten zoals het meten van temperatuur en dat het persoonlijker kan worde.
+
+***
+
+**PROTOTYPE WEEK 3**
+
+***
+
+**TESTEN WEEK 4**
+
+***
+
+**ANALYSE WEEK 4**
+
+***
+
+**ONTWERPEN WEEK 4**
+
+***
+
+**PROTOTYPE WEEK 4**
