@@ -167,6 +167,18 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 
 **Week 3**
 
+#####Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+
+- Wishbone Smart thermometer (Fetullah)
+Wishbone regelt contactloos de temperatuur binnen maar ook buiten. Het laat zien hoe warm of koud het binnen of buiten is. Kan naast kamer ook lichaamstemperatuur meten.
+
+- Apple Watch (Ritchie)
+De Apple watch is een modern/luxe wearable waar heelveel mee mogelijk is. Verband met ons concept is natuurlijk dat het om een smartwearable gaat. Er zit een hartslagmeter in verwerkt dat ook voor ons project een rol zou kunnen spelen. Wat is de harslag van iemand die het heel warm heeft of juist heel koud heeft?
+- Demotica (Marije)
+Met Demotica is het mogelijk om verschillende apparaten te besturen met 1 apparaat. Alle apparaten zijn dus gelinkt naar Demotica. Link met ons concept kan zijn dat verschillende wearables die er binnen een bepaalde ruimte gedragen wordt, dat hiermee gemiddeldes doorgegeven wordt van de temperatuur.
+- ..... (Nekitha)
+- ..... (My)
+
 Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afbakenen.   
 
 Testen 
