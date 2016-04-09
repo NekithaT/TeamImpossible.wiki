@@ -3,11 +3,15 @@ ________________________________________________________________________________
 
 **Week 1 TESTEN**
 
-##### indiviueel: een backbone voor het opstellen van een gecontroleerd experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
+##### 
 
-Lorup ipsum
-Lorum ipsum
-Lorum ipsum
+Bij het testen hebben we meerdere experimenten uitgevoerd met de Edison. Hieruit zou moeten blijken hoe effectief de Edison is en wat de mogelijkheden/beperkingen zijn. Voor we mochten beginnen met testen heb ik en mijn teamgenoten een paar theorie filmpjes bekeken. Ik vond deze zeer lastig en begreep er eerlijk gezegd niet zo heel van. Het ging over gecontroleerde experimenten en variabelen het werd steeds ingewikkelder.
+Na het bekijken van de filmpjes kon ik en mijn teamgenoten aan de slag met filmen en experimenteren met de Edison:
+Al snel bleek dat de Edison beter reageerde op donkere/zwarte kleuren en minder goed op lichtere/witte kleuren, ook weerspiegeling zorgde ervoor dat de Edison minder goed reageerde.
+
+https://vimeo.com/154722716
+
+
 _________________________________________________________________________________________________________________
 
 **Week 1 ANALYSEREN**
