@@ -36,7 +36,17 @@ Het verschil tussen perceptie en gewaarwording is dat bij perceptie ieder het ge
 
 ##### Individuele intro video op paradox
 
-Als team hebben we 2 video's gemaakt waarin we eerst een belangrijk voorbeeld lieten zien van wat de mens en Q Edison allebei kunnen. In onze 2e filmpje hebben we iets gemaakt wat de Edison niet kan doen wat wij mensen wel kunnen. (filmpjes onder wiki pagina video's).
+Als team hebben we 2 video's gemaakt waarin we eerst een belangrijk voorbeeld lieten zien van wat de mens en Q Edison allebei kunnen. In onze 2e filmpje hebben we iets gemaakt wat de Edison niet kan doen wat wij mensen wel kunnen. De filmpjes zijn hieronder te vinden:
+
+- Ontwijken
+
+https://vimeo.com/154732589
+https://vimeo.com/154732610
+
+- Roepen
+
+https://vimeo.com/154733096
+https://vimeo.com/154733416
 _________________________________________________________________________________________________________________
 **Week 1 ONTWERPEN**
 
