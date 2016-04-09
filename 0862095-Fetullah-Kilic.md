@@ -191,7 +191,39 @@ ________________________________________________________________________________
 
 **Week 1 PROTOTYPEN**
 
+###### werken testen met Q Edison
 
+###### zintuigen Q edison.
+- zien
+- horen
+- actuatoren
+
+- hij geeft licht als hij rijd
+- hij geeft geluid als er een obstakel is
+- Q edison kan communiceren met elkaar
+
+De edison kan je programmeren doormiddel van een kabel en software, er zijn veel tutorials beschikbaar op internet voor  beginners. Handig voor mij aangezien ik totaal niet kan programmeren.
+
+
+*Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? *
+
+- frustraties
+- Experimenterend
+- Onderzoekend gedrag
+- Nieuwsgierig
+- Observerend gedrag
+
+
+Lijst van inputs en outputs
+
+De Q edison kan horen en zien (zintuigen). Verde rgeeft het licht en geluid wanneer je het voor het eerst start maar ook tijdens het rijden geeft de Edison licht, bij obstakels reageert te Q Edison ook met geluid. De 2 Q Edisons die we getest hebben kunnen elkaar herkennen en dus communiceren met elkaar is mogelijk.
+
+lijst van bouwstenen voor flows met parameters
+De Q edison kan je programmeren zodat het een bepaalde lijn volgt, licht volgt en of een bepaalde loop nadoet.
+
+- Je kan het laten programmeren dat het licht volgt
+- Je kan het laten programmeren dat het een lijn volgt
+- Je kan het laten programmeren door een loopje te laten doen
 
 _________________________________________________________________________________________________________________
 
