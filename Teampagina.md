@@ -180,7 +180,8 @@ De Apple watch is een modern/luxe wearable waar heelveel mee mogelijk is. Verban
 Met Demotica is het mogelijk om verschillende apparaten te besturen met 1 apparaat. Alle apparaten zijn dus gelinkt naar Demotica. Link met ons concept kan zijn dat verschillende wearables die er binnen een bepaalde ruimte gedragen wordt, dat hiermee gemiddeldes doorgegeven wordt van de temperatuur.
 - Nest (Nekitha)
 De Nest thermometer past zich automatisch aan je leefritme aan. Na het een week gebruikt te hebben weet Nest hoe hij de temperatuur moet regelen voor je. Link met ons concept: Het zou leuk zijn als onze wearable ook in staat is om bepaalde gedragingen te analyseren en vervolgens zelf de temperatuur zou regelen.
-- ..... (My)
+- E-Control systems (My)
+E control systems screent draadloos de temperatuur. Link met concept: Omdat wij een wearable als product hebben zal het straks belangrijk zijn om draadloos ook de temperatuur te kunnen screenen. Voor het binnenhalen van grootschalig data.
 
 #####Voorbij het vaccuum
 
