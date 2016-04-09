@@ -119,31 +119,77 @@ _5e flow: Situatie creëren._
   - Weinig licht
   - Veel licht
 
-**PROTOTYPEN WEEK 1**
-
 ***
 
 **TESTEN WEEK 2**
+
+Workshop:
+Ik heb er voor gekozen om voor de 3D printen workshop te doen. De reden hiervoor is omdat wij het graag willen leren voor ons concept. Voor ons concept hebben we een wearable voor onze arm. 3D printen zou een goede workshop zijn. Ik verwacht dat wij leren hoe je een 3D print maakt.
+
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de basis elementen zijn van een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?
+Doe dit aan de hand van een eigen gekozen concreet voorbeeld (vergelijkbaar met hoe dit is gedaan in de bestudeerde video’s).
+Geef tenslotte aan hoe je een gedragsexperiment kunt valideren.
+
+Definition of Done
+
+Maak de visualisatie m.b.t. de gedragsexperiment begrippen vindbaar op de team
+Wiki.
+Maak de beschrijving / reflectie m.b.t wat volgens jouw de basis elementen zijn van
+een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare
+kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaal.
 
 ***
 
 **ANALYSE WEEK 2**
 
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+Is er een analogie met User Interface Design?
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+
+Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.
+Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?
+
 ***
 
 **ONTWERPEN WEEK 2**
+per student: een diagram om van A naar B te komen
+per student: een omschrijving van een test die bewijst dat je het fout hebt
 
 Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
+
+ beschrijf de variabelen
+ beschrijf manieren waarop het fout kan gaan
+ beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt
+ bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.
+ als team: beschrijf voor elke trede op de "ladder of enchantment" ( zie hier voor tips) een paar mogelijke invullingen
 
 ***
 
 **PROTOTYPE WEEK 2**
 
-Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
+individueel: per sensor:
+typenummer en fabrikant
+prijs
+soort sensor
+moeilijkheidsgraad in één, twee of drie sterren
+grenswaarden en nauwkeurigheid
+mogelijkheden binnen het concept
+
+individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
 
 ***
 
 **TESTEN WEEK 3**
+
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
 
 De hypothese
 Wij denken dat studenten bij een warmere omgeving meer onthoudt en dat dus comfortabele werkomgeving geeft.
