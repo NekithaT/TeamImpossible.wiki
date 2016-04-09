@@ -165,6 +165,7 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 ***
 
 **Week 3**
+
 Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer aftebakenen.   
 
 ### Ontwerpen
