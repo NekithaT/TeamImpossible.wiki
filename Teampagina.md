@@ -35,11 +35,27 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 **Week 1**
 
 
-Testen 
+**_Testen_**
 
-Analyseren
+In de eerste week hebben wij tijdens de testfase de filmpjes bekeken over "Scientific method" en in het team besproken wat de basis elementen zijn van een gecontroleerd experiment. 
 
-Ontwerp
+We hebben dit vervolgens aanschouwelijk gemaakt met behulp van de Q edison en op video vastgelegd. We wilden te weten komen wat de Q edison kan en wat de mogeijke beperkingen zijn. Na het experimenteren met de Q edison, hebben wij kunnen concluderen dat het beter reageert op donkere en vooral zwarte kleuren en minder goed op lichtere kleuren. Hieronder vindt u de links naar de opgenomen video's:
+
+Test Q edison zwarte objecten:
+<br>https://vimeo.com/154722716
+
+Ontwijken:
+<br>https://vimeo.com/154732589
+<br>https://vimeo.com/154732610
+
+Roepen:
+<br>https://vimeo.com/154733096
+<br>https://vimeo.com/154733416
+
+**_Analyseren_**
+
+**_Ontwerp_**
+
 Planning ontwerpblok
 9:30- 13:00
 3 uur en 30 min
@@ -50,30 +66,28 @@ Planning ontwerpblok
 
 (rest volgt nog) 
              
-Prototype
+**_Prototype_**
 
-**werken testen met Q Edison**
+werken testen met Q Edison
 * zintuigen Q edison.
 * zien
 * horen 
 
-**actuatoren**
+actuatoren
 * hij geeft licht als hij rijd
 * hij geeft geluid als er een obstakel is
 * Q edison kan communiceren met elkaar
 
-**Hoe kan ik programmeren?**
+Hoe kan ik programmeren?
 * Door middel van een kabel en een software.
 * Ook behulp van een tutorial kan je ook bekijken hoe je het kan programmeren.
 
-**Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? **
+Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? 
 * frustraties
 * Experimenterend
 * Onderzoekend gedrag
 * Nieuwsgierig
 * Observerend gedrag
-
-**Definition of done**
 
 **Lijst van inputs en outputs**
 * Q Edison heeft horen als zintuig
@@ -81,7 +95,6 @@ Prototype
 * Het geeft licht als hij rijd
 * Het geeft geluid als er een obstakel is
 * Q edison kan communiceren met elkaar
-
 
 **lijst van bouwstenen voor flows met parameters**
 * Je kan het laten programmeren dat het licht volgt
@@ -93,11 +106,10 @@ Prototype
 * je kan water laten sturen
 * je kan iemand aangeven om te bewegen
 
-
 Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 Horen en zien
 
-**Wat zijn de beperkingen van de Q Edison?**
+Wat zijn de beperkingen van de Q Edison?
 * donkere kleuren niet zien
 * moeite met programmeren
 * Het kan niet op dik tapijt rijden
