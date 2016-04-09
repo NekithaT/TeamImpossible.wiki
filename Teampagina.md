@@ -45,17 +45,18 @@ We hebben basiselementen van een gecontroleerd experiment vervolgens aanschouwel
 Test Q edison zwarte objecten:
 <br>https://vimeo.com/154722716
 
-Ontwijken:
+**_Analyseren_**
+
+Tijdens de fase analyseren hebben wij als team 
+Om te bewijzen dat de menselijke maat van toepassing is op drones, hebben we een aantal video's opgenomen. Eerst hebben we video's opgenomen waarbij we laten zien wat de mens en Q edison beiden kunnen uitvoeren. Daarna hebben we video's opgenomen waarbij we laten zien wat een mens wel kan doen en wat een Q edison niet kan doen. Hieronder vindt u de bijbehorende video's.
+
+_Ontwijken_:
 <br>https://vimeo.com/154732589
 <br>https://vimeo.com/154732610
 
-Roepen:
+_Roepen_:
 <br>https://vimeo.com/154733096
 <br>https://vimeo.com/154733416
-
-**_Analyseren_**
-
-
 
 **_Ontwerp_**
 
