@@ -164,8 +164,10 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 
 ***
 
-
 **Week 3**
+### Ontwerpen
+
+####Vul het vaccuum
 
 #####Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
 
@@ -176,8 +178,13 @@ Wishbone regelt contactloos de temperatuur binnen maar ook buiten. Het laat zien
 De Apple watch is een modern/luxe wearable waar heelveel mee mogelijk is. Verband met ons concept is natuurlijk dat het om een smartwearable gaat. Er zit een hartslagmeter in verwerkt dat ook voor ons project een rol zou kunnen spelen. Wat is de harslag van iemand die het heel warm heeft of juist heel koud heeft?
 - Demotica (Marije)
 Met Demotica is het mogelijk om verschillende apparaten te besturen met 1 apparaat. Alle apparaten zijn dus gelinkt naar Demotica. Link met ons concept kan zijn dat verschillende wearables die er binnen een bepaalde ruimte gedragen wordt, dat hiermee gemiddeldes doorgegeven wordt van de temperatuur.
-- ..... (Nekitha)
+- Nest (Nekitha)
+De Nest thermometer past zich automatisch aan je leefritme aan. Na het een week gebruikt te hebben weet Nest hoe hij de temperatuur moet regelen voor je. Link met ons concept: Het zou leuk zijn als onze wearable ook in staat is om bepaalde gedragingen te analyseren en vervolgens zelf de temperatuur zou regelen.
 - ..... (My)
+
+#####Voorbij het vaccuum
+
+
 
 Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afbakenen.   
 
