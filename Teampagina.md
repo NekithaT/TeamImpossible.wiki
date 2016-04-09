@@ -165,7 +165,10 @@ Tijdens het ontwerpen van een testplan kwamen wij erachter dat onze concept erg 
 ***
 
 **Week 3**
+Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer aftebakenen.   
+
 ### Ontwerpen
+
 
 ####Vul het vaccuum
 
@@ -185,11 +188,14 @@ E control systems screent draadloos de temperatuur. Link met concept: Omdat wij 
 
 #####Voorbij het vaccuum
 
+Inhoud hier
 
 
-Voor week 3 hebben wij ons vooral veel gefocust op ons concept om het meer afbakenen.   
 
-Testen 
+
+
+####Testen 
+
 
 Deze week hadden we gecontroleerde testen gedaan die verband hadden met tempratuur. 
 Hier de video’s van de testen: 
@@ -209,8 +215,9 @@ Ontwerpen
 Tijdens het ontwerpen hebben wij ons vooral gefocust op ons eigen concept. We hebben geprobeerd het concept beter aan te scherpen en belangrijke elementen er om heen te bedenken. 
  https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=IMG_4176.JPG 
 
+### Protoypen
 #### sensor, open u! 
-Prototype 
+
 Tijdens prototype hebben wij ons bezig gehouden met de start van onze eerst sensor,Tempratuur. 
 Omdat ons concept focust op tempratuur was het belangrijk dat deze sensor goed werd uitgevoerd. 
 
@@ -222,6 +229,10 @@ Daarna zijn we veder gegaan met coderen van de ardino: https://www.dropbox.com/s
 Uiteindelijk heeft dit geleid naar een  tempratuur meter: https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=20160302_150810.jpg 
 
 Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbeeldingen of video’s 
+
+###### na input komt...
+
+Inhoud hier
 
 
 **Week 4** (5) 
