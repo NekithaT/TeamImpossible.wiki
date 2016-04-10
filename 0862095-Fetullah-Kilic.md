@@ -424,27 +424,40 @@ ________________________________________________________________________________
 
 **Week 3 ANALYSEREN**
 
+##### Communicatie als zuivere vorm van informatiedracht
+
 
 ##### Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 
-- Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? 
+###### Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? 
 Communicatie is niet alleen praten, soms vertel je meer met gebaren dan alleen woorden.
- 
-- Welke vakgebieden houden zich bezig met communicatie?
-Bijna alle vakgebieden waar onderlinge communicatie van belang is speelt hier een rol bij. Dit kan de interne communicatie van een afdeling zijn maar ook de externe communicatie met bijv. een klant.
+- Als CMDers zijn wij continu bezig in het bedenken van concepten en ontwerp oplossingen om dit te kunnen doen zijn we vaak aan het interviewen, observeren en vervolgens ontwerpen we de eerste interactie. De interaction design die dus tussen mens en product zit testen we weer met mensen dit noemen we ook wel human-centered design. Als wij al deze aspecten van het communiceren niet begrijpen, hoe zouden de mensen onze ontworpen producten dan begrijpen? daarom is het als CMDer heel belangrijk om alle kanten van het communiceren te begrijpen dus niet alleen het praten maar ook gebaren enz.
 
-- Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+###### Welke vakgebieden houden zich bezig met communicatie? Bijna alle vakgebieden waar onderlinge communicatie van belang is speelt hier een rol bij. Dit kan de interne communicatie van een afdeling zijn maar ook de externe communicatie met bijv. een klant.
+- Veel communicatie opleidingen op de hogeschool Rotterdam instituut CMI houden zich bezig met communicatie. Dit zijn onder andere: Communicatie, CMD, CDM in lichte mate misschien ook MT. Beroepen: Interaction Designer, Visual designer, Concepter.
+
+###### Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
 Zender-ontvanger
-- ![](http://www.inez-tc.nl/uploads/files/Screen_Shot_2013-07-03_at_12.28_.30_PM_.png)
+
 Signaal-ruis verhouding
 De in decibel uitgedrukte waarde tussen de ruis en het maximale geluidsniveau.
 
+- ![](http://www.inez-tc.nl/uploads/files/Screen_Shot_2013-07-03_at_12.28_.30_PM_.png)
 
-- Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
 
-- Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+###### Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+- Als CMDER is het zeer belangrijk om te weten waar ruis vandaan komt. Zodat er oplossingen voor bedacht kan worden. Een goed voorbeeld hiervan is heel veel tekst gebruiken in een handleiding waarvan de doelgroep niet echt wil lezen. Dit kan dan opgelost worden met meer afbeeldingen. Als CMDer vind je het probleem en lost het probleem op in dit geval is dan te veel tekst dat niet gelezen wordt in een handleiding ruis.
 
-Lorum Ipsum
+###### Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+- De Sensory gap is de kloof (gap) tussen een object in de wereld en de informatie in een beschrijving  van een opgeslagen scene.
+- De semantic gap is het gebrek aan overeenstemming tussen de informatie dat men kan halen uit de visuele data en de interpretatie  dat de zelfde data heeft voor een gebruiker in een bepaalde situatie.
+
+De koppeling hiervan met de communicatieve aspecten van moderne multimedia dus beelden delen (video) en geluiden (audio) die vastgelegd worden met behulp van multimedia. Wij mensen zijn de ontvangers van deze beelden. Maar de gap de kloof/gat is dus het gebrek aan informatie dat wij zelf binnen krijgen maar niet kunnen (her)gebruiken 
+
+[Bron](http://infolab.stanford.edu/~wangz/project/imsearch/review/JOUR/datta.pdf
+)
+
+
 
 _________________________________________________________________________________________________________________
 
@@ -500,4 +513,3 @@ Vragen
 - Wat is de meest ideale kamertemperatuur?
 - Bij welke temperatuur begint iemand zijn focus te verliezen? (Hoe warm of hoe koud?)
 - Hoe creëer je een balans tussen kamertemperatuur en lichaamstemperatuur?
-
