@@ -168,7 +168,10 @@ Variables
 Nominal scale: waar de volgorde niet uit maakt het blijft het zelfde. 
 Ordinal Scale: waar de volgorde wel uit maakt. Maar waar de ruimte er tussen niet uitmaakt. 
 Interval Scale: waar de volgorde en ruimte tussen het onderzoek wel belangrijk is maar de niet hoe vaak. 
-Ratio Scale: hier is alles belangrijk. _______________________________________________________________________________________________________________
+Ratio Scale: hier is alles belangrijk.
+
+__________________________________________________________________________________________________________________________
+
 
 **PERCEPTIE versus COGNITIE**
 
