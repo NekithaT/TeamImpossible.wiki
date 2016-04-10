@@ -134,14 +134,19 @@ Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de basis element
 Doe dit aan de hand van een eigen gekozen concreet voorbeeld (vergelijkbaar met hoe dit is gedaan in de bestudeerde video’s).
 Geef tenslotte aan hoe je een gedragsexperiment kunt valideren.
 
-Definition of Done
+Reliability: wanneer de beoordeling steeds dezelfde resultaten leveren.
 
-Maak de visualisatie m.b.t. de gedragsexperiment begrippen vindbaar op de team
-Wiki.
-Maak de beschrijving / reflectie m.b.t wat volgens jouw de basis elementen zijn van
-een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare
-kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaal.
+Inter-rater reliability: wanneer twee verschillende mensen hetzelfde antwoord geven bij het gebruik van dezelfde beoordeling.
 
+Test-retest reliability: wanneer een evaluatie steeds hetzelfde resultaten weergeeft.
+
+Validity: wanneer een evaluatie nauwkeurig meet wat het zou moeten meten.
+
+Construct validity: Wanneer een beoordeling meet wat het hoort te meten.
+
+Assessment bias: wanneer verschillende groepen van mensen consequent verschillende uitkomsten op een test hebben.
+
+Psychologische assessments helpen psychologen diagnosticeren en behandelen van patiënten.
 ***
 
 **ANALYSE WEEK 2**
@@ -172,9 +177,6 @@ Mentaal model : de mentale representatie van de manier waarop het systeem werkt 
 
 Bij cognitieve functies zal er ook hetzelfde probleem ontstaan omdat je de informatie die je heb opgenomen nog moet verwerken en leren. Het kan dan zijn dat je niet al je cognitieve functies kan gebruiken om dat sommige zwakker zijn dan het andere.
 
-_Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_
-
-_Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment._
 _Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?_
 
 Bij linkerhelft hoort logisch denken, strategisch, rationaliteit, etc. bij.
@@ -214,10 +216,6 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
 
 **TESTEN WEEK 3**
 
-Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
-
-Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
-
 De hypothese
 Wij denken dat studenten bij een warmere omgeving meer onthoudt en dat dus comfortabele werkomgeving geeft.
 
@@ -227,6 +225,12 @@ Resultaten:
 Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
 
 Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
+
+![resultaten](https://cdn.pbrd.co/images/5cNkWBk.png)
+
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+
+Voor het testen hadden wij geen aannames gemaakt. Wij wouden alleen kijken wat ze onthouden tijdens het kijken van een filmpje. Na dat we de filmpjes bekeken zagen we dat bewegen ook een issue was en dat ook relevante informatie was. Door zich bezig te houden met bewegen om warm te houden beinvloed dat het concentratie van het bekijken naar het filmpje.
 
 ***
 
@@ -244,7 +248,7 @@ _Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeel
 
 Omdat ruis in verschillende vormen komen zoals bij fysiologische ruis kan te maken hebben met het behalen van deadlines kan het nodige stress veroorzaken waardoor je niet goed je deadline kan behalen.
 
-Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+_Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?_
 
 Ja want als een persoon met elkaar communiceert kan de ander persoon de informatie niet kunnen verwerken door vanwege ruis bijvoorbeeld te harde muziek waardoor ze elkaar niet kunnen verstaan.
 
@@ -310,5 +314,7 @@ _3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voor
 _4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_
 
 Het kan zo een voordeel zijn voor mensen met autisme. Mensen met autisme kunnen zich dan beter ontwikkelen door nieuwe technologieen.
+
+
 
 ***
