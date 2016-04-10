@@ -254,6 +254,16 @@ order, verschillen en ratio
 
 **Week 2 ANALYSEREN**
 
+###### PERCEPTIE versus COGNITIE
+
+Inhoud hier
+
+
+###### STROOP EFFECT & LATERALISATIE van het BREIN
+
+Inhoud hier
+
+
 _________________________________________________________________________________________________________________
 
 **Week 2 ONTWERPEN**
