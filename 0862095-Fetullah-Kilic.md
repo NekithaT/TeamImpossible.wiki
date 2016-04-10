@@ -315,9 +315,16 @@ ________________________________________________________________________________
 
 **Week 2 ONTWERPEN**
 
+###### Probleem opdelen
+
 ![](http://oi66.tinypic.com/10msjmt.jpg)
 
 ![](http://oi67.tinypic.com/2z82ivq.jpg)
+
+Omschrijving test waaruit blijkt dat het fout gaat
+- Vaak ben je alleen of in een groepje aan het werken op school soms met muziek aan soms zonder. Maar je bent geconcentreerd aan het werk. Tot op het moment dat je wil gaan snacken. Je neemt een korte break en eten wordt voor je verzorgd maar na die break heb je opeens geen zin meer om door te werken en kan je je niet meer focussen op je werk.
+
+
 
 _________________________________________________________________________________________________________________
 
