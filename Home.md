@@ -26,5 +26,5 @@ ________________________________________________________________________________
 [0860160 Nekitha Tokromo](https://github.com/NekithaT/TeamImpossible/wiki/0860160-Nekitha-Tokromo)
 _________________________________________________________________________________________________________________
 
-[0869231 Ritchie Donkers](https://github.com/NekithaT/TeamImpossible/wiki/Ritchie)
+[0869231 Ritchie Donkers](https://github.com/NekithaT/TeamImpossible/wiki/0869231-Ritchie-Donkers)
 _________________________________________________________________________________________________________________
