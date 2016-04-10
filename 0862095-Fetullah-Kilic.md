@@ -609,3 +609,9 @@ Zoals ik eerder in week 2 heb aangegeven was mijn keuze voor het lasercutten van
 De eerste 25 minuten kregen we een introductie, en hebben we meegekregen hoe de lasercutters werken en waarmee we rekening hoorden te houden in Illustrator. Vervolgens zijn we naar de lasercutters gegaan en kregen daar ook het nodige uitleg. Hierna mocht iedereen iets ontwerpen. Ik heb voor iets simpels gekozen ik heb de maan en ster van het Turkse vlag ontworpen in Illustrator en deze als sleuterhanger laten laseren. Ik ben zeer tevreden over het resultaat en zou graag in de toekomst meer uitdagende dingen willen doen met lasercutten. Het resultaat is hieronder te vinden:
 
 ![](http://s16.postimg.org/shtv6pe91/lasercutten.png)
+
+_______________________________________________________________________________________________________________
+
+**EXPO**
+
+[Alles over de expo is hier terug te vinden] (https://github.com/NekithaT/TeamImpossible/wiki/Expo)
