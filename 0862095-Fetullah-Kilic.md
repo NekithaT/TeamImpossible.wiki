@@ -555,7 +555,5 @@ ________________________________________________________________________________
 
 ###### 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service 
 
-Op de Wijnhaven hebben we een 2e experiment uitgevoerd. We hebben dit keer gebruik gemaakt van een heel koud ruimte buiten op de 5e verdieping van Wijnhaven. vervolgens zijn we naar binnengelopen met de Arduino en hebben gekeken hoe snel de temperatuursensor zou gaan reageren. 
-
-[Resultaat is hier te vinden] (https://www.youtube.com/watch?v=8AlwdtZI3Ro)
+Op de Wijnhaven hebben we een 2e experiment uitgevoerd. We hebben dit keer gebruik gemaakt van een heel koud ruimte buiten op de 5e verdieping van Wijnhaven. vervolgens zijn we naar binnengelopen met de Arduino en hebben gekeken hoe snel de temperatuursensor zou gaan reageren. [Resultaat/video is hier te vinden] (https://www.youtube.com/watch?v=8AlwdtZI3Ro)
 
