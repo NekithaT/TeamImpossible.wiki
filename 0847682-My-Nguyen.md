@@ -7,7 +7,7 @@ We hebben de basiselementen van een gecontroleerd experiment vervolgens aanschou
 
 Test Q edison zwarte objecten: 
 <br>https://vimeo.com/154722716
-
+***
 **Analyseren**
 
 **_Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones_**
