@@ -27,7 +27,9 @@ De bedoeling is hoeveel ze kunnen onthouden in een filmpje. Wat gaat veranderen 
 Resultaten: Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
 
 Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
+__________________________________________________________________________________________________________________________
 
+**Concept**
 ***
 
 # Opdrachten
