@@ -225,18 +225,43 @@ Nest is een smart thermostaat. Je kan het zo instellen dat het weet wanneer je w
 _Relevant_
 Het is relevant voor ons project omdat wij ook iets willen ontwerpen wat te maken heeft met temperatuur. Aspecten zoals het meten van temperatuur en dat het persoonlijker kan worde.
 
+Leuk dat je weet wat er nu is, maar wat gaat er komen? Hoe zou een huidig IoT product er over een paar jaar -wanneer jullie product op de markt komt- eruit zien? Hoe zullen de fabrikanten reageren op jullie product? Wie zijn partners en wie concurrenten?
+
+Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoektermen zoals ubiquitous computing, internet of things, home automation, smart home en smart city zich ontwikkelen. Welke termen dalen en wat zijn de stijgers? Kun je een nieuwe term voorstellen? 
+Laat twee concepten vechten met Google Fight. Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015. Combineer dit met de ladder of enchantment en de human drives in de periodic table om de eigenschappen van het produt van je toekomstige concurrenten of partners te voorspellen.
+
+Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden?
+
 ***
 
 **PROTOTYPE WEEK 3**
 
+wat heb je nodig om de sensor te laten werken?
+hoe weet je dat je sensor werkt?
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?
+
 ***
 
 **TESTEN WEEK 4**
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
 
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
 ***
 
 **ANALYSE WEEK 4**
 
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+1. Waarom is het van belang om kennis te hebben over ToM?
+2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
+3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
+4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
+2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?
+3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
+4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
 ***
 
 **ONTWERPEN WEEK 4**
