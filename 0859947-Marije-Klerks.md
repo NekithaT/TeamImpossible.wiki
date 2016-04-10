@@ -144,14 +144,58 @@ Kies een rustige locatie uit waar de test persoon zich thuis voelt. De gewenste 
 
 
 --------------------------------------------------------------------------------------------------------------------------
+**Week 2 **
 
 **RELIABILITY & VALIDITY That's the QUESTION**
+De basis elemeten voor een betrouwbare, kwalitatieve en kwantitatieve data zijn: 
+Reliabilty tool moet telkens het zelfde zijn. Het moet constant blijven anders kan je het niet vertrouwen. 
 
-Breng de volgende begrippen visueel in kaart: 
-Betrouwbaarheid / Validiteit / Reproduceerbaarheid / Meetschalen / Kwalitatieve variabelen: Nominale schaal vs. Ordinale schaal / Kwantitatieve variabelen: Intervalschaal vs. Ratioschaal
+1. Kemerken van de respondent 
+2. De test omgeving 
+3. Oncntrolbaare factoren 
 
+Hoe je het kan verkomen 
+1. Meerdere mensen 
+2. De test omgeving controle hebben 
+3. Reliabilty analyse. 
 
+Variables 
+Nominal scale: waar de volgorde niet uit maakt het blijft het zelfde. 
+Ordinal Scale: waar de volgorde wel uit maakt. Maar waar de ruimte er tussen niet uitmaakt. 
+Interval Scale: waar de volgorde en ruimte tussen het onderzoek wel belangrijk is maar de niet hoe vaak. 
+Ratio Scale: hier is alles belangrijk. __________________________________________________________________________________________________________________________
+**PERCEPTIE versus COGNITIE**
+
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+
+Als designer is het belangrijk zodat je daar op in kan spelen of rekening mee kan houden als je ontwerpt. 
+  
+Is er een analogie met User Interface Design?
+Ja, ik denk van wel omdat als je een interface maak moet je ook rekening houden met de gebruikers cognitieve functies.  
+
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+
+* Sociale cognitie
+* Snelheid van informatieverwerking
+* Taal
+* Aandacht en concentratie
+
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+Een mental model is een persoon gedachte flow, deze word beïnvloed door de persoon omgeving, levens evaring en instinct.  Het is de manier hoe mensen naar de wereld kijken. 
+Een concept model is hoe je de gebruiker door de interface van je product heel leid. Als voorbeeld een boek lezen. We weten allemaal hoe dat gaat je slaat de bladzijde om. Maar nu moet je de gebruiker door een boek lees applicatie heen leiden. De beste manier is om de Ipad (even voor het gemak) het systeem helt zelfde te laten werken als een boek. Dat past bij de metal model van de persoon en zal er eerder acceptatie komen voor het product. 
+
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Ja, We hebben toch de neiging om onze wereld waar te nemen zoals wij dat graag zien. Het uit filteren wat wij niet belangrijk vinden. 
+
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+Ereader/Book read apps. Zijn direct overgenomen van boeken om het overstappen van papier naar online lezen makkelijker te maken. 
 __________________________________________________________________________________________________________________________
+**Arduino vs. Q Edison**
+Ik zou voor een arduino kiezen als echt zelf iets wil gaan programmeren. een Q Edison is een leuk begin. Grappige om aan te passen en mee te spelen. Maar als ik echt iets zou gaan willen maken denk ik zelf dat je verder komt met een arduino dan met een Q Edison. Een Edison is toch in vorm beperkt, het blijft een auto. Terwel met een arduino zijn de optie veel breder. je kan een zelf opende deur maken, een zoomer, noem maar op.  ________________________________________________________________________________________________________________________
+
+**Week 3 **
 
 **Uitvoer gecontroleerde test van het IoT apparaat en/of service**
 
