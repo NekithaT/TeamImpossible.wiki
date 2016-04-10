@@ -341,11 +341,7 @@ ________________________________________________________________________________
 - Ik ga voor de arduino omdat je met een Q Edison veel minder kan doen het is vrij beperkt tegenover een Arduino en voor de Arduino kan je naast veel tutorials op internet ook heel veel sensoren kopen.
 
 ##### Arduino: can you feel me?
-#####  Per student: identificeer en beschrijf een aanname die je doet
 
-- 1. Studenten hebben geen of weinig tijd.
-- 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
-- 3. Studenten kunnen zich niet concentreren.
 
 individueel per sensor
 ###### Temperatuursensor
@@ -363,6 +359,11 @@ individueel per sensor
 - Mogelijkheden binnen het concept: De mogelijkheden binnen het project bestaan er indien we een temperatuursensor en lucht vochtigheidssensor samen kunnen gebruiken.
 
 
+#####  Per student: identificeer en beschrijf een aanname die je doet
+
+- 1. Studenten hebben geen of weinig tijd.
+- 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
+- 3. Studenten kunnen zich niet concentreren.
 
 _________________________________________________________________________________________________________________
 
