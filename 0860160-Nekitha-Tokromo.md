@@ -130,19 +130,14 @@ _5e flow: Situatie creëren._
 Workshop:
 Ik heb er voor gekozen om voor de 3D printen workshop te doen. De reden hiervoor is omdat wij het graag willen leren voor ons concept. Voor ons concept hebben we een wearable voor onze arm. 3D printen zou een goede workshop zijn. Ik verwacht dat wij leren hoe je een 3D print maakt.
 
-wat is volgens jouw de basis elementen zijn van een gedragsexperiment en hoe is dit gerelateerd aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?
+_Wat is volgens jouw de basis elementen zijn van een gedragsexperiment en hoe is dit gerelateerd aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?_
 
-Reliability: wanneer de beoordeling steeds dezelfde resultaten leveren.
-
-Inter-rater reliability: wanneer twee verschillende mensen hetzelfde antwoord geven bij het gebruik van dezelfde beoordeling.
-
-Test-retest reliability: wanneer een evaluatie steeds hetzelfde resultaten weergeeft.
-
-Validity: wanneer een evaluatie nauwkeurig meet wat het zou moeten meten.
-
-Construct validity: Wanneer een beoordeling meet wat het hoort te meten.
-
-Assessment bias: wanneer verschillende groepen van mensen consequent verschillende uitkomsten op een test hebben.
+- **Reliability**: wanneer de beoordeling steeds dezelfde resultaten leveren.
+- **Inter-rater reliability**: wanneer twee verschillende mensen hetzelfde antwoord geven bij het gebruik van dezelfde beoordeling. 
+- **Test-retest reliability**: wanneer een evaluatie steeds hetzelfde resultaten weergeeft.
+- **Validity**: wanneer een evaluatie nauwkeurig meet wat het zou moeten meten.
+- **Construct validity**: Wanneer een beoordeling meet wat het hoort te meten.
+- **Assessment bias**: wanneer verschillende groepen van mensen consequent verschillende uitkomsten op een test hebben.
 
 Psychologische assessments helpen psychologen diagnosticeren en behandelen van patiënten.
 
@@ -154,7 +149,7 @@ Psychologische assessments helpen psychologen diagnosticeren en behandelen van p
 _Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?_
 _Is er een analogie met User Interface Design?_
 
-Als designer is dit belangrijk doordat je zo ziet hoe men informatie verwerken. Cognitieve vaardigheden gebruik je constant. Je hersenen heb je altijd nodig, zoals bij taal, oriëntatie, lezen, schrijven en plannen maken. Zo kan ik maar door gaan. 
+Als designer is dit belangrijk doordat je zo ziet hoe men informatie verwerken. Cognitieve vaardigheden gebruik je constant. Je hersenen heb je altijd nodig, zoals bij taal, oriëntatie, lezen, schrijven en plannen maken. Als ontwerper moet je weten waarop je ontwerp. Bijvoorbeeld als je iets moet ontwerpen met veel tekst, moet je bedenken wat voor taal je gaat gebruiken alleen nederlands of meerdere talen. Of ook dat het leesbaar moet zijn, niet al te grote teksten of niet al te kleine teksten anders kunnen zij het niet lezen. 
 
 _Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in_
 _belangrijkheid m.b.t. CMD?_
@@ -171,11 +166,11 @@ _Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in 
 _Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien)._
 _Geldt een dergelijk probleem ook voor onze cognitieve functies?_
 
-Conceptueel model : de mentale representatie van het ontwerp.
+Conceptueel model : Is vanuit een designer, zijn uitleg hoe een interface wordt gebruikt. Hij gebruikt de design principes.
 
-Mentaal model : de mentale representatie van de manier waarop het systeem werkt , dat blijkt uit het gebruik ervan.
+Mentaal model : Is gebaseerd op een incomplete ervaringen en informatie van de gebruiker.
 
-Bij cognitieve functies zal er ook hetzelfde probleem ontstaan omdat je de informatie die je heb opgenomen nog moet verwerken en leren. Het kan dan zijn dat je niet al je cognitieve functies kan gebruiken om dat sommige zwakker zijn dan het andere.
+Bij cognitieve functies zal er ook hetzelfde probleem ontstaan bijvoorbeeld bij het leren is het moeilijk om een heel boek te kunnen leren. Je gaat nooit een heel boek uit je hoofd leren, je zal maar een aantal delen onthouden. 
 
 _Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?_
 
