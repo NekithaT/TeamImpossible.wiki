@@ -42,7 +42,7 @@ ________________________________________________________________________________
 In de eerste week hebben wij tijdens de testfase de filmpjes bekeken over "Scientific method" en in het team besproken wat de basis elementen zijn van een gecontroleerd experiment. 
 Scientific method bestaat uit 4 fases, namelijk observatie, hypothese, experiment en resultaat. Een gecontroleerd experiment is een experiment waarbij alle alles constant wordt gehouden, met uitzondering van één variabele. Het wordt ook wel een 'eerlijk experiment' genoemd. 
 
-We hebben basiselementen van een gecontroleerd experiment vervolgens aanschouwelijk gemaakt met behulp van de Q edison en op video vastgelegd. We wilden te weten komen wat de Q edison kan en wat de mogelijke beperkingen zijn. Na het experimenteren met de Q edison, hebben wij kunnen concluderen dat het beter reageert op donkere en vooral zwarte kleuren en minder goed op lichtere kleuren. Hieronder vindt u de links naar de opgenomen video's:
+We hebben basiselementen van een gecontroleerd experiment vervolgens aanschouwelijk gemaakt met behulp van de Q edison en op video vastgelegd. We wilden te weten komen wat de Q edison kan en wat de mogelijke beperkingen zijn. Na het experimenteren met de Q edison, hebben wij kunnen concluderen dat het beter reageert op donkere en vooral zwarte kleuren en minder goed op lichtere kleuren. Hieronder vindt u de link naar de opgenomen video:
 
 Test Q edison zwarte objecten:
 <br>https://vimeo.com/154722716
