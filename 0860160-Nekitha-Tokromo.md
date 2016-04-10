@@ -272,28 +272,38 @@ Het is relevant voor ons project omdat wij ook iets willen ontwerpen wat te make
 **ANALYSE WEEK 4**
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
 _1. Waarom is het van belang om kennis te hebben over ToM?_
+
 Volgens de presentatie staat dat Theory of mind is de menselijke behoefte is om de "gedachten" van andere (dier of mens) te kunnen lezen. Je moet je kunnen inleven op een ander om zo tot een goed ontwerp te komen.
 
 _2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
-The false belief task
+
+The false belief task zoals de sally-ann test. Bij de Sally anne test zie je 2 poppen de een genaamd Sally, de andere Anne. Sally heeft een mand en Anne een box. Sally gaat een knikker in haar mand stoppen en gaat daarna weg waar zij niet de mand meer ziet. Vervolgens komt ze terug. Het kind zal dan gevraagd worden: Wie is Sally en wie is Anne?, Waar is de knikker nu? en waar was de knikker in het begin?
+
+Als het kind kiest voor Sally snapt het kind Theory of mind zo niet snapt hij of zij het concept nog niet.
 
 _3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_
+
+Gaze betekend staren. Wanneer een persoon kijk nemen ze ter gelijke tijd informatie op. Bij chimpansee is dat niet zo, bijvoorbeeld bij het filmpje van de presentatie. Er werd getest door een kind en een chimpansee. Tijdens de test zagen zij 2 personen voor zich waarbij 1 een gele had (waarmee je niet kon zien) en 1 blauwe op had (waarbij je wel kon zien). Voor de test kregen zij allebei de brillen te zien. Uiteindelijk maakte het voor de chimpansee niet uit of ze een zonnebril op had waar je wel of niet kan zien. Het kind vroeg aan de juiste persoon een snoepje. De begeleider van de test vroeg aan het kind waarom ze haar keuze maakte en haar antwoord was: "Omdat hij mij kon zien." Zo zie je dat het kind theory of mind begrijp maar de chimpansee niet. [http://www.sciencechannel.com/video-topics/brain-intelligence/jane-goodall-chimpanzees/](Filmpje)
 
 
 _4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+Ja er zijn wel studies waarin dieren sociale intelligentie vertonen zoals apen die gebarentaal kunnen maken.
 
 _1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_
 
 Om tot goede inzichten te hebben moet je weten hoe jou doelgroep voor jou ontwerp zijn. Je moet weten hoe ze denken en gedragen.
 
 _2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?_
-De oogbeweging
+
+Bij baby's kan je de interpretatie taak doen.
 
 _3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_
 
+Bij het filmpje van de vorige presentatie waar het kind en chimpanzee moesten kiezen uit 2 personen die brillen op had. De chimpansee begreep niet waarom hij het niet kreeg. Hij snapte het concept niet waar de man met de blauwe bril wel kon zien. Enige wat hij wou is het snoepje.
+[http://www.sciencechannel.com/video-topics/brain-intelligence/jane-goodall-chimpanzees/](Filmpje)
 
 _4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_
 
