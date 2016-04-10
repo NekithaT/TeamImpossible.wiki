@@ -1,4 +1,5 @@
 ### Reflectie 
+
 week 1 
 week 2 
 week 3 
@@ -8,6 +9,7 @@ eind reflectie
 
 __________________________________________________________________________________________________________________________
 **Week 1 **
+
 **Toepasselijkheid van menselijke maat op drones**
 
 Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
