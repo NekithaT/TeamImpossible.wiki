@@ -563,3 +563,9 @@ Op de Wijnhaven hebben we een 2e experiment uitgevoerd. We hebben dit keer gebru
 
 - We hebben hierna geprobeerd om het warmer te maken en hebben bekeken hoelang het zou duren voor het rode led lampje ging branden. Na 31 seconde ging het rode led lampje branden.
 
+Grafiek
+
+![](http://s16.postimg.org/gtb09yag5/grafiek_23.jpg)
+
+
+
