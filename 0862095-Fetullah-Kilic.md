@@ -291,8 +291,25 @@ Geldt een dergelijk probleem ook voor onze cognitieve functies?
 
 ###### STROOP EFFECT & LATERALISATIE van het BREIN
 
-Inhoud hier
+![](http://s17.postimg.org/775b7tudb/IMG_3797.jpg)
 
+Volgens de test die ik uitgevoerd heb is mijn geheugen in balans. Linkerkant 53% - Rechterkant 47%
+De termen die aan de linkerkant voorbij komen zijn:
+- Rules
+- Language
+- Rationality
+- Logic
+- Details
+
+Aan de rechterkant:
+- Images
+- Chaos
+- Creativity
+- Fantasy
+- Intuition 
+- Curiosity
+
+Veel termen die te maken hebben met creativiteit / CMD dus aan de rechterkant.
 
 _________________________________________________________________________________________________________________
 
