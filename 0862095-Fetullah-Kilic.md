@@ -280,23 +280,23 @@ In de koude ruimte zag ik dat de deelnemers minder gefocust waren en vaak in bew
 
 ##### Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
 
-- Het aller belangrijkste wat naar voren kwam is dat de focus minder werd maar iets dat eigenlijk nog belangrijker was vind ik de lichamelijke houding van de gebruikers. Van alle 3 de personen die de test gedaan hebben was in zeer opvallende wijze te zien dat ze bezig waren met hun handen of ze probeerden het warmer te krijgen door in beweging te blijven.  
+- Het aller belangrijkste wat naar voren kwam is dat de focus minder werd in een koude werktuimte maar iets dat eigenlijk nog belangrijker was en heel erg opviel vind ik de lichamelijke houding van de gebruikers. Van alle 3 de personen die de test gedaan hebben was in zeer opvallende wijze te zien dat ze bezig waren met hun handen (wrijven) of ze probeerden het warmer te krijgen door in beweging te blijven.  
 
-Grafiek 1 
+Grafiek 1 - Focus
 
 ![](http://s15.postimg.org/b3g7gbtgb/grafiek_fetullah_focus.png)
 
-Grafiek 2 
+
+Grafiek 2 - Lichamelijke beweging
 
 ![](http://s15.postimg.org/s591if8bf/grafiek_fetullah_lichamelijke_beweging.png)
 
+het is duidelijk te zien dat de deelnemers minder herrinneren in een koude ruimte dan in een warme ruimte dit leidt door concentratieverlies omdat de deelnemers vaak bezig waren met het warmer krijgen. Een ander aspect was dat het ongemakkelijk zit in een koud ruimte met jas aan. dit leidt ook tot minder comfortabel werken en direct dus ook tot het negatieve aspect.
+
 ##### Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
 
-- Lorum Ipsum
+- De experiment die uitgevoerd was ging doormiddel van een laptop - oordopjes en een onbekend filmtrailer op Youtube. Het cognitieve fenomeen waarop ik en mijn team de interactie gebaseerd hebben is in zekere mate te vertrouwen omdat wij het getest hebben in een koude ruimte oncomfortable en vervolgens in een warme comfortabele ruimte. Het enige aspect wat beter had uitgevoerd kunnen worden zijn de aantal deelnemers. We hebben telkens 3 deelnemers in een koud ruimte en daarna weer 3 (zelfde) deelnemers in een warm ruimte laten testen. om het qua data betrouwbaar te kunnen maken zou het beter geweest zijn als er meerdere deelnemers meededen aan het experiment. Daarnaast voldoet het gemeten gedrag wel aan de verwachtingen en zijn dus ook bijzondere dingen naar voren gekomen zoals ik hierboven al heb beschreven: jas aan en lichamelijke bewegingen.
 
-##### Maak als team een begin met het de verslaglegging van het experiment zoals beschreven in de Lab Report Guide van de modulewijzer; deze is te downloaden via N@tschool. Toon dit aan de docent.
-
-- Lorum Ipsum
 
 _________________________________________________________________________________________________________________
 
