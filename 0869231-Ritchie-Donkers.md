@@ -101,6 +101,8 @@ Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moete
 
 ***
 
+**Algorithme voor testcase**
+
 Omgevingstest
 -
 Ik wil een aantal testpersonen een aantal ruimtes laten zien en ze te vragen hoe ze zich in de ruimte voelen
