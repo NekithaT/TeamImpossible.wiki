@@ -107,22 +107,31 @@ Ratios: nummers die ons vertellen hoeveel we van 1 ding hebben in vergelijking m
 **Analyse**
 
 _Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?_
+Dit is erg van belang als je bijvoorbeeld in groepsverband werkt. Taken kunnen zo worden verdeeld en afgestemd op de mens. Het uiterste kan worden ingezet per teamlid. 
 
 _Is er een analogie met User Interface Design?_
 
+
 _Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in_
+
 
 _belangrijkheid m.b.t. CMD? B.v._
 
+
 _Hoe verhoudt cognitie zicht tot zoiets als Product Design._
+
 
 _Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?_
 
+
 _Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien)._
+
 
 _Geldt een dergelijk probleem ook voor onze cognitieve functies?_
 
+
 _Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_
+
 
 _Which side of your brain is more dominant?_
 
@@ -144,6 +153,32 @@ Mogelijkheid binnen het concept is de sensor gebruiken voor het meten van koude 
  
 # Week 3
 
+**_Testen_**
+
+Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+
+**_Analyse_**
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+_Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_
+_Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_
+_Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_
+_Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA._
+
+https://www.youtube.com/watch?v=cFdCzN7RYbw
+https://vimeo.com/13677854
+https://vimeo.com/34205198
+https://vimeo.com/49462153
+
+_Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?_
+_Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?_
+_Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?_
+_Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?_
+
 **_Ontwerpen_**
 
 _Uitvoer gecontroleerde test van het IoT apparaat en/of service_
@@ -155,6 +190,8 @@ Na het bekijken van de video's vertelde ieder testpersoon wat zij heeft onthoude
 
 Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie onthield in een warme ruimte dan een koude ruimte. De concentratie is beter en de testpersonen voelen zich meer comfortabel.   
 
+Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+
 _Vul het vacuum_
 
 Als IoT product heb ik het product E-Control Systems verkent. Het is een draadloze temperatuurbewaking sensor waarmee je onder andere temperatuur, luchtvochtigheid, deuropeningen en CO2 kunt bewaken. Je kunt data bekijken en meldingen 24/7 ontvangen vanaf elke computer, telefoon of tablet. De gegevens worden opgeslagen in cloud. Gegevens kunnen worden bekeken vanaf elke locatie, op elk moment en waarschuwingen kunnen via sms, e-mail, of diverse andere methoden worden verstuurd.
@@ -162,3 +199,19 @@ Als IoT product heb ik het product E-Control Systems verkent. Het is een draadlo
 ![](http://www.programmableweb.com/wp-content/econtrol-systems.jpg)
 
 Wij willen met ons eigen concept een comfortabele omgeving/werksfeer creëren met behulp van het meten van de temperatuur. Bovenstaand product sluit aan bij ons concept, omdat je met behulp van technologie de temperatuur in een omgeving kan meten. Met ons concept willen wij ook de temperatuur in de omgeving kunnen meten door middel van elektronica. 
+
+**Week 4**
+
+**_Analyse_**
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+_1. Waarom is het van belang om kennis te hebben over ToM?_
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
+_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_
+_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+_1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?_
+_3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_
+_4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_
