@@ -38,3 +38,13 @@ _elke student ten minste vijf._
 ***
 
 **video van paradox: toepasbaarheid menselijke maat op drones #8**
+
+Met ons team hebben we getest wat de verschillen zijn tussen mensen en drones. We hebben geëxperimenteerd welke zintuigen de Q-edison bezit en deze te testen. De Edison kan niet zien of luisteren als ons en heeft natuurlijk niet het vermogen om te redeneren net als ons. De Edison reageert wel op simpele stimuli als ligt en klappen. Ook is de Edison te programmeren om een bepaald patroon te volgen zoals bijvoorbeeld een lijn. 
+
+Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moeten volgen waar mensen zelf keuzes kunnen maken.
+
+***
+
+**Ontwerpuitdagingen, vragen, testontwerp**
+
+***
