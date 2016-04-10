@@ -143,23 +143,47 @@ kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaa
 **ANALYSE WEEK 2**
 
 Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+
 Is er een analogie met User Interface Design?
+
+Als designer is dit belangrijk doordat je zo ziet hoe men informatie verwerken. Cognitieve vaardigheden gebruik je constant. Je hersenen heb je altijd nodig, zoals bij taal, oriëntatie, lezen, schrijven en plannen maken. Zo kan ik maar door gaan. 
+
 Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
-belangrijkheid m.b.t. CMD? B.v.
-Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+belangrijkheid m.b.t. CMD?
+
+- Waarnemen
+- Denken
+- Relativeren
+- Beoordelen
+- Selecteren
+- Plannen
+- Oplossen
+
 Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
 Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
 Geldt een dergelijk probleem ook voor onze cognitieve functies?
+
+Conceptueel model : de mentale representatie van het ontwerp.
+
+Mentaal model : de mentale representatie van de manier waarop het systeem werkt , dat blijkt uit het gebruik ervan.
+
+Bij cognitieve functies zal er ook hetzelfde probleem ontstaan omdat je de informatie die je heb opgenomen nog moet verwerken en leren. Het kan dan zijn dat je niet al je cognitieve functies kan gebruiken om dat sommige zwakker zijn dan het andere.
+
 Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 
 Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.
 Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?
 
+Bij linkerhelft hoort logisch denken, strategisch, rationaliteit, etc. bij.
+Hierbij is kan het belangrijk zijn voor het onderzoeken bij een ontwerp.
+
+Bij rechterhelft hoor creatief, chaos, nieuwsgierigheid bij. 
+Hier bij kan het belangrijk zijn voor concepten en ontwerpen.
+
+
 ***
 
 **ONTWERPEN WEEK 2**
-per student: een diagram om van A naar B te komen
-per student: een omschrijving van een test die bewijst dat je het fout hebt
 
 Studenten vergeten soms om pauzes te houden en werken dan gewoon door. Zo vergeten ze te eten.
 
@@ -234,14 +258,6 @@ Elke student extrapoleert één product naar ten minste twee versies in de toeko
 
 ***
 
-**PROTOTYPE WEEK 3**
-
-wat heb je nodig om de sensor te laten werken?
-hoe weet je dat je sensor werkt?
-beschrijf de technische eigenschappen van deze sensor
-wat is een alternatief, als je het niet aan de praat krijgt?
-
-***
 
 **TESTEN WEEK 4**
 Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
@@ -263,9 +279,3 @@ Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
 4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
 ***
-
-**ONTWERPEN WEEK 4**
-
-***
-
-**PROTOTYPE WEEK 4**
