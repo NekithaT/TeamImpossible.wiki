@@ -347,20 +347,19 @@ ________________________________________________________________________________
 - 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
 - 3. Studenten kunnen zich niet concentreren.
 
-individueel: per sensor: Temperatuursensor
-typenummer en fabrikant: #01824891 (werkt met officiele arduino)
-prijs:  €2.93
-soort sensor
-moeilijkheidsgraad in één, twee of drie sterren: **
-grenswaarden en nauwkeurigheid
+individueel: 
+- per sensor: Temperatuursensor
+- typenummer en fabrikant: #01824891 (werkt met officiele arduino)
+- prijs:  €2.93
+- Soort Sensor: Meet de temperatuur van je omgeving
+- moeilijkheidsgraad in één, twee of drie sterren: **
 mogelijkheden binnen het concept: De mogelijkheden binnen het project zeer groot omdat we van koud oncomfortabel werkruimte naar warm comfortabele werkruimte gaan. 
 
-individueel: per sensor: Luchtvochtigheidssensor
-typenummer en fabrikant: AM2302(werkt met officiele arduino)
-prijs:  €2.35
-soort sensor
-moeilijkheidsgraad in één, twee of drie sterren: **
-grenswaarden en nauwkeurigheid
+- individueel: per sensor: Luchtvochtigheidssensor
+- typenummer en fabrikant: AM2302(werkt met officiele arduino)
+- prijs:  €2.35
+- soort sensor
+- moeilijkheidsgraad in één, twee of drie sterren: **
 mogelijkheden binnen het concept: De mogelijkheden binnen het project bestaan er indien we een temperatuursensor en lucht vochtigheidssensor samen kunnen gebruiken.
 
 
