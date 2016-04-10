@@ -274,15 +274,6 @@ Nest is een smart thermostaat. Je kan het zo instellen dat het weet wanneer je w
 _Relevant_
 Het is relevant voor ons project omdat wij ook iets willen ontwerpen wat te maken heeft met temperatuur. Aspecten zoals het meten van temperatuur en dat het persoonlijker kan worden.
 
-
-
-***
-
-
-**TESTEN WEEK 4**
-Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
-
-Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
 ***
 
 **ANALYSE WEEK 4**
