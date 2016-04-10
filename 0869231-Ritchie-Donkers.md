@@ -13,6 +13,7 @@ Expo reflectie
 Eindreflectie
 
 ***
+
 ## Opdrachten
 **Toepasselijkheid van menselijke maat op drones #7** 
 beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
@@ -33,6 +34,7 @@ _elke student ten minste vijf._
 * Onze perceptie van de wereld om ons heen is te beïnvloeden door bijvoorbeeld een zintuig weg te nemen. 
 * We zijn allebei gelimiteerd in onze perceptie
 * Ze kunnen zich door de wereld heen bewegen 
+
 ***
 
 **video van paradox: toepasbaarheid menselijke maat op drones #8**
