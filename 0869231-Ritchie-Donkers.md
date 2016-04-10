@@ -70,20 +70,33 @@ Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moete
 
 
 1 Welke voorzieningen zouden de school voor jou comfortabeler maken
+
 2 Wat voor soort inrichting werk jij het beste in?
+
 3 Heb je er behoefte aan om je te kunnen afsluiten van de rest?
+
 4 Hoe lang hou jij het vol om in één lokaal te zitten zonder pauze? 
-5 Beschrijf je ideale werktruimte.
+
+5 Beschrijf je ideale werkruimte.
+
 6 Hoe zou jij een samenwerkingsruimte ingericht willen zien?
+
 7 Wat is voor jou het ideale geluidsniveau 
-8 Wat is de meest oncomfotabele ruimte op je school?
+
+8 Wat is de meest oncomfortabele ruimte op je school?
 9 Wat maakt een ruimte voor hou oncomfortabel
+
 10 heb je graag toegang tot eten en drinken in de werkruimte?
+
 11 hou je van muziek op tijdens het werken?
+
 12 heeft je gemoedstoestand invloed op hoe comfortabel een werkruimte aanvoelt? 
 13 Wat betekend comfort voor jou?
+
 14 Wat vind jij storend tijdens het werken 
-15 Waar ga jij meestal zitten in een lokaal? 
+
+15 Waar ga jij meestal zitten in een lokaal?
+
 16 Doe je zelf al iets om je werkomgeving comfortabeler te maken?
 
 ***
