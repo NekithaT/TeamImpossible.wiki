@@ -47,26 +47,26 @@ Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moete
 
 **Ontwerpuitdagingen, vragen, testontwerp**
 
-#1 geen internet 		-> 		Naar internet
-#2 School   			->		Stage
-#3 Stage			->		School
-#4 Van les			->		Naar andere les
-#5 Van school			-> 		Naar huis
-#6 Van huis 			->		Naar school
-#7 Geen materiaal		->		Wel materiaal
-#8 geen comfortabele omgeving	->		een comfortabele omgeving
-#9 Geen werkplek		->		Wel werkplek
-#10 Laat cijfers		->		Snel cijfers
-#11 Geen feedback		->		weinig feedback
-#12 Weinig geld			->		veel geld
-#13 Geen portfolio		->		Wel een portfolio
-#14 Deadlines			->		Geen deadlines
-#15 Slecht projectgroepje	->		Goed projectgroepje
-#16 Op school werken		->		Thuis werken
-#17 Rooster staat vast		->		Zelf je rooster inplannen`
-#18 Te laat			->		op tijd
-#19 Slechte lunch		->		goede lunch
-#20 Geen propedeuse 		->		Propedeuse
+1 geen internet 		-> 		Naar internet
+2 School   			->		Stage
+3 Stage			        ->		School
+4 Van les			->		Naar andere les
+5 Van school			-> 		Naar huis
+6 Van huis 			->		Naar school
+7 Geen materiaal		->		Wel materiaal
+8 geen comfortabele omgeving	->		een comfortabele omgeving
+9 Geen werkplek		        ->		Wel werkplek
+10 Laat cijfers		        ->		Snel cijfers
+11 Geen feedback		->		weinig feedback
+12 Weinig geld			->		veel geld
+13 Geen portfolio		->		Wel een portfolio
+14 Deadlines			->		Geen deadlines
+15 Slecht projectgroepje	->		Goed projectgroepje
+16 Op school werken		->		Thuis werken
+17 Rooster staat vast		->		Zelf je rooster inplannen`
+18 Te laat			->		op tijd
+19 Slechte lunch		->		goede lunch
+20 Geen propedeuse 		->		Propedeuse
 
 
 1 Welke voorzieningen zouden de school voor jou comfortabeler maken
