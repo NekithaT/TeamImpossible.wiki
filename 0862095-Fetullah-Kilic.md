@@ -256,7 +256,37 @@ order, verschillen en ratio
 
 ###### PERCEPTIE versus COGNITIE
 
-Inhoud hier
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+- Als mens zijnde is het zeer belangrijk om te weten over welk cognitieve functies mensen beschikken. Zo kun je meer begrijpen (empathy) hoe mensen zich voelen. Wanneer je mensen begrijpt is het ook makkelijker om een bepaald oplossing te bedenken of een product. Zo kan er gekeken worden vanuit het ontwerp perspectief. Mensen eerst goed begrijpen en vervolgens human centered ontwerpen. Het gaat uiteindelijk om producten en ontwerp oplossingen die je als ontwerper maakt voor mensen. Die moeten deze dus ook goed kunnen begrijpen en zonder moeite kunnen gebruiken.
+
+Is er een analogie met User Interface Design?
+- Een mens is anders ingesteld dan een machine. Een mens zal altijd als eerst moeten kijken naar iets om het hierna uit te voeren. Zo zou je het voorbeeld van een computer kunnen nemen. Een computer zonder user interface zou moeilijker te bedienen zijn door ons. Ook zijn er verschillende user interfaces een Windows gebruiker ervaart het user interface heel anders dan een mac gebruiker. Maar de user interface is dus belangrijk om mensen machines/computeres beter te gebruiken/bedienen (ervaring).
+
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+- Observeren,waarnemen
+- onthouden (om te analyseren)
+- zintuigelijke functies
+- Communicatieve vaardigheden
+
+
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+- Producten worden gemaakt voor de mensheid. Mensen maken dus gebruik van de producten. Het is dus zeer belangrijk dat product design inspeelt op mensen. Dit kan doormiddel van zintuigen. 
+
+
+
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+- Een mentaal model wordt gebruikt om over een onderwerp na te denken. Het is in feite een schema dat gebruikt wordt om herinneringen uit ons geheugen naar boven te halen. 
+
+- Een conceptueel model is dan weer de weergave, beschrijving van de werkelijkheid.
+
+Relatie met CMD is dat wanneer beide modellen matchen/linken met elkaar je in feite met een goed product kan komen. 
+
+
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+Geldt een dergelijk probleem ook voor onze cognitieve functies?
+- Ja, want meestal ligt de focus op een bepaald ding. Iedereen maakt het weleens mee dat wanneer je zeer geconcentreerd naar een film of wedstrijd kijkt je niemand meer hoort. je wordt aangesproken maar zintuigelijk neem je dat niet op. Het zelfde kan dus wanneer iets onverwachts gebeurd in je directe omgeving met zien.
+
 
 
 ###### STROOP EFFECT & LATERALISATIE van het BREIN
