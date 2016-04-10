@@ -271,4 +271,23 @@ ________________________________________________________________________________
 
 **Week 4** 
 
+**Theory of Mind & Sociale Intelligentie **
+
+ Sociale intelligentie: Your score is 26 out of 36. Ik vond dit zelf een aparte test en omdat ik niet alle worden herkende in de test, zou ik de test niet helemaal geloof waardige noemen en blijkbaar je gevoel op dat moment heeft ook effect op je resultaten. 
+
+1. Waarom is het van belang om kennis te hebben over ToM?
+2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
+3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
+4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
+
+__________________________________________________________________________________________________________________________
+
+**Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)** 
+
+1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
+2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?
+3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
+4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
+
+__________________________________________________________________________________________________________________________
 
