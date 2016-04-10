@@ -229,6 +229,18 @@ ________________________________________________________________________________
 
 **Week 2 TESTEN**
 
+#####YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop
+
+Ons experimental/testruimte + de serie schetsen
+
+![](http://s23.postimg.org/kvv01kenf/Foto_16_02_16_11_40_47.jpg)
+
+Gekozen Workshop
+- Ik heb gekozen voor lasercutten omdat dit ook mogelijk is op de Wijnhaven. Wanneer ik weet hoe het in zijn geheel werkt kan ik voor verschillende projecten en opdrachten ook op de Wijnhaven gebruik maken van laserprinten.
+
+
+
+
 - Nominal Scale
 -Bevat variabelen waar de orde van de units niet belangrijk zijn
 - Ordinal Scale
@@ -378,6 +390,5 @@ Vragen
 - Wat is de meest ideale kamertemperatuur?
 - Bij welke temperatuur begint iemand zijn focus te verliezen? (Hoe warm of hoe koud?)
 - Hoe creëer je een balans tussen kamertemperatuur en lichaamstemperatuur?
-
 
 
