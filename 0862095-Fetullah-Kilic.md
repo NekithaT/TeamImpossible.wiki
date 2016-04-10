@@ -567,4 +567,28 @@ Grafiek
 
 ![](http://s9.postimg.org/yk14uiexb/grafiek_23.jpg)
 
+_______________________________________________________________________________________________________________
+
+**Week 5 - ANALYSEREN**
+
+###### Theory of Mind & Sociale Intelligentie
+
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+###### 1. Waarom is het van belang om kennis te hebben over ToM?
+- Antwoord
+
+###### 2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
+- Antwoord
+
+###### 3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
+- Antwoord
+
+###### 4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
+- Antwoord
+
+_______________________________________________________________________________________________________________
+
+
+
 
