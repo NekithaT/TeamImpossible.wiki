@@ -319,7 +319,11 @@ ________________________________________________________________________________
 
 ###### Testontwerp
 
+Diagram: Studenten werken in koude werkruimte (koud naar warm)
+
 ![](http://oi66.tinypic.com/10msjmt.jpg)
+
+Diagram: Studenten krijgen honger en willen eten
 
 ![](http://oi67.tinypic.com/2z82ivq.jpg)
 
