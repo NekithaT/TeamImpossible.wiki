@@ -332,19 +332,39 @@ Omschrijving test waaruit blijkt dat het fout gaat
 
 
 
-
-
-
-
 _________________________________________________________________________________________________________________
 
 **Week 2 PROTOTYPEN**
 
+######Arduino vs. Q Edison
+
+###### individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
+- Ik ga voor de arduino omdat je met een Q Edison veel minder kan doen het is vrij beperkt tegenover een Arduino en voor de Arduino kan je naast veel tutorials op internet ook heel veel sensoren kopen.
+
+##### Arduino: can you feel me?
 #####  Per student: identificeer en beschrijf een aanname die je doet
 
 - 1. Studenten hebben geen of weinig tijd.
 - 2. Studenten hebben tijdens het werken vaak eten en of drinken (snacks, tussendoortjes) random op tafel liggen.
 - 3. Studenten kunnen zich niet concentreren.
+
+individueel: per sensor: Temperatuursensor
+typenummer en fabrikant: #01824891 (werkt met officiele arduino)
+prijs:  €2.93
+soort sensor
+moeilijkheidsgraad in één, twee of drie sterren: **
+grenswaarden en nauwkeurigheid
+mogelijkheden binnen het concept: De mogelijkheden binnen het project zeer groot omdat we van koud oncomfortabel werkruimte naar warm comfortabele werkruimte gaan. 
+
+individueel: per sensor: Luchtvochtigheidssensor
+typenummer en fabrikant: AM2302(werkt met officiele arduino)
+prijs:  €2.35
+soort sensor
+moeilijkheidsgraad in één, twee of drie sterren: **
+grenswaarden en nauwkeurigheid
+mogelijkheden binnen het concept: De mogelijkheden binnen het project bestaan er indien we een temperatuursensor en lucht vochtigheidssensor samen kunnen gebruiken.
+
+
 
 _________________________________________________________________________________________________________________
 
