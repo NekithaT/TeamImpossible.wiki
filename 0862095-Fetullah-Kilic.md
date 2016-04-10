@@ -565,7 +565,6 @@ Op de Wijnhaven hebben we een 2e experiment uitgevoerd. We hebben dit keer gebru
 
 Grafiek
 
-![](http://s16.postimg.org/gtb09yag5/grafiek_23.jpg)
-
+![](http://s9.postimg.org/yk14uiexb/grafiek_23.jpg)
 
 
