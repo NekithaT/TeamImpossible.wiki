@@ -98,7 +98,7 @@ Flow: De doelgroep trailers laten bekijken van films, in 2 ruimtes met verschill
 <br>Stap 2: Opzoeken van 2 verschillende trailers op Youtube 
 <br>Stap 3: De respondenten een korte introductie geven en uitleggen wat de opdracht is
 <br>Stap 4: De respondent om de beurt de 1e trailer laten zien in een koude werkruimte en daarna vragen wat er allemaal is onthouden. De respondenten filmen en observeren tussendoor wat er allemaal gebeurt.   
-<br>Stap 5: De respondenten vervolgens begeleiden naar een warme werkruimte en hetzelfde proces laten doorlopen. 
+Stap 5: De respondenten vervolgens begeleiden naar een warme werkruimte en hetzelfde proces laten doorlopen. 
 <br>Stap 6: De respondenten bedanken. 
 
 De mogelijke uitkomsten van bovenstaande flow zou kunnen zijn dat de respondenten in de ene werkruimte zich beter kunnen concentreren en meer informatie hebben kunnen onthouden dan de andere werkruimte. Wij verwachten dat er in een warme ruimte beter geconcentreerd kunnen worden. 
