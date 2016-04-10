@@ -100,3 +100,51 @@ Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moete
 16 Doe je zelf al iets om je werkomgeving comfortabeler te maken?
 
 ***
+
+Omgevingstest
+-
+Ik wil een aantal testpersonen een aantal ruimtes laten zien en ze te vragen hoe ze zich in de ruimte voelen
+>
+Ik wil met de persoon praten over wat de ruimte voor hen comfortabel maakt of juist niet. Ik laat de persoon de meest en minst comfortabele ruimte uitzoeken
+>
+Ik laat de persoon 20 minuten werken aan een opdracht in deze twee ruimtes
+>
+Ik ondervraag de persoon hoe hij/zij het heeft ervaren
+
+Geluidstest
+-
+Ik laat een aantal mensen in een aantal ruimtes werken. De ruimtes hebben allemaal een ander geluidsniveau.
+Kamer 1 is doodstil en er mag niet worden gepraat
+kamer 2 is stil maar praten mag
+kamer 3 heeft op de achtergrond muziek en je mag niet praten
+kamer 4 heeft muziek op de achtergrond en er mag worden gepraat
+>
+Ik vraag iedereen individueel hoe zij zich voelde in elke kamer
+> 
+Ik vergelijk het gevoel van de respondenten met de resultaten van het werk.
+
+Tijdsonderzoek
+Ik wil testen hoe een persoon zich voelt door de dag heen
+>
+Ik vraag mensen om 's ochtends, 's middags en 's avonds een taak uit te voeren in een ruimte die zij comfortabel vinden
+>
+Ik vraag iedereen individueel hoe zij zich voelde in elke sessie
+> 
+Ik vergelijk het gevoel van de respondenten met de resultaten van het werk.
+
+Hoeveelheid mensen
+Ik laat verschillende aantal mensen in een ruimte werken
+>
+Achteraf vraag ik ze hoe comfortabel zij zich voelde en waarom
+>
+Vervolgens vergelijk ik elke sessie 
+
+werkdruk of geen werkdruk
+In een comfortabele ruimte laat ik een aantal mensen een taak uitvoeren zonder druk van een deadline
+>
+Nu laat ik dezelfde groep een taak uitvoeren met een deadline
+> 
+Na de sessies vraag ik naar hun gemoedstoestand door de sessie heen
+>
+Ik ga kijken of werkdruk een grote invloed heeft op hoe comfortabel een ruimte voelt
+
