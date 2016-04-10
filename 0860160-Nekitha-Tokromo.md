@@ -223,8 +223,6 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 
 ![resultaten](https://cdn.pbrd.co/images/5cNkWBk.png)
 
-Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
-
 Voor het testen hadden wij geen aannames gemaakt. Wij wouden alleen kijken wat ze onthouden tijdens het kijken van een filmpje. Na dat we de filmpjes bekeken zagen we dat bewegen ook een issue was en dat ook relevante informatie was. Door zich bezig te houden met bewegen om warm te houden beinvloed dat het concentratie van het bekijken naar het filmpje.
 
 ***
