@@ -348,14 +348,14 @@ ________________________________________________________________________________
 - 3. Studenten kunnen zich niet concentreren.
 
 individueel per sensor
-- Temperatuursensor
+####### Temperatuursensor
 - typenummer #01824891 (werkt met officiele arduino)
 - €2.93
 - Soort Sensor: Meet de temperatuur van je omgeving
 - moeilijkheidsgraad **
 - Mogelijkheden binnen het concept: De mogelijkheden binnen het project zeer groot omdat we van koud oncomfortabel werkruimte naar warm comfortabele werkruimte gaan. 
 
-- Luchtvochtigheidssensor
+####### Luchtvochtigheidssensor
 - typenummer AM2302(werkt met officiele arduino)
 - €2.35
 - soort sensor Meet de luchtvochtigheid
