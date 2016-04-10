@@ -130,9 +130,7 @@ _5e flow: Situatie creëren._
 Workshop:
 Ik heb er voor gekozen om voor de 3D printen workshop te doen. De reden hiervoor is omdat wij het graag willen leren voor ons concept. Voor ons concept hebben we een wearable voor onze arm. 3D printen zou een goede workshop zijn. Ik verwacht dat wij leren hoe je een 3D print maakt.
 
-Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de basis elementen zijn van een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?
-Doe dit aan de hand van een eigen gekozen concreet voorbeeld (vergelijkbaar met hoe dit is gedaan in de bestudeerde video’s).
-Geef tenslotte aan hoe je een gedragsexperiment kunt valideren.
+wat is volgens jouw de basis elementen zijn van een gedragsexperiment en hoe is dit gerelateerd aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?
 
 Reliability: wanneer de beoordeling steeds dezelfde resultaten leveren.
 
@@ -147,6 +145,8 @@ Construct validity: Wanneer een beoordeling meet wat het hoort te meten.
 Assessment bias: wanneer verschillende groepen van mensen consequent verschillende uitkomsten op een test hebben.
 
 Psychologische assessments helpen psychologen diagnosticeren en behandelen van patiënten.
+
+
 ***
 
 **ANALYSE WEEK 2**
