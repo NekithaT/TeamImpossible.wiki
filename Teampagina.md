@@ -105,6 +105,8 @@ De mogelijke uitkomsten van bovenstaande flow zou kunnen zijn dat de respondente
              
 **_Prototype_**
 
+Tijdens de prototype fase hebben we geëxperimenteerd met de Q edison en uitgebreid gekeken wat hij allemaal in staat is, welke zintuigen hij beschikt, welke actuatoren en hoe hij geprogrammeerd kan worden. Ook hebben we gekeken naar de waarneembare gedragingen die bij de doelgroep kan worden opgewekt en de beperkingen. 
+
 _Welke zintuigen heeft de Q edison?_
 - Zien
 - Horen 
@@ -172,8 +174,6 @@ _Wat zijn de beperkingen van de Q Edison?_
 - Het kan zichzelf niet herstellen als hij omgevallen is
 - Het kan niet nadenken.
 - Het werkt niet als er wat op ligt
-
-Welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?
 
 ***
 **Week 2**
