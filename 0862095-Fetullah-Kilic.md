@@ -543,6 +543,8 @@ Een alternatief om toch nauwkeurig te meten in hele warme en of hele koude situa
 Bij het schrijven en experimenteren heeft het volgende artikel me geholpen: [bron](http://www.engineerathome.com/elektronica/ds18b20+nauwkeurig+temperatuur+meten+met+arduino/31
 )
 
+![](http://s18.postimg.org/918sbuomh/sensor.png)
+
 _______________________________________________________________________________________________________________
 
 **Week 4 - VAKANTIE**
