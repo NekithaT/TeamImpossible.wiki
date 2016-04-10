@@ -9,7 +9,7 @@ Bij het testen hebben we meerdere experimenten uitgevoerd met de Edison. Hieruit
 Na het bekijken van de filmpjes kon ik en mijn teamgenoten aan de slag met filmen en experimenteren met de Edison:
 Al snel bleek dat de Edison beter reageerde op donkere/zwarte kleuren en minder goed op lichtere/witte kleuren, ook weerspiegeling zorgde ervoor dat de Edison minder goed reageerde.
 
-https://vimeo.com/154722716
+https://vimeo.com/154722716 Alle video's zijn te vinden onder [video's](https://github.com/NekithaT/TeamImpossible/wiki/Video's)
 
 
 _________________________________________________________________________________________________________________
