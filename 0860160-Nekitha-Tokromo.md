@@ -1,10 +1,10 @@
-#**TESTEN WEEK 1**
+**TESTEN WEEK 1**
 
 een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
 ***
 
-##**ANALYSE WEEK 1:**
+**ANALYSE WEEK 1:**
 **Vijf aspecten waarin menselijke maat niet van toepassing is op drones.**
 - Mensen kunnen beelden anders waarnemen met behulp van vormen en kleuren. 
 - Mensen kunnen emoties tonen, drone niet. 
@@ -27,7 +27,7 @@ Wij hebben 2 video gemaakt waarin bij de 1e video over wat mens en Q Edison alle
 
 ***
 
-#**ONTWERPEN WEEK 1:**
+**ONTWERPEN WEEK 1:**
 
 **20 Problematische overgangen:**
 
@@ -142,14 +142,13 @@ kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaa
 
 **ANALYSE WEEK 2**
 
-Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
-
-Is er een analogie met User Interface Design?
+_Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?_
+_Is er een analogie met User Interface Design?_
 
 Als designer is dit belangrijk doordat je zo ziet hoe men informatie verwerken. Cognitieve vaardigheden gebruik je constant. Je hersenen heb je altijd nodig, zoals bij taal, oriëntatie, lezen, schrijven en plannen maken. Zo kan ik maar door gaan. 
 
-Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
-belangrijkheid m.b.t. CMD?
+_Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in_
+_belangrijkheid m.b.t. CMD?_
 
 - Waarnemen
 - Denken
@@ -159,9 +158,9 @@ belangrijkheid m.b.t. CMD?
 - Plannen
 - Oplossen
 
-Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
-Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
-Geldt een dergelijk probleem ook voor onze cognitieve functies?
+_Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?_
+_Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien)._
+_Geldt een dergelijk probleem ook voor onze cognitieve functies?_
 
 Conceptueel model : de mentale representatie van het ontwerp.
 
@@ -169,10 +168,10 @@ Mentaal model : de mentale representatie van de manier waarop het systeem werkt 
 
 Bij cognitieve functies zal er ook hetzelfde probleem ontstaan omdat je de informatie die je heb opgenomen nog moet verwerken en leren. Het kan dan zijn dat je niet al je cognitieve functies kan gebruiken om dat sommige zwakker zijn dan het andere.
 
-Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+_Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_
 
-Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.
-Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?
+_Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment._
+_Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?_
 
 Bij linkerhelft hoort logisch denken, strategisch, rationaliteit, etc. bij.
 Hierbij is kan het belangrijk zijn voor het onderzoeken bij een ontwerp.
@@ -229,15 +228,33 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 
 **ANALYSE WEEK 3**
 
-Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
-Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
-Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
-Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+_Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? _
+
+Om te weten of een boodschap goed over komt. Om te ontwerpen moet je weten waar de problemen zitten, als er een ruis ontstaat en om zo tot een oplossing te komen
+
+_Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_
+
+Het zender-ontvanger model is het boodschap van A naar B. Het Signaal-ruis verhouding is het kwaliteit van het signaal waarin een storende ruis er tussen valt.
+
+_Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_
+
+Omdat ruis in verschillende vormen komen zoals bij fysiologische ruis kan te maken hebben met het behalen van deadlines kan het nodige stress veroorzaken waardoor je niet goed je deadline kan behalen.
 
 Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
-Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?
+
+Ja want als een persoon met elkaar communiceert kan de ander persoon de informatie niet kunnen verwerken door vanwege ruis bijvoorbeeld te harde muziek waardoor ze elkaar niet kunnen verstaan.
+
+Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? 
+
+- door selectieve waarneming
+- te veel informatie
+- Te emotioneel
+
 Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?
-Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
+
+Voor onderlinge emotionele-verbondenheid wordt versterkt door cognitieve, gedrags-, fysiologisch en subjectieve compenent
+De emotionele-verbondenheid met de wereld wordt versterkt met beelden, symbolen, concepten, taal en gebaren.
+
 
 ***
 
@@ -268,14 +285,31 @@ Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve a
 **ANALYSE WEEK 4**
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
-1. Waarom is het van belang om kennis te hebben over ToM?
-2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
-3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
-4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
+_1. Waarom is het van belang om kennis te hebben over ToM?_
+Volgens de presentatie staat dat Theory of mind is de menselijke behoefte is om de "gedachten" van andere (dier of mens) te kunnen lezen. Je moet je kunnen inleven op een ander om zo tot een goed ontwerp te komen.
+
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
+The false belief task
+
+_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_
+
+
+_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
-1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
-2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?
-3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
-4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
+
+_1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_
+
+Om tot goede inzichten te hebben moet je weten hoe jou doelgroep voor jou ontwerp zijn. Je moet weten hoe ze denken en gedragen.
+
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?_
+De oogbeweging
+
+_3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_
+
+
+_4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_
+
+Het kan zo een voordeel zijn voor mensen met autisme. Mensen met autisme kunnen zich dan beter ontwikkelen door nieuwe technologieen.
+
 ***
