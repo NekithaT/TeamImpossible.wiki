@@ -7,7 +7,7 @@ We hebben de basiselementen van een gecontroleerd experiment vervolgens aanschou
 
 Test Q edison zwarte objecten: 
 <br>https://vimeo.com/154722716
-***
+
 **Analyseren**
 
 **_Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones_**
@@ -84,11 +84,69 @@ Om te kunnen gewaarworden heb je zintuigen nodig. Het zien, voelen, ruiken, hore
 
 5. Spel: Ontwerpen van een spel dat te maken heeft met het onderwerp wat je wilt onderzoeken.  Tijdens het spel worden er vragen gesteld of moeten er opdrachten worden uitgevoerd om informatie te achterhalen. Voor deze flow heb je een ontworpen spel of bestaand spel nodig, eventueel opneemapparatuur, pen en papier om opdrachten uit te voeren of aantekeningen te maken. Deze sessie kan worden gehouden met 4 respondenten. 
 
-**Prototypen**
-
+***
 # Week 2  
 
-**Uitvoer gecontroleerde test van het IoT apparaat en/of service**
+**Testen**
+
+Ik heb mij ingeschreven om de workshop 3D printen van de RDM Makerspace te volgen. Ik heb hiervoor gekozen omdat ik het 3D printen altijd erg interessant heb gevonden, maar nooit waargenomen hoe het gehele proces verloopt. Het leek mij gaaf om te weten te komen hoe je een 3D object ontwerpt en print. Daarnaast kan het handig zijn voor later als ik ooit een 3D print wil maken. Ik verwacht de benodigde informatie te weten te komen en een eigen 3D print te ontwerpen. 
+
+**_De basis elementen van een gedragsexperiment_**
+
+Reliability: Wanneer een meetinstrument steeds hetzelfde antwoord geeft spreken we van reliability. Je moet het resultaat kunnen vertrouwen. 
+Inconsistency: 1. kenmerken van het object,  2. Testcondities, 3. Kansfactoren 
+Betrouwbaarheid verbeteren: 1. Streekproefomvang, 2. Gecontroleerde testcondities, 3. Betrouwbaarheidsanalyse
+
+Variabelen: factoren die niet constant blijven 
+- Nominal scale: niet numeriek of wanneer de getallen geen waarde hebben 
+- Ordinal scale: de volgorde is van belang, maar de verschillen verschillen niet
+- Interval scale: order en verschillen tussen de niveaus van een variabele zijn van belang, maar ze zijn niet in verhouding
+- Ratio scale: de orde, verschillen en verhoudingen zijn belangrijk
+Ratios: nummers die ons vertellen hoeveel we van 1 ding hebben in vergelijking met een ander ding
+
+**Analyse**
+
+_Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?_
+
+_Is er een analogie met User Interface Design?_
+
+_Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in_
+
+_belangrijkheid m.b.t. CMD? B.v._
+
+_Hoe verhoudt cognitie zicht tot zoiets als Product Design._
+
+_Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?_
+
+_Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien)._
+
+_Geldt een dergelijk probleem ook voor onze cognitieve functies?_
+
+_Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_
+
+_Which side of your brain is more dominant?_
+
+Ik heb de test uitgevoerd en uit het resultaat blijkt dat mijn rechterhelft dominanter is. De termen die worden genoemd, namelijk images, chaos, creativity, fantasy, intuition en curiosity komen vooral overeen met de opleiding CMD. 
+
+![](http://i757.photobucket.com/albums/xx212/my3011/brain_zpshy5lkcyt.png)
+
+**_Prototype_**
+
+Ik zou kiezen voor een Arduino, omdat de mogelijkheden hiermee eindeloos zijn. Je kan met een Arduino bijna elk denkbaar object bouwen. De Arduino kan ten opzichte van computers wel verbonden worden met de fysieke wereld. Daarnaast kan de Arduino uitgebreid met allerlei sensoren en is het niet prijzig. De Q edison daarentegen is erg beperkt en beschikt niet over veel mogelijkheden. 
+
+Temperatuursensor
+DS18B20 Dallas one-wire
+€3,25
+Waterdichte temperatuursensor, het meter van vloeistoftemperatuur
+Moeilijkheidsgraad: **
+Nauwkeurigheid van -10 ° C tot +85 ° C
+Mogelijkheid binnen het concept is de sensor gebruiken voor het meten van koude en warme temperatuur door middel van water. 
+ 
+# Week 3
+
+**_Ontwerpen_**
+
+_Uitvoer gecontroleerde test van het IoT apparaat en/of service_
 
 Doel: Het doel van het experiment was om erachter te komen of de temperatuur van een ruimte invloed heeft op de concentratie van een mens. 
 
@@ -97,7 +155,7 @@ Na het bekijken van de video's vertelde ieder testpersoon wat zij heeft onthoude
 
 Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie onthield in een warme ruimte dan een koude ruimte. De concentratie is beter en de testpersonen voelen zich meer comfortabel.   
 
-**Vul het vacuum**
+_Vul het vacuum_
 
 Als IoT product heb ik het product E-Control Systems verkent. Het is een draadloze temperatuurbewaking sensor waarmee je onder andere temperatuur, luchtvochtigheid, deuropeningen en CO2 kunt bewaken. Je kunt data bekijken en meldingen 24/7 ontvangen vanaf elke computer, telefoon of tablet. De gegevens worden opgeslagen in cloud. Gegevens kunnen worden bekeken vanaf elke locatie, op elk moment en waarschuwingen kunnen via sms, e-mail, of diverse andere methoden worden verstuurd.
 
