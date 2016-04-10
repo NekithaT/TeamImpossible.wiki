@@ -457,19 +457,21 @@ De koppeling hiervan met de communicatieve aspecten van moderne multimedia dus b
 [Bron](http://infolab.stanford.edu/~wangz/project/imsearch/review/JOUR/datta.pdf
 )
 
-
-
-_________________________________________________________________________________________________________________
+_______________________________________________________________________________________________________________
 
 **Week 3 - ONTWERPEN**
 
-##### Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+##### Vul het vacuum
 
-![Wishbone](http://i.imgur.com/AfjiWpy.png)
+###### Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+
+![Wishbone](http://s29.postimg.org/9lmo27grr/wishbone.png)
 
 WISHBONE SMART THERMOMETER
 
 Wishbone is de kleinste en intelligentste thermometer althans zo noemen zij het zelf. Wishbone regelt contactloos de temperatuur binnen maar ook buiten (afstand van 3-5 cm) laat dus zien hou warm en of hoe koud het is. Ook kan Wishbone gebruikt worden voor lichaamstemperatuur. Het product kan binnen 2 seconden de temperatuur van je lichaam, omgeving of andere objecten meten.
+
+![Wishbone](http://i.imgur.com/AfjiWpy.png)
 
 Ons concept was gericht op het meten van kamertemperatuur en regelen van de temperatuur naar de meest ideale temperatuur om je beter te focussen op je werk, film of met waar je mee bezig bent. Koppeling met Wishbone is dat dit product binnen 2 seconden de kamertemperatuur kan meten maar ook je lichaamstemperatuur kan meten. Met deze data kan dus gekeken worden of iemand behoefte heeft aan een frisser en of warmer kamer.
 
@@ -477,7 +479,6 @@ Ons concept was gericht op het meten van kamertemperatuur en regelen van de temp
 
 
 ##### Interesse in zoektermen
-
 - Internet of things 167 vs 151 Smart
 - Internet of things 200 vs 46 Smart city
 - Internet of things 200 vs 75 Smart home
@@ -494,8 +495,8 @@ Nest Thermostat is volgens GoogleFight duidelijk de winnaar tegenover Wishbone S
 Dit heeft waarschijnlijk ook te maken dat Wishbone een nieuw concept is en in vergelijking met Nest minder bekend is. Wij zouden dus met ons eigen concept ook rekening moeten houden met dit soort tegenvallende zoekresultaten en deze dus boosten.. Dit kunnen wij doen met IoT omdat dit een populair zoekterm is zie hierboven bij de GoogleFight resultaten van de zoektermen.
 
 
+###### Voorbij het vacuum
 WISHBONE IN DE TOEKOMST
-
 Op dit moment is Wishbone afhankelijk van een smartphone en of tablet met een input voor oordopjes. Hier wordt de Wishbone mee gekoppeld en veranderd je smartphone scherm in een smart thermometer scherm.
 
 Toekomst 1:
@@ -513,3 +514,39 @@ Vragen
 - Wat is de meest ideale kamertemperatuur?
 - Bij welke temperatuur begint iemand zijn focus te verliezen? (Hoe warm of hoe koud?)
 - Hoe creëer je een balans tussen kamertemperatuur en lichaamstemperatuur?
+
+_______________________________________________________________________________________________________________
+
+**Week 3 - PROTOTYPEN**
+
+##### sensor, open u!
+
+Inhoud hier
+
+
+###### sensor, open u!
+
+In je verslag zet je:
+
+wat heb je nodig om de sensor te laten werken?
+- Om de sensor te laten werken heb ik een arduino nodig, daarnaast een sensor (vocht of temperatuur) en een beetje kennis van arduino / tutorials op internet en tot slot de arduino programma om te kunnen programmeren.
+
+hoe weet je dat je sensor werkt?
+- Door het uitlezen van bijv. de temperatuur kan ik zien of mijn sensor werkt. Dit kan getest worden en ook gelinkt worden aan een ledlampje.
+
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?
+- Er zijn diverse manieren om de temperatuur te meten met Arduino. Het simpelst is een spanningsdelen van een temperatuurafhankelijke weerstand en vaste weerstand. Grootste nadeel hiervan is echter de onnauwkeurigheid. 
+
+Een alternatief om toch nauwkeurig te meten in hele warme en of hele koude situaties is de DS18B20 one-wire temperatuursensor. Deze heeft een grotere meetbereik van min 50 graden tot 125 graden en meet tot 0.5 graden nauwkeurig. 
+
+Bij het schrijven en experimenteren heeft het volgende artikel me geholpen: [bron](http://www.engineerathome.com/elektronica/ds18b20+nauwkeurig+temperatuur+meten+met+arduino/31
+)
+
+_______________________________________________________________________________________________________________
+
+**Week 4 - VAKANTIE**
+_______________________________________________________________________________________________________________
+
+**Week 5 - TESTEN**
+
