@@ -576,19 +576,35 @@ ________________________________________________________________________________
 
 Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 ###### 1. Waarom is het van belang om kennis te hebben over ToM?
-- Antwoord
+- Theory of mind (ToM) is het vermogen om een beeld te vormen van het perspectief van een ander. Kortgezegd empathie tonen begrijpen hoe een ander denkt of bij een bepaalde moment gaat doen. Voor CMDers is dit belangrijk omdat we dan beter in oplossingen kunnen denken. Want stel je eens voor dat iemand zonder een empatische vermogen en ook zonder onderzoek/tests een probleem moet gaan oplossen dit is (haast) niet mogelijk.
+
 
 ###### 2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
-- Antwoord
+- Sally en Anne test
+Sally en Anne zijn 2 poppen. Sally heeft een mand en Anne een doos. Het experiment gaat over een knikker. Sally stopt een knikker in haar mand en loopt weg. Als Sally weg is stopt Anne de knikker in haar eigen doos. Zodra Sally terug is wil ze haar knikker weer pakken. Kijkt Sally (eerst) in de mand waar ze de knikker heeft achtergelaten of in de doos waar de knikker is? Als het kind kan laten zien waar de knikker ligt dan heeft het kind inlevingsvermogen oftewel toM [Bron] (http://www.mijnbreintv.nl/hoe-ontwikkelen-kinderen-inlevingsvermogen/)
+
+
 
 ###### 3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
-- Antwoord
+- Gaze betekend letterlijk kijken, aanstaren. Chimpansee's kunnen niet begrijpen of iemand met een bepaald emotie ergens naar kijkt. Een chimpansee kijkt dan zonder enig idee mee in de kijkrichting en zal de emoties niet snappen. Mensen kunnen aan hun kijkhouding veel zeggen ieder mens zal begrijpen hoe iemand zich voelt aan hun blik en kijkrichting samen.
 
 ###### 4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
-- Antwoord
+- Ook onder dieren zijn er social intelligente aspecten te zien. Voorbeelden hiervan zijn buffelo's, vogels die in groepen trekken en elkaar helpen. Het verschil is echter vergeleken met mensen op het gebied van sociale intelligentie te groot en kan het niet samen in de theorie of mind vergeleken worden.
+
 
 _______________________________________________________________________________________________________________
 
+**Week 5 - ONTWERPEN**
+
+###### stip aan de horizon 1
+
+![](![](http://s29.postimg.org/i1078wm93/IMG_4176.jpg))
 
 
+_______________________________________________________________________________________________________________
 
+**Week 5 - PROTOTYPEN**
+
+_______________________________________________________________________________________________________________
+
+**WORKSHOP LASERCUTTEN**
