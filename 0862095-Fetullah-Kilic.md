@@ -557,3 +557,9 @@ ________________________________________________________________________________
 
 Op de Wijnhaven hebben we een 2e experiment uitgevoerd. We hebben dit keer gebruik gemaakt van een heel koud ruimte buiten op de 5e verdieping van Wijnhaven. vervolgens zijn we naar binnengelopen met de Arduino en hebben gekeken hoe snel de temperatuursensor zou gaan reageren. [Resultaat/video is hier te vinden] (https://www.youtube.com/watch?v=8AlwdtZI3Ro)
 
+###### 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?
+
+- Binnen 5 seconde was het led lampje gesprongen van blauw (koud) naar groen (neutraal) toen wij van buiten weer naar binnen kwamen. Dit is heel snel en is er dus zeer effectief gemeten.
+
+- We hebben hierna geprobeerd om het warmer te maken en hebben bekeken hoelang het zou duren voor het rode led lampje ging branden. Na 31 seconde ging het rode led lampje branden.
+
