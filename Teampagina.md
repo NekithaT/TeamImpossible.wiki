@@ -94,12 +94,12 @@ Planning ontwerpblok
 
 Als flow hebben we ervoor gekozen voor een observering (filmen). We willen de respondent filmen tijdens het uitvoeren van een opdracht. Voor deze flow is een videoapparatuur nodig. 
 Flow: De doelgroep trailers laten bekijken van films, in 2 ruimtes met verschillende temperaturen, om erachter te komen hoe goed er geconcentreerd kan worden. 
-Stap 1: Beschikken over een laptop met internet 
-Stap 2: Opzoeken van 2 verschillende trailers op Youtube 
-Stap 3: De respondenten een korte introductie geven en uitleggen wat de opdracht is
-Stap 4: De respondent om de beurt de 1e trailer laten zien in een koude werkruimte en daarna vragen wat er allemaal is onthouden. De respondenten filmen en observeren tussendoor wat er allemaal gebeurt.   
-Stap 5: De respondenten vervolgens begeleiden naar een warme werkruimte en hetzelfde proces laten doorlopen. 
-Stap 6: De respondenten bedanken. 
+<br>Stap 1: Beschikken over een laptop met internet 
+<br>Stap 2: Opzoeken van 2 verschillende trailers op Youtube 
+<br>Stap 3: De respondenten een korte introductie geven en uitleggen wat de opdracht is
+<br>Stap 4: De respondent om de beurt de 1e trailer laten zien in een koude werkruimte en daarna vragen wat er allemaal is onthouden. De respondenten filmen en observeren tussendoor wat er allemaal gebeurt.   
+<br>Stap 5: De respondenten vervolgens begeleiden naar een warme werkruimte en hetzelfde proces laten doorlopen. 
+<br>Stap 6: De respondenten bedanken. 
 
 De mogelijke uitkomsten van bovenstaande flow zou kunnen zijn dat de respondenten in de ene werkruimte zich beter kunnen concentreren en meer informatie hebben kunnen onthouden dan de andere werkruimte. Wij verwachten dat er in een warme ruimte beter geconcentreerd kunnen worden. 
              
