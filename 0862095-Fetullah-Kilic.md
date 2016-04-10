@@ -604,4 +604,8 @@ ________________________________________________________________________________
 
 **WORKSHOP LASERCUTTEN**
 
+Zoals ik eerder in week 2 heb aangegeven was mijn keuze voor het lasercutten vanwege de mogelijkheden op Wijnhaven. Het zou een win-win situatie voor mij worden als ik straks alle technieken van het lasercutten zou beheersen. Want dan zou ik in het vervolg bij andere opdrachten / projecten gebruik kunnen maken van de lasercutters op de Wijnhaven. Terug naar de workshop...
+
+De eerste 25 minuten kregen we een introductie, en hebben we meegekregen hoe de lasercutters werken en waarmee we rekening hoorden te houden in Illustrator. Vervolgens zijn we naar de lasercutters gegaan en kregen daar ook het nodige uitleg. Hierna mocht iedereen iets ontwerpen. Ik heb voor iets simpels gekozen ik heb de maan en ster van het Turkse vlag ontworpen in Illustrator en deze als sleuterhanger laten laseren. Ik ben zeer tevreden over het resultaat en zou graag in de toekomst meer uitdagende dingen willen doen met lasercutten.
+
 ![](http://s16.postimg.org/shtv6pe91/lasercutten.png)
