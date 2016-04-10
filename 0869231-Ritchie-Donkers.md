@@ -15,6 +15,9 @@ Eindreflectie
 ***
 
 ## Opdrachten
+
+**WEEK 1**
+
 **Toepasselijkheid van menselijke maat op drones #7** 
 beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
 _elke student ten minste vijf_
@@ -150,3 +153,26 @@ Na de sessies vraag ik naar hun gemoedstoestand door de sessie heen
 >
 Ik ga kijken of werkdruk een grote invloed heeft op hoe comfortabel een ruimte voelt
 
+***
+
+**WEEK 2**
+
+**RELIABILITY & VALIDITY That's the QUESTION #17**
+
+_Maak de beschrijving / reflectie m.b.t wat volgens jouw de basis elementen zijn van_
+_een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare_
+_kwalitatieve data & Kwantitatieve data beschikbaar op je persoonlijke Labjournaal._
+
+Bij een gedragsexperiment houdt je rekening met de constante variabelen, afhankelijke variabelen en afhankelijke variabelen. Het doen van een reliability analyse, meerdere mensen laten testen.
+
+De juiste schaal gebruiken voor het analyseren van de data:
+Variables Nominal scale: Geen volgorde is van belang maar wordt ingedeeld in categorieen of groepen. 
+Ordinal Scale: Alleen de volgorde is van belang
+Interval Scale: Volgorde en ruimte tussen de data zijn belangrijk
+Ratio Scale: Alle aspecten belangrijk
+
+***
+
+**PERCEPTIE versus COGNITIE**
+
+***
