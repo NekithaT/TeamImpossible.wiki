@@ -1,7 +1,13 @@
 ### Reflectie 
+week 1 
+week 2 
+week 3 
+week 4
 
+eind reflectie 
 
 __________________________________________________________________________________________________________________________
+**Week 1 **
 **Toepasselijkheid van menselijke maat op drones**
 
 Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
@@ -22,6 +28,11 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -el
 
 __________________________________________________________________________________________________________________________
 **Video van paradox: toepasbaarheid menselijke maat op drones**
+
+Wij hebben als team samen test uitgevoerd met de Qedison en het verschil tussen mensen en drones. Wij hebben dit gedaan door verschillende zintuigen te testen die de Qedison niet bezit. 
+De edison kan niet luisteren, zoals wij. Hij reageerd op licht, andere edisons en hij kan luisteren naar geluiden. Maar niet naar opdrachten. Hij verstaat geen taal. 
+Dit is een duidelijk verschil tussen mens en drone. Drones hebben niet een echte intelligentie zoals mensen onze vermogen om waar te nemen en daar op te reageren is veel groter en gecompliceerder dan drones. 
+
 __________________________________________________________________________________________________________________________
 
 **Ontwerpuitdagingen, vragen, testontwerp**
