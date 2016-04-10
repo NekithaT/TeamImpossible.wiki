@@ -1,3 +1,19 @@
+# Week 1
+
+**Testen**
+In de eerste week tijdens de testfase, heb ik samen met mijn team de 2 filmpjes bekeken over "Scientific method" en in het team besproken wat de basis elementen zijn van een gecontroleerd experiment. 
+We hebben de basiselementen van een gecontroleerd experiment vervolgens aanschouwelijk gemaakt met behulp van de Q edison en dit op video vastgelegd. We wilden te weten komen wat de Q edison allemaal in staat is en wat de beperkingen zijn. Na het experimenteren met de Q edison, hebben wij kunnen concluderen dat het beter reageert op donkere en vooral zwarte kleuren en minder goed op lichtere kleuren. Hieronder vindt u de link naar de opgenomen video:
+
+Test Q edison zwarte objecten: 
+https://vimeo.com/154722716
+
+**Analyseren**
+
+**Ontwerpen **
+
+**Prototypen**
+
+
 _**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf.**_
 
 - Drones kunnen geen emoties voelen
