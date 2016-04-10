@@ -47,4 +47,43 @@ Het komt er op neer dat drones gebonden zijn aan een set met regels die ze moete
 
 **Ontwerpuitdagingen, vragen, testontwerp**
 
+#1 geen internet 		-> 		Naar internet
+#2 School   			->		Stage
+#3 Stage			->		School
+#4 Van les			->		Naar andere les
+#5 Van school			-> 		Naar huis
+#6 Van huis 			->		Naar school
+#7 Geen materiaal		->		Wel materiaal
+#8 geen comfortabele omgeving	->		een comfortabele omgeving
+#9 Geen werkplek		->		Wel werkplek
+#10 Laat cijfers		->		Snel cijfers
+#11 Geen feedback		->		weinig feedback
+#12 Weinig geld			->		veel geld
+#13 Geen portfolio		->		Wel een portfolio
+#14 Deadlines			->		Geen deadlines
+#15 Slecht projectgroepje	->		Goed projectgroepje
+#16 Op school werken		->		Thuis werken
+#17 Rooster staat vast		->		Zelf je rooster inplannen`
+#18 Te laat			->		op tijd
+#19 Slechte lunch		->		goede lunch
+#20 Geen propedeuse 		->		Propedeuse
+
+
+1 Welke voorzieningen zouden de school voor jou comfortabeler maken
+2 Wat voor soort inrichting werk jij het beste in?
+3 Heb je er behoefte aan om je te kunnen afsluiten van de rest?
+4 Hoe lang hou jij het vol om in één lokaal te zitten zonder pauze? 
+5 Beschrijf je ideale werktruimte.
+6 Hoe zou jij een samenwerkingsruimte ingericht willen zien?
+7 Wat is voor jou het ideale geluidsniveau 
+8 Wat is de meest oncomfotabele ruimte op je school?
+9 Wat maakt een ruimte voor hou oncomfortabel
+10 heb je graag toegang tot eten en drinken in de werkruimte?
+11 hou je van muziek op tijdens het werken?
+12 heeft je gemoedstoestand invloed op hoe comfortabel een werkruimte aanvoelt? 
+13 Wat betekend comfort voor jou?
+14 Wat vind jij storend tijdens het werken 
+15 Waar ga jij meestal zitten in een lokaal? 
+16 Doe je zelf al iets om je werkomgeving comfortabeler te maken?
+
 ***
