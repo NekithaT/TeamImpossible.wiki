@@ -34,4 +34,5 @@ _elke student ten minste vijf._
 * We zijn allebei gelimiteerd in onze perceptie
 * Ze kunnen zich door de wereld heen bewegen 
 ***
+
 **video van paradox: toepasbaarheid menselijke maat op drones #8**
