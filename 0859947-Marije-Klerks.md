@@ -203,7 +203,10 @@ Ereader/Book read apps. Zijn direct overgenomen van boeken om het overstappen va
 __________________________________________________________________________________________________________________________
 
 **Arduino vs. Q Edison**
-Ik zou voor een arduino kiezen als echt zelf iets wil gaan programmeren. een Q Edison is een leuk begin. Grappige om aan te passen en mee te spelen. Maar als ik echt iets zou gaan willen maken denk ik zelf dat je verder komt met een arduino dan met een Q Edison. Een Edison is toch in vorm beperkt, het blijft een auto. Terwel met een arduino zijn de optie veel breder. je kan een zelf opende deur maken, een zoomer, noem maar op.  ________________________________________________________________________________________________________________________
+Ik zou voor een arduino kiezen als echt zelf iets wil gaan programmeren. een Q Edison is een leuk begin. Grappige om aan te passen en mee te spelen. Maar als ik echt iets zou gaan willen maken denk ik zelf dat je verder komt met een arduino dan met een Q Edison. Een Edison is toch in vorm beperkt, het blijft een auto. Terwel met een arduino zijn de optie veel breder. je kan een zelf opende deur maken, een zoomer, noem maar op.
+
+__________________________________________________________________________________________________________________________
+
 
 **Week 3 **
 
