@@ -280,7 +280,7 @@ belangrijkheid m.b.t. CMD? B.v.
 
 - Een conceptueel model is dan weer de weergave, beschrijving van de werkelijkheid.
 
-###### Relatie met CMD is dat wanneer beide modellen matchen/linken met elkaar je in feite met een goed product kan komen. 
+- Relatie met CMD is dat wanneer beide modellen matchen/linken met elkaar je in feite met een goed product kan komen. 
 
 
 ###### Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
