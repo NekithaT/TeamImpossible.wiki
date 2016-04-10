@@ -237,7 +237,33 @@ E control systems screent draadloos de temperatuur. Link met concept: Omdat wij 
 
 ####Voorbij het vaccuum
 
-Inhoud hier
+Samen hebben we gekeken naar de mogelijkheden van ons concept Comfi wearable. Hieruit is de volgende poster ontstaan:
+
+![](http://s29.postimg.org/i1078wm93/IMG_4176.jpg)
+
+Met de armband kan je allerlei persoonlijke voorkeuren instellen en de ruimte zal zich hieraan aanpassen. Dit kan in openbare ruimtes en prive ruimtes.
+
+De wearable kan allerlei simpele stukken informatie tonen.
+- Met een tap wissel je van soort informatie
+- De informatie die je op de armband ziet zijn waardes uit je huidige omgeving (in ons concept: temperatuur)
+
+
+ALTERNARIEF
+Een goed concept om in publieke ruimtes gepersonaliseerde content (reclame) te laten zien.
+
+- Democratische armband 
+- Personaliseer ruimtes met jouw stem
+- Licht / temperatuur / welke muziek speelt er
+- Wat is er te zien
+
+
+- Glance ability
+- Gesture ability
+- Afford ability
+- Wearability
+- Indestruct ability
+- Usability
+- Love ability
 
 
 
@@ -281,33 +307,7 @@ Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbe
 
 #### na input komt...
 
-Samen hebben we gekeken naar de mogelijkheden van ons concept Comfi wearable. Hieruit is de volgende poster ontstaan:
-
-![](http://s29.postimg.org/i1078wm93/IMG_4176.jpg)
-
-Met de armband kan je allerlei persoonlijke voorkeuren instellen en de ruimte zal zich hieraan aanpassen. Dit kan in openbare ruimtes en prive ruimtes.
-
-De wearable kan allerlei simpele stukken informatie tonen.
-- Met een tap wissel je van soort informatie
-- De informatie die je op de armband ziet zijn waardes uit je huidige omgeving (in ons concept: temperatuur)
-
-
-ALTERNARIEF
-Een goed concept om in publieke ruimtes gepersonaliseerde content (reclame) te laten zien.
-
-- Democratische armband 
-- Personaliseer ruimtes met jouw stem
-- Licht / temperatuur / welke muziek speelt er
-- Wat is er te zien
-
-
-- Glance ability
-- Gesture ability
-- Afford ability
-- Wearability
-- Indestruct ability
-- Usability
-- Love ability
+Inhoud hier
 
 
 **Week 4** (5) 
