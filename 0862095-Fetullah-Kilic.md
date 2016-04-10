@@ -280,7 +280,15 @@ In de koude ruimte zag ik dat de deelnemers minder gefocust waren en vaak in bew
 
 ##### Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
 
-- Lorum Ipsum
+- Het aller belangrijkste wat naar voren kwam is dat de focus minder werd maar iets dat eigenlijk nog belangrijker was vind ik de lichamelijke houding van de gebruikers. Van alle 3 de personen die de test gedaan hebben was in zeer opvallende wijze te zien dat ze bezig waren met hun handen of ze probeerden het warmer te krijgen door in beweging te blijven.  
+
+Grafiek 1 
+
+![](http://s15.postimg.org/b3g7gbtgb/grafiek_fetullah_focus.png)
+
+Grafiek 2 
+
+![](http://s15.postimg.org/s591if8bf/grafiek_fetullah_lichamelijke_beweging.png)
 
 ##### Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
 
