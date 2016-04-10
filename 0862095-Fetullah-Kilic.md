@@ -369,13 +369,27 @@ ________________________________________________________________________________
 
 **Week 3 TESTEN**
 
+##### Uitvoer gecontroleerde test van het IoT apparaat en/of service
+
+
+
 Omdat ons conceptidee van vorig week het vervoeren van eten/drinken van a naar b (direct naar werkruimte) moeilijk te realiseren is en technisch gezien niet te testen is. Hebben we ons concept aangepast.
 
 Als team hebben we wel nog steeds gekozen om van oncomfortabele werkruimte naar comfortabele werkruimte te gaan.
 In ons nieuwe concept die we in de eerste les testen van week 3 hebben bedacht is:
 Koude werkruimte tot ---> warme werkruimte.
 
-De test die we uitgevoerd hebben heeft hier dan ook direct mee te maken. Zo hebben we filmpjes afgespeeld in een koud en warme ruimte en geobserveerd hoe de deelnemers zich in die situaties focusten op het filmpje. Zie hieronder de resultaten uit de test.
+De test die we uitgevoerd hebben heeft hier dan ook direct mee te maken. Zo hebben we filmpjes (trailers) afgespeeld in een koud en warme ruimte en geobserveerd hoe de deelnemers zich in die situaties focusten op het filmpje. Zie hieronder de resultaten uit de test in grafiekjes & opgenomen video's tijdens het testen:
+
+Focustest in koude (werk)ruimte
+- https://www.youtube.com/watch?v=M3P3WUupNBA
+- https://www.youtube.com/watch?v=aEvFP5Gx8Nk
+
+Focustest in warme (werk)ruimte
+- https://www.youtube.com/watch?v=PXwZv54ZGds
+- https://www.youtube.com/watch?v=PUHoTN2LBds
+- https://www.youtube.com/watch?v=JWIoRZMCqVw
+- https://www.youtube.com/watch?v=OcZvnJ5VlE0
 
 ##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
