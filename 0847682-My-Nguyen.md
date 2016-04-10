@@ -84,6 +84,6 @@ Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie on
 
 Als IoT product heb ik het product E-Control Systems verkent. Het is een draadloze temperatuurbewaking sensor waarmee je onder andere temperatuur, luchtvochtigheid, deuropeningen en CO2 kunt bewaken. Je kunt data bekijken en meldingen 24/7 ontvangen vanaf elke computer, telefoon of tablet. De gegevens worden opgeslagen in cloud. Gegevens kunnen worden bekeken vanaf elke locatie, op elk moment en waarschuwingen kunnen via sms, e-mail, of diverse andere methoden worden verstuurd.
 
-![](http://econtrolsystems.com/application/files/7814/2793/9369/how-it-works-two.jpg)
+![](http://ww1.prweb.com/prfiles/2006/05/16/386763/IntelliSensor.jpg)
 
 Wij willen met ons eigen concept een comfortabele omgeving/werksfeer creëren met behulp van het meten van de temperatuur. Bovenstaand product sluit aan bij ons concept, omdat je met behulp van technologie de temperatuur in een omgeving kan meten. Met ons concept willen wij ook de temperatuur in de omgeving kunnen meten door middel van elektronica. 
