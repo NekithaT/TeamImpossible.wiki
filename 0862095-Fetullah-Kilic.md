@@ -391,6 +391,8 @@ Focustest in warme (werk)ruimte
 - https://www.youtube.com/watch?v=JWIoRZMCqVw
 - https://www.youtube.com/watch?v=OcZvnJ5VlE0
 
+###### Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?
+
 ##### Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
 - We hebben een test uitgevoerd een in een koude ruimte en een in een warme ruimte.
