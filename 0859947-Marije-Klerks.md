@@ -166,6 +166,7 @@ Nominal scale: waar de volgorde niet uit maakt het blijft het zelfde.
 Ordinal Scale: waar de volgorde wel uit maakt. Maar waar de ruimte er tussen niet uitmaakt. 
 Interval Scale: waar de volgorde en ruimte tussen het onderzoek wel belangrijk is maar de niet hoe vaak. 
 Ratio Scale: hier is alles belangrijk. __________________________________________________________________________________________________________________________
+
 **PERCEPTIE versus COGNITIE**
 
 Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
@@ -194,6 +195,7 @@ Ja, We hebben toch de neiging om onze wereld waar te nemen zoals wij dat graag z
 Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 Ereader/Book read apps. Zijn direct overgenomen van boeken om het overstappen van papier naar online lezen makkelijker te maken. 
 __________________________________________________________________________________________________________________________
+
 **Arduino vs. Q Edison**
 Ik zou voor een arduino kiezen als echt zelf iets wil gaan programmeren. een Q Edison is een leuk begin. Grappige om aan te passen en mee te spelen. Maar als ik echt iets zou gaan willen maken denk ik zelf dat je verder komt met een arduino dan met een Q Edison. Een Edison is toch in vorm beperkt, het blijft een auto. Terwel met een arduino zijn de optie veel breder. je kan een zelf opende deur maken, een zoomer, noem maar op.  ________________________________________________________________________________________________________________________
 
@@ -208,6 +210,30 @@ Doel: Wij willen hier mee vast stellen hoe tempratuur het denkvermogen van stude
 Experiment: 3 studenten werden gevraagd om filmpjes te kijken in 2 verschillende tempraturen koud en warm. Na het kijken van het filmpje moesten ze zoveel mogelijk vertellen wat ze zich konden herinneren van de film.   
 
 Uitkomst: In een warme omgeving blijken studenten zich meer te herinneren dan in een koude omgeving. De reden is waarschijnlijk dat ze zich behaaglijke voelen dan zich beter kunnen focussen op de kwestie voor ze dan wanneer ze zich onbehagelijk voelen.  
+__________________________________________________________________________________________________________________________
+
+**Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**
+
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+
+__________________________________________________________________________________________________________________________
+
+**Communicatie als zuivere vorm van informatiedracht **
+Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+__________________________________________________________________________________________________________________________
+
+**De toekomst van Mens-Machine-Interactie Is brein-machine communicatie**
+
+Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?
+Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?
+Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
 
 __________________________________________________________________________________________________________________________
 **Vul het vacuum**
@@ -219,6 +245,19 @@ Voor ons concept willen we dat eigenlijk ook, een systeem waar mee we de temprat
 
 
 __________________________________________________________________________________________________________________________
+
 **Voorbij het vacuum**
 
- 
+__________________________________________________________________________________________________________________________
+
+**sensor, open u! **
+
+wat heb je nodig om de sensor te laten werken?
+hoe weet je dat je sensor werkt?
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?
+__________________________________________________________________________________________________________________________
+
+**Week 4** 
+
+
