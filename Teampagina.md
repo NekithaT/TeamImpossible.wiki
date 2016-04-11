@@ -255,6 +255,11 @@ De wearable kan allerlei simpele stukken informatie tonen.
 - Met een tap wissel je van soort informatie
 - De informatie die je op de armband ziet zijn waardes uit je huidige omgeving (in ons concept: temperatuur)
 
+####Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?
+
+Maak als team een begin met het de verslaglegging van het experiment zoals beschreven in de Lab Report Guide van de modulewijzer; deze is te downloaden via N@tschool. Toon dit aan de docent.
+
+Met ons experiment hebben we getest of mensen makkelijk een ruimte konden vinden waarin zij comfortabel zouden kunnen werken. Hiervoor hebben we ons prototype gebruikt waar we via de arduino code een ideale temperatuur konden instellen waarop een groene led ging branden. Als de ruimte 2 graden kouder was dan de ideale temperatuur dan ging er een blauw licht branden en als de ruimte te warm was een rood licht. met deze opstelling zijn veel naar een aantal verschillende ruimtes gegaan om te kijken of we een plek konden vinden die voor ons 'ideal' was. Na wat zoeken hebben we een ruimte gevonden die een groen lampje liet branden. Het nadeel is dat je met dit concept moet blijven zoeken naar een geschikte plek en niet meteen weet waar je het beste zou kunnen werken. We merkte ook dat het blauwe lampje soms aansprong als we het raam open zette. Hiermee hebben we een extra voordeel ontdekt in ons concept. Je kan zien wanneer een ruimte niet meer comfortabel genoeg is en zo maatregelen nemen.   
 
 ALTERNARIEF
 Een goed concept om in publieke ruimtes gepersonaliseerde content (reclame) te laten zien.
