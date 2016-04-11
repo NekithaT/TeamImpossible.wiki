@@ -24,12 +24,30 @@ Tijdens ontwerpen merkte we ook meteen dat we vast liepen met ons concept en we 
 
 Deze week was voor ons conceptueel gezien een diepte punt. We maakte de opdrachten wel maar we liepen vast met ons eigen concept. Hoe gaan we aannames testen hoe gaan we het concept zelf testen. En hoe gaan we het realiseren.       
 
-week 3 
+Week 3 
 
+Week 3 was voor ons dat we een nieuwe richting op gingen met het concept. Tijdens testen hadden wij een test gedaan (zie teampagina) of tempratuur effect heeft op het concentratie vermogen van studenten. Kan de tempratuur hun beïnvloeden? Dit hebben we getest door studenten in een koude en een warmen ruimte een kort filmpje te laten zien. En ze moesten na het filmpje zoveel mogelijk dingen opnoemen die ze van het filmpje herinneren. 
+In de koude ruimte de studenten herinnerde duidelijke minder. Je zag ook tijdens de test dat ze meer bezig waren met warm te worden dan goed te concerteren op het filmpje.
+Daarna hebben we ze getest in een warme ruimte. Daar merkte we dat de studenten veel meer van het filmpje onthouden en duidelijker konden vertellen wat er gebeurde. Ze waren ook veel gefocusseerde om dat ze minder bezig waren met warm worden.  
+Dit werd de doorslag van ons concept. Waarom maken we niet iets dat de tempratuur in een kamer aanpast zodat je zo comfortabel mogelijk en goed geconcerteerd kan werken. 
 
-week 4
+Dit hebben we door gepakt bij analyseren en ontwerpen door onze gegevens van de test te analyseren en verder door vertalen naar een concept.
+Tijdens prototype zijn we begonnen met het maken van ons prototype. Een sensor die de tempratuur meet. We hebben 3 lampjes gebruikt rood = warmer dan jouw ideale tempratuur, Blauw = kouder dan jouw ideale tempratuur en groen = jouw ideale tempratuur. 
+We zijn begonnen met de arduino in elkaar te zetten en dan de juiste code om eindelijk een tempratuur meter te maken.  Dit was onze eerste stap naar ons prototype.  
+
+Week 4
+
+Deze week hadden we ons volledige op het concept gestort. Wij hadden uiteindelijk gekozen om onze concept te presenteren als een armband (komt van het idee tijdens de les ontwerpen waar we onderzoek moesten doen naar de opkomende trends in technologie. Wearables zijn daar 1 van.)
+Het mocht natuurlijk geen scherm hebben dus het bleef bij lichtjes die een bepaalde indicatie geven. ( dit is weer een toepassing van licht sensoren en hoe wij dat interpreteren. Net als een stop licht rood weten we dat we moeten stoppen. Oranje is je mag door rijden maar het kan zo op rood springen. Groen is door  rijden.) We hebben het ook een naam gegeven: Comfi. 
+We hebben besloten om een poster te maken waarmee we de armband visueel kunnen maken. 
+Zins we waarschijnlijk niet een compleet werkende armband konden maken door tijd gebrek en kennis te kort. Eerst wouden we de armband 3D printen zodat we dan een echt fysiek object hadden. Maar ook dat door tijd gebrek is niet gelukt. Daarom hadden we gekozen om papieren armbanden uit te printen en als mockups. 
 
 Workshop 
+
+Tijdens dit vak hebben we ook een workshop gedaan. Ik heb gekozen voor 3D printen. Zelf vind ik dit ook een heel interessant onderwerp. 
+De les bestond uit achter grond informatie over 3D printen en waar het allemaal voor kan worden gebruikt. Hoe mensen steeds meer zelf dingen gaan creëren. 
+Daarna hebben we een account gemaakt op Tinkercad een progamma waarmee je 3D modellen kan maken. Twee van mijn team leden en ik zelf, zijn meteen 3D armbanden gaan maken. 
+Helaas hebben we tijdens de les niet zelf 3D geprint. Zelf vond ik dat wel jammer had graag willen zien hoe dat allemaal in ze werk gaat van begin tot einde.    
 
 Expo reflectie
 
