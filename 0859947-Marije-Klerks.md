@@ -259,14 +259,17 @@ ________________________________________________________________________________
 
 **Voorbij het vacuum**
 
+Kijkend naar ons product zullen wij veel te maken krijgen met andere  wearablesdie de zelfde mogelijkheden zullen hebben.  We zouden kunnen inspelen op de smart house en de internet of things trends die de grote opkopers zijn op het gebied van trends. 
+Ons concept zal vooral op deze 2 trends moet kunnen inspelen, anders verdwijnt het in de andere wearables . Kort kom het mot meer worden dan alleen een wearables.  
+
 __________________________________________________________________________________________________________________________
 
 **sensor, open u! **
 
-wat heb je nodig om de sensor te laten werken?
-hoe weet je dat je sensor werkt?
-beschrijf de technische eigenschappen van deze sensor
-wat is een alternatief, als je het niet aan de praat krijgt?
+Om een sensor te laten werken heb je nodig een arduino kit een laptop en een programma waar in je de code inschrijf.  
+Je weet wanneer je sensor werkt als hij de gewenste indicatie afgeeft en in het progamma geen erros naar boven komen. 
+Als je het niet aan de praat krijgt is de beste manier blijven proberen. Ga opzoek naar kleine dingen die niet kloppen. Check je code misschien heb je een typ fout gemaakt. Kijk goed naar je arduino misschien zit een draadje verkeerd. 
+Als je er echt niet uit komt, bekijk tutorials of vraag het aan iemand. 
 __________________________________________________________________________________________________________________________
 
 **Week 4** 
@@ -276,18 +279,23 @@ ________________________________________________________________________________
  Sociale intelligentie: Your score is 26 out of 36. Ik vond dit zelf een aparte test en omdat ik niet alle worden herkende in de test, zou ik de test niet helemaal geloof waardige noemen en blijkbaar je gevoel op dat moment heeft ook effect op je resultaten. 
 
 1. Waarom is het van belang om kennis te hebben over ToM?
+_Als je een kennis heb van sociale intelligentie dan kan je beter inspelen op de behoeftes van andere._
 2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
+_Ik heb een kere gelezen voor kidneren en jong volwassen om een False & True Belief methode te laten doen. Hiermee kunnen ze testen of ze de juiste waarheid kunnen zien en zo een vom van TOM kennis bezitten. _
 3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
+_Bij mensen is Gaze belangrijker omdat wij veel met onze ogen en lichaamstaal praten. Wij halen veel meer informatie uit _kleine gebaren en oogcontact dan andere. Maar ik heb wel eens studies gelezen dat mensenapen toch wat meer lijken op de mens dan wij geloven. _
 4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
-
-__________________________________________________________________________________________________________________________
+_Ik denk zelf van wel, Alleen het is een ander vorm van inteligentie. Kijk maar naar dolfijnen, zijn hele inteligenten beesten. Kunnen ze innovatieven producten maken die sociale probelemen kunnen oplossen, nee. Maar hebben ze een sociale communicaitie met elkaar, zekers. _
+_________________________________________________________________________________________________________________________
 
 **Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)** 
 
 1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
+_Als je kennis heb van sociale inteligentie kan je inspelen op bepaalde behoeftes van de gerbuikers. Ook kan je eigen view op de wereld los laten in je eigen signatuur. Hoe jij met mensen omgaat zo gezegd terug laten komen in je ontwerpen. _
 2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?
+_Ook bij babys kan je False & True Belief als mogelijkheid gebruiken. _
 3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
+_Bij mensen is Gaze belangrijker omdat wij veel met onze ogen en lichaamstaal praten. Wij halen veel meer informatie uit _kleine gebaren en oogcontact dan andere. Maar ik heb wel eens studies gelezen dat mensenapen toch wat meer lijken op de mens dan wij geloven. _
 4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
-
+Je weet dan waarmee je rekening moet houden als je ontwerpet als je weet dat mensen bij voor baad al bepaalde aspect bij zich dragen. 
 __________________________________________________________________________________________________________________________
-
