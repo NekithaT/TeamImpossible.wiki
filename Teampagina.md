@@ -318,13 +318,16 @@ Uiteindelijk heeft dit geleid naar een  tempratuur meter: https://www.dropbox.co
 
 Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbeeldingen of video’s 
 
-**Week 4** (5) 
+**Week 4** (week 5 vakantie periode tussen) 
 
-
-Testen 
-
-Analyseren
-
-Ontwerp
-
-Prototype
+Deze week hebben wij uitsluitend aan ons concept gewerkt en prototype. We hebben dus minder gefocust op de opdrachten in Github. Dit is een bewuste keuze geweest i.v.m. tijd en kennis. 
+Tijdens deze week hebben we gewerkt aan 
+•	de visualisatie van het product
+•	de uitlezing van de tempratuur in het prototype
+•	plan van aanpak rest van de overige les vrij weken 
+•	Expo presentatie 
+* taken verdeling 
+* tijdsplanning  
+In deze week hadden wij ook nog het idee om de armband te 3D printen maar dat was uiteindelijk niet gelukt wegens tijd druk. Op onze afbeelding pagina en video pagina kunt uw zien wat we nog hebben veranderd en aangepakt voor ons concept. 
+Voor ons was deze week om de laatste loodjes aan elkaar vast te maken en tot een goed eind product te komen. 
+ 
