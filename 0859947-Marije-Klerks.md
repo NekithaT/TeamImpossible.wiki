@@ -57,6 +57,12 @@ Als feedback kregen we wel dat we ons concept zelf nog hadden moeten testen. Dat
 
 Algemene reflectie op het vak   
 
+Voor het algemeen vond ik het vak interessant, ik had alleen graag meer van de theorie willen. Maar ook echt leren. Dat wel gezegd ik ga er vanuit dat ik een van de weinige studenten ben die op een theorie les zit te wachten. Maar ik leer zelf het beste door theorie te krijgen en dat ik dat dan kan toepassen op mijn eigen concepten. 
+Maar ik zag wel wat mijn docenten probeerde te creëren. Ik zag de samen hang tussen de twee vakken. Het resultaat was alleen nog niet helemaal daar. En dat lag waarschijnlijk aan de miscommunicatie tussen docent en student.  
+Buiten dat vond het erg interessant om te leren over menselijk gedrag (ook al ben ik het niet altijd eens over bepaalde aspecten) en het verschil tussen hoe drones waarnemen en mensen. Dit waren ook allemaal handige kennis voor het ontwerpen. En het heeft ook in zekeren zin geholpen bij het ontwerpen van het Comfi concept.  
+
+Dingen waar het vak alleen zou moeten werken in communicatie tussen student en docent. 
+Strakke regels qua oplevering. En dat de opdachten misschien iets beter aansluiten met wat we aan het doen zijn. Als dat anders was gelopen dan zou het een heel leuk vak zijn waar theorie en praktijk samen komen. 
 
 __________________________________________________________________________________________________________________________
 ### Opdrachten 
