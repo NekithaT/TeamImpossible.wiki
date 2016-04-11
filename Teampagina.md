@@ -30,6 +30,16 @@ Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige
 __________________________________________________________________________________________________________________________
 
 **Concept**
+
+Je zit rustige te werken in een werk ruimte maar het is zo koud, je kan je gewoon niet concentreren. Je bent constant bezig aan je mouwen te trekken, om je handen maar wam te houden.
+En ondertussen tikt de tijd verder en je werk is nog steeds niet af.
+Moet je dan nu maar gaan opstaan en de verwarming aan zetten.  (eerst uitzoeken hoe dat ouwe ding werk?) Hier is de oplossing: Comfi  
+ 
+Comfi is een armban die de tempratuur meet in een kamer en past the tempratuur aan naar jouw gewenste tempratuur om in te werken. 
+Via indicator LED laat de armband aan je weten of ene kamer beneden jouw gewenste tempratuur is, er boven of precies goed.  
+Wanneer meederde mensen zich in dezelfde ruimte bevinden wordt de tempratuur 
+Aangepast naar de gemiddelde gewenste tempratuur. 
+
 ***
 
 # Opdrachten
