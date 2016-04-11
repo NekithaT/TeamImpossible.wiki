@@ -179,20 +179,10 @@ _Wat zijn de beperkingen van de Q Edison?_
 
 ***
 **Week 2**
-De hypothese Wij denken dat studenten bij een warmere omgeving meer onthoudt en dat dus comfortabele werkomgeving geeft.
+Testen 
+Tijdens het tweede week hadden wij nog het idee om met de Q-edison te werken. Het idee was om te bedenken hoe wij met het Q-edison eten te brengen naar studenten om hun comfortabel te maken zodat zij kunnen verder studeren. 
 
-De bedoeling is hoeveel ze kunnen onthouden in een filmpje. Wat gaat veranderen is de temperatuur. Ze gaan een filmpje kijken in een koude omgeving en in een warme omgeving. Wat hetzelfde blijft is de laptop die ze gebruiken en oordopjes omdat het kan zijn dat geluid een ruis kan veroorzaken. Het hele proces gaan wij filmen en daarna analyseren wat ze hebben onthouden.
-
-Resultaten: Er was een duidelijke conclusie. Bij het eerste filmpje merkte je dat ze het koud hebben door bijvoorbeeld hun handen bij elkaar te houden. Bij het eerste filmpje hebben de meeste kort onthouden wat er in het filmpje was gebeurt. "Het ging over schapen zij werden tijdens een experiment veranderd in moordenaars en ze gingen mensen vermoorden." Kleine details werd niet onthouden.
-
-Bij het tweede filmpje werd wat meer onthouden. Ze hebben net als bij het vorige filmpje beschreven waar het over ging. Maar ze hebben meer details verteld zoals hoeveel personen ze zagen en wat ze deden in het filmpje.
-
-Foto's van testruimte:
-[https://www.dropbox.com/sh/5e9q4bvahlwm1js/AADEJj-i9jsS1bTDHpPoEHX5a?dl=0&preview=Foto+16-02-16+11+40+47.jpg](foto's)
-
-Onze visualisatie voor de  gegeven begrippen:
-
-![resultaten](https://cdn.pbrd.co/images/5cNkWBk.png)
+Bij het testen hebben we een testruimte gecreerd waarin we in konden werken. De bedoeling was dat wij een testruimte creeren waarin wij genoeg ruimte hebben om aan tafel te kunnen werken en een muur hadden om onze bevindingen op te hangen zodat wij konden gaan brainstormen. 
 
 Analyseren
 
