@@ -184,6 +184,9 @@ Tijdens het tweede week hadden wij nog het idee om met de Q-edison te werken. He
 
 Bij het testen hebben we een testruimte gecreerd waarin we in konden werken. De bedoeling was dat wij een testruimte creeren waarin wij genoeg ruimte hebben om aan tafel te kunnen werken en een muur hadden om onze bevindingen op te hangen zodat wij konden gaan brainstormen. 
 
+Onze visualisatie voor de  gegeven begrippen:
+![Visualisatie](https://cdn.pbrd.co/images/6RSfySM.jpg)
+
 Analyseren
 
 Bij het analyseren moesten wij met behulp van schetsen het verschil laten zien van perceptie en cognitie. Afbeelding kan je hieronder zien:
