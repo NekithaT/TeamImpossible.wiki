@@ -321,19 +321,19 @@ Voor meer foto’s en video’s van deze sensor kunt u terecht op de pagina afbe
 **Week 4** (week 5 vakantie periode tussen) 
 
 Deze week hebben wij uitsluitend aan ons concept gewerkt en prototype. We hebben dus minder gefocust op de opdrachten in Github. Dit is een bewuste keuze geweest i.v.m. tijd en kennis. 
-Tijdens deze week hebben we gewerkt aan 
+Tijdens deze week hebben we gewerkt aan: 
 
-•	de visualisatie van het product
-
-•	de uitlezing van de tempratuur in het prototype
-
-•	plan van aanpak rest van de overige les vrij weken 
-
-•	Expo presentatie 
-
-* taken verdeling 
-* tijdsplanning  
-In deze week hadden wij ook nog het idee om de armband te 3D printen maar dat was uiteindelijk niet gelukt wegens tijd druk. Op onze afbeelding pagina en video pagina kunt uw zien wat we nog hebben veranderd en aangepakt voor ons concept. Veder hebben wij gewerkt aan onze reflecties en het afmaken van de teamblog. Zodat het een zo compleet beeld zou geven van ons proces tijdens dit vak. Voor ons was deze week om de laatste loodjes aan elkaar vast te maken en tot een goed eind product te komen. Bekijk de Expo pagina onze foto’s van het prototype en hoe die zou werken aan je arm. 
-
+* De visualisatie van het product
+* De uitlezing van de tempratuur in het prototype
+* plan van aanpak rest van de overige les vrij weken 
+* Expo presentatie 
+* Taken verdeling 
+* Tijdsplanning 
  
+In deze week hadden wij ook nog het idee om de armband te 3D printen maar dat was uiteindelijk niet gelukt wegens tijd druk. Op onze afbeelding pagina en video pagina kunt uw zien wat we nog hebben veranderd en aangepakt voor ons concept. Veder hebben wij gewerkt aan onze reflecties en het afmaken van de teamblog. Zodat het een zo compleet beeld zou geven van ons proces tijdens dit vak. Voor ons was deze week om de laatste loodjes aan elkaar vast te maken en tot een goed eind product te komen. Bekijk de Expo pagina onze foto’s van het prototype en hoe die zou werken aan je arm. 
+__________________________________________________________________________________________________________________________
+
+Wij kijken met veel plezier terug op dit vak en wij hopen we u zo goed mogelijk door onder proces en werkzaamheden hebben gelopen. 
+
+~Team Impossible~  
  
