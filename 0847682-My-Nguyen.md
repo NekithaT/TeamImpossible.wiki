@@ -110,28 +110,28 @@ _Waarom is het van belang om te weten over welke cognitieve functies mensen besc
 Dit is erg van belang als je bijvoorbeeld in groepsverband werkt. Taken kunnen zo worden verdeeld en afgestemd op de mens. Het uiterste kan worden ingezet per teamlid. 
 
 _Is er een analogie met User Interface Design?_
+Ja er is analogie met User Interface Design, omdat je rekening houdt met de cognitieve functies van de gebruikers. 
 
-
-_Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in_
-
-
-_belangrijkheid m.b.t. CMD? B.v._
-
+_Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?_
+- Analyseren
+- Waarnemen
+- Relaties leggen
+- Plannen
+- Selecteren
 
 _Hoe verhoudt cognitie zicht tot zoiets als Product Design._
-
+Mensen ontwerpen producten om ze vervolgens ook te gebruiken. Het is van belang dat de producten worden afgestemd op de mens. 
 
 _Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?_
+Mentaal model: gericht op de designer. Het is de representatie dat een persoon in zijn hoofd heeft over het object waarmee hij de interactie heeft.
 
+Conceptueel model: het werkelijke model dat wordt gegeven aan de persoon over het ontwerp en de interface van het werkelijke product.
 
-_Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien)._
-
-
-_Geldt een dergelijk probleem ook voor onze cognitieve functies?_
-
+_Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?_
+Ja, dat geldt ook voor cognitieve functies. We waarnemen de wereld hoe we het graag willen zien en halen de dingen die we niet van belang vinden eruit. 
 
 _Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_
-
+Ja, als voorbeeld een e-book. Het is letterlijk gekopieërd van het originele exemplaar.
 
 _Which side of your brain is more dominant?_
 
@@ -155,29 +155,24 @@ Mogelijkheid binnen het concept is de sensor gebruiken voor het meten van koude 
 
 **_Testen_**
 
-Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+Hypothese: Wij denken dat studenten zich in een warme omgeving zich beter kunnen concentreren dan in een koude omgeving. 
 
-Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+Test: We hebben als test gekozen om 3 studenten in ons groep trailers te bekijken, zowel in een koude omgeving als koude omgeving. We hebben 2 trailers uitgekozen op Youtube en met behulp van een laptop en oordopjes de studenten de trailers laten bekijken. Zo hebben we na afloop gevraagd wat ze allemaal hebben onthouden van de trailer. Tussendoor hebben we houding van de studenten geobserveerd en op video's bewijsmateriaal vastgelegd. 
 
-Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+Resultaat: Uit de test is gebleken dat de 3 studenten allen in een warme omgeving zich beter kunnen concentreren en meer hebben kunnen onthouden van de trailers. We merkten dat de studenten in een koude omgeving zich vooral bezig hielden met het opwarmen van hun lichaam. Tijdens het bekijken van de eerste trailer hebben de studenten niet veel onthouden, qua details. Maar bij de tweede trailer werd er meer onthouden qua details. 
+
+
 
 **_Analyse_**
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 _Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_
+Het is van belang dat je weet of een boodschap duidelijk overkomt zonder enige ruis. Als hier wel sprake van is kan er een oplossing worden ontworpen. 
+
 _Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_
+Met de zender-ontvanger model wordt bedoel de boodschap dat wordt overgebracht van het ene naar het andere. Met de signaal-ruis verhouding wordt bedoeld het ruis dat in het signaal valt. 
+
 _Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_
-_Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA._
-
-https://www.youtube.com/watch?v=cFdCzN7RYbw
-https://vimeo.com/13677854
-https://vimeo.com/34205198
-https://vimeo.com/49462153
-
-_Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?_
-_Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?_
-_Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?_
-_Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?_
+Het is erg van belang om erachter te komen wat de oorzaak is van het ruis, om dit vervolgens zorgvuldig te analyseren en op te lossen. Een voorbeeld kan zijn een miscommunicatie van het missen van informatie over een opdracht van een docent naar de student, waardoor de student de opdracht niet begrijpt. 
 
 **_Ontwerpen_**
 
@@ -189,8 +184,6 @@ Test: Om erachter te komen hebben wij 3 testpersonen verzameld in ons eigen team
 Na het bekijken van de video's vertelde ieder testpersoon wat zij heeft onthouden van de bekeken trailer. Het gehele experiment werd op video vastgelegd. En voor het experiment hebben wij een laptop, Youtube en earphones gebruikt.  
 
 Resultaat: Uit ons experiment is gebleken dat de testpersonen meer informatie onthield in een warme ruimte dan een koude ruimte. De concentratie is beter en de testpersonen voelen zich meer comfortabel.   
-
-Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 
 _Vul het vacuum_
 
@@ -204,14 +197,26 @@ Wij willen met ons eigen concept een comfortabele omgeving/werksfeer creëren me
 
 **_Analyse_**
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
 _1. Waarom is het van belang om kennis te hebben over ToM?_
-_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
-_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_
-_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
+Theory of mind is het vermogen om je in te leven in wat een ander denkt of voelt. Het is van belang om kennis te hebben over ToM, omdat het voor een CMD'er belangrijk is om een ontwerp te maken dat afgestemd is op de wensen en behoeftes van de gebruiker. Als je niet kunt inleven in de gedachtes van de doelgroep, wordt het moeilijk om tot oplossingen te komen.  
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+_2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_
+De false belief task is een methode waarmee je op ToM kunt testen. Met deze methode kan er herkent worden of opvattingen over de wereld uiteenlopen. 
+
+_3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_
+Gaze betekent om precies te zijn kijken (staren). Chimpansees kunnen niet als mensen waarnemen of een persoon ergens naar kijkt met een bepaald emotie. Gaze is voor mensen meer van belang, omdat wij veel gebruikmaken van ogen.
+
+_4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_
+Ja, dieren tonen ook sociale intelligentie, maar dan op een andere manier zoals apen die gebruikmaken van gebarentaal. 
+
 _1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_
+Het is van belang voor CMD'ers, omdat zij zich moeten kunnen inleven op de doelgroep, om zo tot het juiste ontwerp/oplossing te komen, dat aansluit aan de wensen en behoeften van de gebruiker. 
+
 _2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?_
-_3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_
+De False belief task kan ook uitgevoerd worden bij babies. 
+
+_3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpansees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_
+Gaze komt vaker voor bij mensen dan bij chimpansees, omdat wij meer gebruikmaken van lichaamstaal en ogen. Mensen kunnen uit gebaren en oogcontact informatie achterhalen. 
+
 _4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_
+Het is waardevol, omdat er zo bij het ontwikkelen van multimedia rekening kan worden gehouden met mensen met autisme. Mensne met autisme kunnen door multimedia zichzelf ontwikkelen.  
