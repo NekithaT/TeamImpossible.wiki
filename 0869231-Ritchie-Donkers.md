@@ -1,22 +1,25 @@
-## Reflecties
+## Eindreflectie
+Ik moet toegeven dat ik heel erg veel moeite heb gehad met dit vak. Op het begin snapte ik niet goed wat er van me verwacht werd. Later tijdens dit vak, vooral de laatste week en de weken voor de expo viel het kwartje wat meer. We besloten ons echt te concentreren op ons concept en op het prototype. In die context was het een stuk nuttiger en zelfs best wel leuk om dingen uit te vogelen.
 
-Week 1
-
-Week 2
-
-Week 3
-
-Week 4
-
-Expo reflectie
-
-Eindreflectie
+Wat ik vooral uit dit vak heb gehaald is dat je met weinig toch best een leuk concept en werkend prototype kan bouwen dat testbaar is. Je hoeft niet perse de hele vormfactor te creëren maar alleen de aspecten van je concept die getest moeten worden. Zou had ons team bijvoorbeeld het idee om een 'Democratische Thermostaat armband' te prototypen. De dingen die we wilde testen was hoe mensen zouden reageren op een bepaalde indicatie van een ledje en of ze zo hun doel konden bereiken. (het vinden van een ruimte met een geschikte temperatuur). Het prototype had niets weg van een armband maar werkte in feite op dezelfde principes.
 
 ***
 
 ## Opdrachten
 
 **WEEK 1**
+
+Week 1
+In de eerste week begonnen we bij het testonderdeel. We kregen per groepje twee Q Edisons waarmee we een simpel experiment hebben gehouden. Wat ons opviel was dat zwarte objecten veel minder goed werden gezien door de sensor van de Q Edison. Daarop formuleerde we de Hypothese dat de Q Edison weerkaatsing van licht gebruikt om objecten op te sporen. Omdat Zwart weinig licht reflecteert worden zwarte objecten minder goed waargenomen. 
+
+Deze hypothese hebben we getest door de Edison tegen verschillende kleuren objecten te laten rijden en te kijken hoe hij daarop reageerde. Op meerdere zwarte objecten lukte het de Edison inderdaad minder vaak om het object te ontwijken.
+
+Ik heb geleerd dat het best makkelijk is om een simpel experiment op te zetten met minimale materialen.  
+
+De videos van het experiment zijn hier te vinden: [klik!](https://github.com/NekithaT/TeamImpossible/wiki/Video's)
+
+Analyseren
+Bij het analyseren onderdeel zijn we verder gegaan met het maken van een nulmeting en hebben we daarna gekeken wat de Q Edison allemaal kan, in het speciaal in vergelijking met een mens.
 
 **Toepasselijkheid van menselijke maat op drones #7** 
 beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
