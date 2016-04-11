@@ -33,7 +33,7 @@ Workshop
 
 Expo reflectie
 
-Eind reflectie 
+Algemene reflectie op het vak   
 
 __________________________________________________________________________________________________________________________
 ### Opdrachten 
