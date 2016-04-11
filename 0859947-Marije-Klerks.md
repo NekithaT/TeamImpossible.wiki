@@ -286,7 +286,8 @@ _Ik heb een kere gelezen voor kidneren en jong volwassen om een False & True Bel
 _Bij mensen is Gaze belangrijker omdat wij veel met onze ogen en lichaamstaal praten. Wij halen veel meer informatie uit _kleine gebaren en oogcontact dan andere. Maar ik heb wel eens studies gelezen dat mensenapen toch wat meer lijken op de mens dan wij geloven. _
 4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
 _Ik denk zelf van wel, Alleen het is een ander vorm van inteligentie. Kijk maar naar dolfijnen, zijn hele inteligenten beesten. Kunnen ze innovatieven producten maken die sociale probelemen kunnen oplossen, nee. Maar hebben ze een sociale communicaitie met elkaar, zekers. _
-_________________________________________________________________________________________________________________________
+
+__________________________________________________________________________________________________________________________
 
 **Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)** 
 
@@ -298,4 +299,5 @@ _Ook bij babys kan je False & True Belief als mogelijkheid gebruiken. _
 _Bij mensen is Gaze belangrijker omdat wij veel met onze ogen en lichaamstaal praten. Wij halen veel meer informatie uit _kleine gebaren en oogcontact dan andere. Maar ik heb wel eens studies gelezen dat mensenapen toch wat meer lijken op de mens dan wij geloven. _
 4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
 Je weet dan waarmee je rekening moet houden als je ontwerpet als je weet dat mensen bij voor baad al bepaalde aspect bij zich dragen. 
+
 __________________________________________________________________________________________________________________________
