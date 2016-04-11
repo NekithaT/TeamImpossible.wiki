@@ -94,8 +94,14 @@ Ik heb mij ingeschreven om de workshop 3D printen van de RDM Makerspace te volge
 **_De basis elementen van een gedragsexperiment_**
 
 Reliability: Wanneer een meetinstrument steeds hetzelfde antwoord geeft spreken we van reliability. Je moet het resultaat kunnen vertrouwen. 
-Inconsistency: 1. kenmerken van het object,  2. Testcondities, 3. Kansfactoren 
-Betrouwbaarheid verbeteren: 1. Streekproefomvang, 2. Gecontroleerde testcondities, 3. Betrouwbaarheidsanalyse
+Inconsistency:
+<br>1. kenmerken van het object
+<br>2. Testcondities
+<br>3. Kansfactoren 
+<br>Betrouwbaarheid verbeteren: 
+<br>1. Streekproefomvang
+<br>2. Gecontroleerde testcondities
+<br>3. Betrouwbaarheidsanalyse
 
 Variabelen: factoren die niet constant blijven 
 - Nominal scale: niet numeriek of wanneer de getallen geen waarde hebben 
@@ -144,12 +150,12 @@ Ik heb de test uitgevoerd en uit het resultaat blijkt dat mijn rechterhelft domi
 Ik zou kiezen voor een Arduino, omdat de mogelijkheden hiermee eindeloos zijn. Je kan met een Arduino bijna elk denkbaar object bouwen. De Arduino kan ten opzichte van computers wel verbonden worden met de fysieke wereld. Daarnaast kan de Arduino uitgebreid met allerlei sensoren en is het niet prijzig. De Q edison daarentegen is erg beperkt en beschikt niet over veel mogelijkheden. 
 
 Temperatuursensor
-DS18B20 Dallas one-wire
-€3,25
-Waterdichte temperatuursensor, het meter van vloeistoftemperatuur
-Moeilijkheidsgraad: **
-Nauwkeurigheid van -10 ° C tot +85 ° C
-Mogelijkheid binnen het concept is de sensor gebruiken voor het meten van koude en warme temperatuur door middel van water. 
+<br>DS18B20 Dallas one-wire
+<br>Prijs: €3,25
+<br>Waterdichte temperatuursensor, het meter van vloeistoftemperatuur
+<br>Moeilijkheidsgraad: **
+<br>Nauwkeurigheid van -10 ° C tot +85 ° C
+<br>Mogelijkheid binnen het concept is de sensor gebruiken voor het meten van koude en warme temperatuur door middel van water. 
  
 # Week 3
 
