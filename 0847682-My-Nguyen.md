@@ -167,7 +167,7 @@ Test: We hebben als test gekozen om 3 studenten in ons groep trailers te bekijke
 
 Resultaat: Uit de test is gebleken dat de 3 studenten allen in een warme omgeving zich beter kunnen concentreren en meer hebben kunnen onthouden van de trailers. We merkten dat de studenten in een koude omgeving zich vooral bezig hielden met het opwarmen van hun lichaam. Tijdens het bekijken van de eerste trailer hebben de studenten niet veel onthouden, qua details. Maar bij de tweede trailer werd er meer onthouden qua details. 
 
-
+![](http://i757.photobucket.com/albums/xx212/my3011/test_zpssvsxbkgg.png)
 
 **_Analyse_**
 
