@@ -1,12 +1,35 @@
 ### Reflectie 
 
-week 1 
+Week 1 
 
-week 2 
+In de eerste week ben ik samen met mijn groepje gestart in het onderdeel testen. En zijn we als eerste een paar testen gaan doen om kennis te maken met de QEdison. De theorie ging over hoe je een goede kwalitatieve test kan afnemen en wanneer die wel klopt en wanneer niet. 
+Deze fase ging wat langzaam omdat je natuurlijk nog geen concept had je wist niet wat je moest testen maar de theorie er over was wel interessant en kon meenemen  in week 2 weer toepassen als je al een basis had voor je concept of idee of andere onderzoeken die je wilt doen.   
+
+Na testen zijn wij doorgeschoven naar analyse. Hier leerde we meer over de theorie achter menselijk gedrag. En het verschil tussen drones en mensen. Het was fascinerend om daar eens echt over na te denken. Hoe de zintuigen van drones anders werken of beperkt zijn ten opzichten van mensen. Onbewust weet je dit al maar het is interessant om te zien wat de daad werkelijke verschillen zijn. 
+Dit hebben wij tijdens deze les ook verschillende testen gedaan met de QEdison. Hoe reageert een drone op geluid of licht of commando’s en het verschil met mensen. 
+
+De volgende dag zijn wij gestart met ontwerpen hier zijn we van start gegaan met onze eerste stap naar een concept idee. We waren begonnen met het maken van een paar overgangen 20 per student. Die 20 overgangen hebben we samen gegooid en daar de leukste van uitgekozen en daar zijn we een concept voor gaan bedenken. De overgang die we hadden gekozen was:  oncomfortabele  werk ruimte naar comfortabele werk ruimte. 
+
+Het volgende dagdeel zijn we veder gedaan met protoype hier zijn we gaan bedenken wat voor protoype we wilde maken en hoe we een ruimte van oncomfortabel naar comfortabel konden laten gaan. Ons eerste idee was een soort robotje dat eten brengt naar de studenten zodra ze honger hebben. Om zo hun concentratie niet te verbreken en ze rustige konden blijven doorwerken en comfortabel blijven. 
+
+Week 1 voelde voor mij heel erg aan als een soort kennismaking week waar je alle rondes doorloopt en je leert hoe het werkt voor de komende weken.  Ik heb aardige wat geleerd vooral op het gebied van zintuigen van drones (sensoren) en zintuigen van mensen en het verschil daar in. En hoe je een start maakt met het afnemen of maken van een test. 
+
+Week 2 
+
+Deze week zijn we gestart weer bij testen. In deze week kwamen we er snel achter dat een robot die eten brengt moeilijke te testen was. We dachten eerst aan om strepen te maken in het lokaal. Die QEdison ( bijnaam Eddie) Kon volgen en als een soort wagentje langs studenten te rijden zodat ze eten er van af kunnen halen. Maar was probleem nr. 1. Hoe weet Eddie dat een student honger heeft? Wat is zijn trigger om naar studenten toe te rijden? En hoe weet die waar die moet stoppen? Dragen ze een armband met een sensor? En hoe gaan we dit allemaal realiseren? En hoe gaan we dit testen of het werk? hoe weten we of studenten echt comfortabel worden van eten? En klopt deze aannamen wel? 
+
+Toen we door stroomde naar analyse besefte we al snel dat ons concept niet helemaal klopte en ook moeilijke te realiseren was. Het vermogen van waarnemen in anders dan mensen. Een drone kan iets niet aanvoelen of mensen hun gezicht lezen (niet de drones die wij willen maken te minste). 
+Een drone moet gestuurd worden door andere factoren. 
+Tijdens ontwerpen merkte we ook meteen dat we vast liepen met ons concept en we kwamen er ook niet uit. En ook bij prototype merkte we ook snel dat we niet de skills hadden om iets dergelijke te realiseren. 
+
+Deze week was voor ons conceptueel gezien een diepte punt. We maakte de opdrachten wel maar we liepen vast met ons eigen concept. Hoe gaan we aannames testen hoe gaan we het concept zelf testen. En hoe gaan we het realiseren.       
 
 week 3 
 
+
 week 4
+
+Workshop 
 
 Expo reflectie
 
