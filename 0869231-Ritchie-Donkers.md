@@ -175,4 +175,28 @@ Ratio Scale: Alle aspecten belangrijk
 
 **PERCEPTIE versus COGNITIE**
 
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+Zodat je betere keuzes kan maken in het ontwerpproces en dat je de gebruiker beter kan begrijpen.
+
+Is er een analogie met User Interface Design?
+Met ontwerpen van een user interface met je ook heel erg bezig met de cognitie van je gebruikers. 
+
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+
+informatieverwerking
+Probleemoplossend vermogen
+aandacht en concentratie
+Geheugen
+
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD? 
+Een mentaal model is hoe mensen de wereld om zich heen interpreteren terwijl een conceptueel model probeert in te spelen op het mentale model bijvoorbeeld bij het ontwerpen van een interface.
+
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS? Ja, bijvoorbeeld veel reclame probeert je aandacht vast te houden met flitsende beelden en door de vragen om bepaalde acties uit te voeren.
+
+Arduino vs. Q Edison 
+De arduino is superieur door het gegeven dat hij geprogrammeerd en uitgebreid kan worden met andere hardware en sensoren. Terwijl de Q Edison meer is ontworpen met een enkele taak in gedachten en gelimiteerde functionaliteiten heeft.
+Ik zou voor een arduino kiezen als echt zelf iets wil gaan programmeren. De Edison legt ook meer de nadruk op het leren om iets te programmeren terwijl de arduino een stap verder gaat en je er prototypes mee kunt maken. 
+
 ***
+
+WEEK3
