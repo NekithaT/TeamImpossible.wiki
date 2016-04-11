@@ -51,7 +51,12 @@ Helaas hebben we tijdens de les niet zelf 3D geprint. Zelf vond ik dat wel jamme
 
 Expo reflectie
 
+Als afsluiter van dit vak hebben we een expo gehouden waar wij ons prototype hebben getoond. 
+We zijn begonnen met opbouwen om 9:00 tot 9:30 en toen ging de expo van start. (zie de pagina expo voor de foto’s) We hebben onze laptop neer gezet en daar de arduino op aangesloten. Om te laten zien hoe de armband van binnen werkt. En we hadden papieren mockups om de armbanden de realiseren zodat mensen ook een echt gevoel en idee krijgen bij het concept. Ook hadden we de concept poster opgehangen om meer informatie te verstrekken over het concept. 
+Als feedback kregen we wel dat we ons concept zelf nog hadden moeten testen. Dat hebben we daarna ook gedaan.    
+
 Algemene reflectie op het vak   
+
 
 __________________________________________________________________________________________________________________________
 ### Opdrachten 
