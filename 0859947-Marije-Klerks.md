@@ -299,5 +299,3 @@ _Ook bij babys kan je False & True Belief als mogelijkheid gebruiken. _
 _Bij mensen is Gaze belangrijker omdat wij veel met onze ogen en lichaamstaal praten. Wij halen veel meer informatie uit _kleine gebaren en oogcontact dan andere. Maar ik heb wel eens studies gelezen dat mensenapen toch wat meer lijken op de mens dan wij geloven. _
 4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
 Je weet dan waarmee je rekening moet houden als je ontwerpet als je weet dat mensen bij voor baad al bepaalde aspect bij zich dragen. 
-
-__________________________________________________________________________________________________________________________
